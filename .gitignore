@@ -14,8 +14,8 @@
 # Local rendered fragments
 *_files/
 
-# Do not ignore docs/
-# docs/ is intentionally tracked for GitHub Pages
+# Published Quarto output includes rendered figures.
+!docs/**/*_files/
 
 # Temporary files
 *.tmp
