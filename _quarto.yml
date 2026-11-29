@@ -7,6 +7,8 @@ project:
     - index.qmd
     - syllabus.qmd
     - lecture-notes/index.qmd
+    - lecture-presentations/index.qmd
+    - lecture-presentations/week04.qmd
     - weeks/week02.qmd
     - weeks/week03.qmd
     - weeks/week04.qmd
@@ -43,6 +45,8 @@ project:
 
   resources:
     - .nojekyll
+    - lecture-presentations/viewer.js
+    - lecture-presentations/week04-assets/**
     - downloads/assignments/ANTH418_assignment08_iron_anova.zip
     - downloads/assignments/ANTH418_assignment09_kukui_correlation.zip
     - downloads/assignments/ANTH418_assignment10_flake_regression.zip
@@ -71,6 +75,9 @@ website:
 
       - href: lecture-notes/index.qmd
         text: Lecture Notes
+
+      - href: lecture-presentations/index.qmd
+        text: Lecture Presentations
 
       - text: Study Guides
         menu:

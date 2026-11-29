@@ -5297,5 +5297,19 @@
     "title": "ANTH418 Week 12 Practice Workbook",
     "section": "27. Debug an archaeological claim",
     "text": "27. Debug an archaeological claim\nA draft says: “The regional file contains independent observations because every row has an ID. If the omnibus test is significant, every pair differs, and the group with higher CLR-Si must use a different ore source.”\nPredict → Inspect → Explain. Mark one design error, one statistical error, and one compositional or archaeological error. Check your reasoning against Exercises 17, 23, 25, and 26. Rewrite the claim as a conditional interpretation and name two additional forms of evidence you would need to argue for an ore source."
+  },
+  {
+    "objectID": "lecture-presentations/week04.html",
+    "href": "lecture-presentations/week04.html",
+    "title": "Week 4 — Central Tendency and Dispersion",
+    "section": "",
+    "text": "Loading presentation…\n\nStudy Guide · Practice Workbook · Week 4 readings\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "lecture-presentations/index.html",
+    "href": "lecture-presentations/index.html",
+    "title": "Lecture Presentations",
+    "section": "",
+    "text": "Week 1 — Introduction: Why Quantitative Anthropology? · Pending review\nWeek 2 — Using R, RStudio, and Quarto · Pending review\nWeek 3 — Research Design, Measurement, Data Provenance, and Reproducibility · Pending review\nWeek 4 — Measures of Central Tendency and Dispersion\nWeek 5 — Exploratory Data Analysis and Visualization · Pending review\nWeek 6 — Transformations, Missing Values, and Analytical Decisions · Pending review\nWeek 7 — Probability, Sampling, and Sampling Distributions · Pending review\nWeek 8 — Confidence Intervals and Hypothesis Testing · Pending review\nWeek 9 — Comparing Two Groups: t-tests · Pending review\nWeek 10 — Midterm Break · Midterm break\nWeek 11 — Chi-Square and Tests of Proportions · Pending review\nWeek 12 — Analysis of Variance · Pending review\nWeek 13 — Measures of Association · Pending review\nWeek 14 — Regression Analysis · Pending review\n\n\n\n\n Back to top"
   }
 ]

@@ -1,0 +1,18 @@
+---
+title: Lecture Presentations
+---
+
+- Week 1 — Introduction: Why Quantitative Anthropology? · Pending review
+- Week 2 — Using R, RStudio, and Quarto · Pending review
+- Week 3 — Research Design, Measurement, Data Provenance, and Reproducibility · Pending review
+- [Week 4 — Measures of Central Tendency and Dispersion](week04.qmd)
+- Week 5 — Exploratory Data Analysis and Visualization · Pending review
+- Week 6 — Transformations, Missing Values, and Analytical Decisions · Pending review
+- Week 7 — Probability, Sampling, and Sampling Distributions · Pending review
+- Week 8 — Confidence Intervals and Hypothesis Testing · Pending review
+- Week 9 — Comparing Two Groups: t-tests · Pending review
+- Week 10 — Midterm Break · Midterm break
+- Week 11 — Chi-Square and Tests of Proportions · Pending review
+- Week 12 — Analysis of Variance · Pending review
+- Week 13 — Measures of Association · Pending review
+- Week 14 — Regression Analysis · Pending review

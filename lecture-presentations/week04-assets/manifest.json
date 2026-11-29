@@ -1,0 +1,483 @@
+{
+  "number": 4,
+  "title": "Central Tendency and Dispersion",
+  "version": "Week 4 release",
+  "studyGuide": "../weeks/week04.html",
+  "practice": "../practice-workbooks/week04.html",
+  "pdf": "week04-assets/week04-visual-master.pdf",
+  "slideCount": 40,
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "Central tendency and dispersion",
+      "number": 1,
+      "alt": "How can the same typical vessel size describe very different assemblages? You will learn to read a distribution, choose measures of center and spread, and explain what the data support.",
+      "explanation": "How can the same typical vessel size describe very different assemblages? You will learn to read a distribution, choose measures of center and spread, and explain what the data support.",
+      "keywords": "opening",
+      "artwork": "week04-assets/slide-01-artwork.webp",
+      "preview": "week04-assets/slide-01-preview.webp",
+      "thumb": "week04-assets/slide-01-thumb.webp"
+    },
+    {
+      "id": "slide-02",
+      "title": "From a population to a sample",
+      "number": 2,
+      "alt": "A population is the group about which we want to learn. A sample is the set observed. A parameter describes the population and a statistic summarizes the sample. A larger sample can reduce random sampling error under comparable designs. It cannot repair biased recovery or dependence among measurements.",
+      "explanation": "A population is the group about which we want to learn. A sample is the set observed. A parameter describes the population and a statistic summarizes the sample. A larger sample can reduce random sampling error under comparable designs. It cannot repair biased recovery or dependence among measurements.",
+      "keywords": "sample",
+      "artwork": "week04-assets/slide-02-artwork.webp",
+      "preview": "week04-assets/slide-02-preview.webp",
+      "thumb": "week04-assets/slide-02-thumb.webp"
+    },
+    {
+      "id": "slide-03",
+      "title": "What does one row represent?",
+      "number": 3,
+      "alt": "Start with the unit of analysis and the NOIR scale. Surface finish is nominal: report counts, proportions or mode. Preservation grade is ordinal: report the median category or quartile categories without subtracting category codes. Calendar year has equal intervals but a conventional zero. Ceramic thickness in mm has a meaningful zero. Coding ceramic, lithic and bone as 1, 2 and 3 does not make their average a meaningful material. Multiple fragments can come from one vessel.",
+      "explanation": "Start with the unit of analysis and the NOIR scale. Surface finish is nominal: report counts, proportions or mode. Preservation grade is ordinal: report the median category or quartile categories without subtracting category codes. Calendar year has equal intervals but a conventional zero. Ceramic thickness in mm has a meaningful zero. Coding ceramic, lithic and bone as 1, 2 and 3 does not make their average a meaningful material. Multiple fragments can come from one vessel.",
+      "keywords": "scales",
+      "artwork": "week04-assets/slide-03-artwork.webp",
+      "preview": "week04-assets/slide-03-preview.webp",
+      "thumb": "week04-assets/slide-03-thumb.webp"
+    },
+    {
+      "id": "slide-04",
+      "title": "From measurements to frequencies",
+      "number": 4,
+      "alt": "In this constructed set of 7, 11, 18, 20 and 24 mm, the half-open bins [5,10), [10,15), [15,20) and [20,25) contain 1, 1, 1 and 2 measurements. Relative frequencies are .2, .2, .2 and .4. Cumulative counts are 1, 2, 3 and 5. Every bin is 5 mm wide.",
+      "explanation": "In this constructed set of 7, 11, 18, 20 and 24 mm, the half-open bins [5,10), [10,15), [15,20) and [20,25) contain 1, 1, 1 and 2 measurements. Relative frequencies are .2, .2, .2 and .4. Cumulative counts are 1, 2, 3 and 5. Every bin is 5 mm wide.",
+      "keywords": "frequency",
+      "artwork": "week04-assets/slide-04-artwork.webp",
+      "preview": "week04-assets/slide-04-preview.webp",
+      "thumb": "week04-assets/slide-04-thumb.webp"
+    },
+    {
+      "id": "slide-05",
+      "title": "The choice of bins changes the display",
+      "number": 5,
+      "alt": "Both histograms use the same five measurements. Bin boundaries can change apparent gaps and peaks. Compare groups on the same axis and with consistent bins, and use individual points when a small sample makes counts sparse.",
+      "explanation": "Both histograms use the same five measurements. Bin boundaries can change apparent gaps and peaks. Compare groups on the same axis and with consistent bins, and use individual points when a small sample makes counts sparse.",
+      "keywords": "bins",
+      "artwork": "week04-assets/slide-05-artwork.webp",
+      "preview": "week04-assets/slide-05-preview.webp",
+      "thumb": "week04-assets/slide-05-thumb.webp"
+    },
+    {
+      "id": "slide-06",
+      "title": "Description and inference ask different questions",
+      "number": 6,
+      "alt": "Description summarizes the observations in hand. Statistical inference uses a sampling design or model to reason about a target beyond the observations. A descriptive difference does not itself show that two populations differ or identify the process that produced it.",
+      "explanation": "Description summarizes the observations in hand. Statistical inference uses a sampling design or model to reason about a target beyond the observations. A descriptive difference does not itself show that two populations differ or identify the process that produced it.",
+      "keywords": "claims",
+      "artwork": "week04-assets/slide-06-artwork.webp",
+      "preview": "week04-assets/slide-06-preview.webp",
+      "thumb": "week04-assets/slide-06-thumb.webp"
+    },
+    {
+      "id": "slide-07",
+      "title": "The mode identifies the most frequent value",
+      "number": 7,
+      "alt": "Among eight constructed observations scored as burnished, smoothed or rough, the counts are 4, 3 and 1. Burnished is the mode. Equal highest frequencies give multiple modes. The lecture uses Mohenjo-Daro cube weights to illustrate recurring peaks near doubling weight classes, a pattern worth investigating as a system of standardization. A histogram peak depends on the bins and may differ from the most common exact measurement.",
+      "explanation": "Among eight constructed observations scored as burnished, smoothed or rough, the counts are 4, 3 and 1. Burnished is the mode. Equal highest frequencies give multiple modes. The lecture uses Mohenjo-Daro cube weights to illustrate recurring peaks near doubling weight classes, a pattern worth investigating as a system of standardization. A histogram peak depends on the bins and may differ from the most common exact measurement.",
+      "keywords": "mode",
+      "artwork": "week04-assets/slide-07-artwork.webp",
+      "preview": "week04-assets/slide-07-preview.webp",
+      "thumb": "week04-assets/slide-07-thumb.webp"
+    },
+    {
+      "id": "slide-08",
+      "title": "The median locates the middle rank",
+      "number": 8,
+      "alt": "Sort the observations first. The middle of 7, 11, 18, 20, 24 is 18. Including 28 makes the middle pair 18 and 20, whose average is 19. With ties, use positions rather than requiring strictly half of the observations on each side. For ordinal categories describe middle ranks without averaging category codes.",
+      "explanation": "Sort the observations first. The middle of 7, 11, 18, 20, 24 is 18. Including 28 makes the middle pair 18 and 20, whose average is 19. With ties, use positions rather than requiring strictly half of the observations on each side. For ordinal categories describe middle ranks without averaging category codes.",
+      "keywords": "median",
+      "artwork": "week04-assets/slide-08-artwork.webp",
+      "preview": "week04-assets/slide-08-preview.webp",
+      "thumb": "week04-assets/slide-08-thumb.webp"
+    },
+    {
+      "id": "slide-09",
+      "title": "The mean is a balance point",
+      "number": 9,
+      "alt": "The five observations sum to 80 mm. Dividing by five gives 16 mm. Signed deviations from 16 are −9, −5, +2, +4 and +8 mm. They sum to zero. We write x-bar for a sample mean and μ for a population mean.",
+      "explanation": "The five observations sum to 80 mm. Dividing by five gives 16 mm. Signed deviations from 16 are −9, −5, +2, +4 and +8 mm. They sum to zero. We write x-bar for a sample mean and μ for a population mean.",
+      "keywords": "mean",
+      "artwork": "week04-assets/slide-09-artwork.webp",
+      "preview": "week04-assets/slide-09-preview.webp",
+      "thumb": "week04-assets/slide-09-thumb.webp",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"Sample mean\"><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><msub><mi>x</mi><mi>i</mi></msub></mrow><mi>n</mi></mfrac></math>"
+      ]
+    },
+    {
+      "id": "slide-10",
+      "title": "An extreme value pulls the mean",
+      "number": 10,
+      "alt": "Replacing the highest observation, 24, with 44 changes the mean from 16 to 20 mm. The median stays 18 mm because the middle rank stays at 18. Resistance means the measure changes relatively little under an extreme replacement. It does not imply that the observation was recorded incorrectly.",
+      "explanation": "Replacing the highest observation, 24, with 44 changes the mean from 16 to 20 mm. The median stays 18 mm because the middle rank stays at 18. Resistance means the measure changes relatively little under an extreme replacement. It does not imply that the observation was recorded incorrectly.",
+      "keywords": "pull",
+      "artwork": "week04-assets/slide-10-artwork.webp",
+      "preview": "week04-assets/slide-10-preview.webp",
+      "thumb": "week04-assets/slide-10-thumb.webp"
+    },
+    {
+      "id": "slide-11",
+      "title": "A trimmed mean uses the middle values",
+      "number": 11,
+      "alt": "Trim one value from each end of 7, 11, 18, 20, 44. The 20% trimmed mean is (11 + 18 + 20)/3 = 16.33 mm. In R, mean(x, trim = .2) trims this fraction from each tail. Report the trimming rule and keep the original observations available.",
+      "explanation": "Trim one value from each end of 7, 11, 18, 20, 44. The 20% trimmed mean is (11 + 18 + 20)/3 = 16.33 mm. In R, mean(x, trim = .2) trims this fraction from each tail. Report the trimming rule and keep the original observations available.",
+      "keywords": "trim",
+      "artwork": "week04-assets/slide-11-artwork.webp",
+      "preview": "week04-assets/slide-11-preview.webp",
+      "thumb": "week04-assets/slide-11-thumb.webp"
+    },
+    {
+      "id": "slide-12",
+      "title": "Unequal groups contribute unequal weights",
+      "number": 12,
+      "alt": "Combining two constructed samples requires weighting their means by the number of observations. Three values averaging 10 mm and nine averaging 14 mm give a pooled mean of (3 × 10 + 9 × 14)/12 = 13 mm. Averaging the two group means gives 12 mm and treats each group as equally important. Decide whether the target is an average observation or an average group.",
+      "explanation": "Combining two constructed samples requires weighting their means by the number of observations. Three values averaging 10 mm and nine averaging 14 mm give a pooled mean of (3 × 10 + 9 × 14)/12 = 13 mm. Averaging the two group means gives 12 mm and treats each group as equally important. Decide whether the target is an average observation or an average group.",
+      "keywords": "weighted",
+      "artwork": "week04-assets/slide-12-artwork.webp",
+      "preview": "week04-assets/slide-12-preview.webp",
+      "thumb": "week04-assets/slide-12-thumb.webp"
+    },
+    {
+      "id": "slide-13",
+      "title": "Concept check · An ordinal variable",
+      "number": 13,
+      "alt": "Excavators record preservation as poor, fair, good or excellent. Which summary uses the ordering without assuming equal spacing? A. Mean of codes 1–4. B. Median category. C. Standard deviation of codes 1–4.",
+      "explanation": "Excavators record preservation as poor, fair, good or excellent. Which summary uses the ordering without assuming equal spacing? A. Mean of codes 1–4. B. Median category. C. Standard deviation of codes 1–4.",
+      "keywords": "q1",
+      "artwork": "week04-assets/slide-13-artwork.webp",
+      "preview": "week04-assets/slide-13-preview.webp",
+      "thumb": "week04-assets/slide-13-thumb.webp"
+    },
+    {
+      "id": "slide-14",
+      "title": "Answer · Use the median category",
+      "number": 14,
+      "alt": "B. The median uses rank order. The mode is also meaningful but only uses category frequencies. The mean and standard deviation of codes change if we replace those codes with unequal gaps.",
+      "explanation": "B. The median uses rank order. The mode is also meaningful but only uses category frequencies. The mean and standard deviation of codes change if we replace those codes with unequal gaps.",
+      "keywords": "a1",
+      "artwork": "week04-assets/slide-14-artwork.webp",
+      "preview": "week04-assets/slide-14-preview.webp",
+      "thumb": "week04-assets/slide-14-thumb.webp"
+    },
+    {
+      "id": "slide-15",
+      "title": "Equal centers can hide different spreads",
+      "number": 15,
+      "alt": "Two constructed assemblages have equal means and medians of 16 mm. Sample A is 14, 15, 16, 17, 18. Sample B is 8, 12, 16, 20, 24. Their sample SDs are 1.58 and 6.32 mm. Equal centers do not establish equal standardization.",
+      "explanation": "Two constructed assemblages have equal means and medians of 16 mm. Sample A is 14, 15, 16, 17, 18. Sample B is 8, 12, 16, 20, 24. Their sample SDs are 1.58 and 6.32 mm. Equal centers do not establish equal standardization.",
+      "keywords": "spread",
+      "artwork": "week04-assets/slide-15-artwork.webp",
+      "preview": "week04-assets/slide-15-preview.webp",
+      "thumb": "week04-assets/slide-15-thumb.webp"
+    },
+    {
+      "id": "slide-16",
+      "title": "Range and IQR summarize different spans",
+      "number": 16,
+      "alt": "Percentiles locate positions in the ordered distribution. The first, second and third quartiles are the 25th, 50th and 75th percentiles. For 7, 11, 18, 20 and 24, R's default type-7 quartiles give Q1 = 11, Q2 = 18 and Q3 = 20 mm. Range = 24 − 7 = 17 mm. IQR = 20 − 11 = 9 mm. Replacing 24 by 44 makes the range 37 mm and leaves the IQR at 9 mm. The lecture’s inclusive range is a grouped-data boundary width. Scores 59–75 at unit resolution span 58.5–75.5, giving width 17, while max − min is 16.",
+      "explanation": "Percentiles locate positions in the ordered distribution. The first, second and third quartiles are the 25th, 50th and 75th percentiles. For 7, 11, 18, 20 and 24, R's default type-7 quartiles give Q1 = 11, Q2 = 18 and Q3 = 20 mm. Range = 24 − 7 = 17 mm. IQR = 20 − 11 = 9 mm. Replacing 24 by 44 makes the range 37 mm and leaves the IQR at 9 mm. The lecture’s inclusive range is a grouped-data boundary width. Scores 59–75 at unit resolution span 58.5–75.5, giving width 17, while max − min is 16.",
+      "keywords": "iqr",
+      "artwork": "week04-assets/slide-16-artwork.webp",
+      "preview": "week04-assets/slide-16-preview.webp",
+      "thumb": "week04-assets/slide-16-thumb.webp",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"Interquartile range\"><mi>IQR</mi><mo>=</mo><msub><mi>Q</mi><mn>3</mn></msub><mo>−</mo><msub><mi>Q</mi><mn>1</mn></msub></math>"
+      ]
+    },
+    {
+      "id": "slide-17",
+      "title": "Read a boxplot in layers",
+      "number": 17,
+      "alt": "The box spans Q1 to Q3 and its line marks the median. Under the common 1.5 × IQR convention, whiskers end at the most extreme observed points inside the fences. For the modified series the upper fence is 33.5 mm, so 44 is plotted separately. Inspect its context before deciding whether any exclusion is justified.",
+      "explanation": "The box spans Q1 to Q3 and its line marks the median. Under the common 1.5 × IQR convention, whiskers end at the most extreme observed points inside the fences. For the modified series the upper fence is 33.5 mm, so 44 is plotted separately. Inspect its context before deciding whether any exclusion is justified.",
+      "keywords": "box",
+      "artwork": "week04-assets/slide-17-artwork.webp",
+      "preview": "week04-assets/slide-17-preview.webp",
+      "thumb": "week04-assets/slide-17-thumb.webp"
+    },
+    {
+      "id": "slide-18",
+      "title": "Signed deviations cancel",
+      "number": 18,
+      "alt": "For the 7, 11, 18, 20, 24 mm series, subtract the mean of 16 mm from each value. The signed deviations add to zero. Squaring makes all five contributions nonnegative and gives more weight to distant values.",
+      "explanation": "For the 7, 11, 18, 20, 24 mm series, subtract the mean of 16 mm from each value. The signed deviations add to zero. Squaring makes all five contributions nonnegative and gives more weight to distant values.",
+      "keywords": "dev",
+      "artwork": "week04-assets/slide-18-artwork.webp",
+      "preview": "week04-assets/slide-18-preview.webp",
+      "thumb": "week04-assets/slide-18-thumb.webp"
+    },
+    {
+      "id": "slide-19",
+      "title": "Square, average, then return to mm",
+      "number": 19,
+      "alt": "The squared deviations from the mean are 81, 25, 4, 16 and 64 mm². Their sum is 190 mm². If these are the entire population, variance is 190/5 = 38 mm². As a sample estimate of population variance, use 190/4 = 47.5 mm². Sample SD is √47.5 ≈ 6.89 mm. Estimating the mean leaves n−1 independent deviations. Under independent draws from a population with finite variance, dividing by n−1 makes the sample variance unbiased.",
+      "explanation": "The squared deviations from the mean are 81, 25, 4, 16 and 64 mm². Their sum is 190 mm². If these are the entire population, variance is 190/5 = 38 mm². As a sample estimate of population variance, use 190/4 = 47.5 mm². Sample SD is √47.5 ≈ 6.89 mm. Estimating the mean leaves n−1 independent deviations. Under independent draws from a population with finite variance, dividing by n−1 makes the sample variance unbiased.",
+      "keywords": "square",
+      "artwork": "week04-assets/slide-19-artwork.webp",
+      "preview": "week04-assets/slide-19-preview.webp",
+      "thumb": "week04-assets/slide-19-thumb.webp",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"Sample variance and SD\"><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo>¯</mo></mover><mo>)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>,</mo><mi>s</mi><mo>=</mo><msqrt><msup><mi>s</mi><mn>2</mn></msup></msqrt></math>"
+      ]
+    },
+    {
+      "id": "slide-20",
+      "title": "An empirical rule for bell-shaped data",
+      "number": 20,
+      "alt": "For a normal distribution about 68% of observations lie within one SD of the mean, 95% within two, and 99.7% within three. These are approximate descriptions for near-normal distributions. A mean ± 2 SD span describes the observations' spread. A confidence interval for the mean addresses a different quantity.",
+      "explanation": "For a normal distribution about 68% of observations lie within one SD of the mean, 95% within two, and 99.7% within three. These are approximate descriptions for near-normal distributions. A mean ± 2 SD span describes the observations' spread. A confidence interval for the mean addresses a different quantity.",
+      "keywords": "normal",
+      "artwork": "week04-assets/slide-20-artwork.webp",
+      "preview": "week04-assets/slide-20-preview.webp",
+      "thumb": "week04-assets/slide-20-thumb.webp"
+    },
+    {
+      "id": "slide-21",
+      "title": "Standardize a value by its distance from the mean",
+      "number": 21,
+      "alt": "Subtract the center and divide by the SD. For the constructed five measurements, 24 mm is (24 − 16)/6.89 ≈ 1.16 sample SDs above the mean. Standardization expresses position in SD units and retains the sign. It does not make a skewed distribution normal.",
+      "explanation": "Subtract the center and divide by the SD. For the constructed five measurements, 24 mm is (24 − 16)/6.89 ≈ 1.16 sample SDs above the mean. Standardization expresses position in SD units and retains the sign. It does not make a skewed distribution normal.",
+      "keywords": "z",
+      "artwork": "week04-assets/slide-21-artwork.webp",
+      "preview": "week04-assets/slide-21-preview.webp",
+      "thumb": "week04-assets/slide-21-thumb.webp"
+    },
+    {
+      "id": "slide-22",
+      "title": "MAD measures a typical absolute distance",
+      "number": 22,
+      "alt": "Center at the median of 18 mm. The absolute deviations are 11, 7, 0, 2 and 6 mm, giving a raw MAD of 6 mm. Use mad(x, constant = 1) for this definition. R's default multiplies by 1.4826 to put MAD on an SD-like scale under normality.",
+      "explanation": "Center at the median of 18 mm. The absolute deviations are 11, 7, 0, 2 and 6 mm, giving a raw MAD of 6 mm. Use mad(x, constant = 1) for this definition. R's default multiplies by 1.4826 to put MAD on an SD-like scale under normality.",
+      "keywords": "mad",
+      "artwork": "week04-assets/slide-22-artwork.webp",
+      "preview": "week04-assets/slide-22-preview.webp",
+      "thumb": "week04-assets/slide-22-thumb.webp"
+    },
+    {
+      "id": "slide-23",
+      "title": "CV compares variability relative to a mean",
+      "number": 23,
+      "alt": "For positive ratio-scale measurements, coefficient of variation is 100 × SD / mean. A mean of 10 mm with SD 2 mm and a mean of 20 mm with SD 4 mm both give 20%. CV is meaningful for ratios on a scale with a true zero and becomes unstable near a zero mean. Isotope δ is a relative difference from a reference ratio: δ = 1000 × (R/Rref − 1) ‰. A δ value of zero means the sample ratio equals the reference ratio. The mean is therefore measured relative to a conventional zero, so dividing the SD by it does not provide a meaningful ratio of spread to level for these data. For reported δ values use absolute spread measures in ‰, such as SD or IQR.",
+      "explanation": "For positive ratio-scale measurements, coefficient of variation is 100 × SD / mean. A mean of 10 mm with SD 2 mm and a mean of 20 mm with SD 4 mm both give 20%. CV is meaningful for ratios on a scale with a true zero and becomes unstable near a zero mean. Isotope δ is a relative difference from a reference ratio: δ = 1000 × (R/Rref − 1) ‰. A δ value of zero means the sample ratio equals the reference ratio. The mean is therefore measured relative to a conventional zero, so dividing the SD by it does not provide a meaningful ratio of spread to level for these data. For reported δ values use absolute spread measures in ‰, such as SD or IQR.",
+      "keywords": "cv",
+      "artwork": "week04-assets/slide-23-artwork.webp",
+      "preview": "week04-assets/slide-23-preview.webp",
+      "thumb": "week04-assets/slide-23-thumb.webp",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"Coefficient of variation\"><mi>CV</mi><mo>=</mo><mn>100</mn><mo>×</mo><mfrac><mi>s</mi><mover><mi>x</mi><mo>¯</mo></mover></mfrac><mo>%</mo></math>"
+      ]
+    },
+    {
+      "id": "slide-24",
+      "title": "Let distribution shape guide the summary",
+      "number": 24,
+      "alt": "The long tail defines the direction of skew. A long right tail often pulls the mean above the median and a long left tail can pull it below. Pair mean with SD when these describe the shape well. Consider median with IQR or MAD under skew or extremes. Show the distribution when several clusters make a single center misleading.",
+      "explanation": "The long tail defines the direction of skew. A long right tail often pulls the mean above the median and a long left tail can pull it below. Pair mean with SD when these describe the shape well. Consider median with IQR or MAD under skew or extremes. Show the distribution when several clusters make a single center misleading.",
+      "keywords": "shape",
+      "artwork": "week04-assets/slide-24-artwork.webp",
+      "preview": "week04-assets/slide-24-preview.webp",
+      "thumb": "week04-assets/slide-24-thumb.webp"
+    },
+    {
+      "id": "slide-25",
+      "title": "Skewness and kurtosis describe different features",
+      "number": 25,
+      "alt": "Skewness describes asymmetry. Kurtosis is based on fourth powers of standardized deviations and is sensitive to extreme observations. Symmetric distributions can have very different tail behavior. The schematic compares a normal reference with a standardized t distribution with five degrees of freedom. Both have mean 0 and SD 1, and the t model has heavier tails. Software may report kurtosis or excess kurtosis, which subtracts 3.",
+      "explanation": "Skewness describes asymmetry. Kurtosis is based on fourth powers of standardized deviations and is sensitive to extreme observations. Symmetric distributions can have very different tail behavior. The schematic compares a normal reference with a standardized t distribution with five degrees of freedom. Both have mean 0 and SD 1, and the t model has heavier tails. Software may report kurtosis or excess kurtosis, which subtracts 3.",
+      "keywords": "tails",
+      "artwork": "week04-assets/slide-25-artwork.webp",
+      "preview": "week04-assets/slide-25-preview.webp",
+      "thumb": "week04-assets/slide-25-thumb.webp"
+    },
+    {
+      "id": "slide-26",
+      "title": "A recovery threshold can shift the observed mean",
+      "number": 26,
+      "alt": "In a constructed example the five measured fragments are 7, 11, 18, 20 and 24 mm. Recording only pieces at least 12 mm removes 7 and 11 and increases the mean from 16 to 20.67 mm. This difference was produced by the recording rule. Compare recovery, preservation and minimum-size protocols before interpreting assemblage differences.",
+      "explanation": "In a constructed example the five measured fragments are 7, 11, 18, 20 and 24 mm. Recording only pieces at least 12 mm removes 7 and 11 and increases the mean from 16 to 20.67 mm. This difference was produced by the recording rule. Compare recovery, preservation and minimum-size protocols before interpreting assemblage differences.",
+      "keywords": "threshold",
+      "artwork": "week04-assets/slide-26-artwork.webp",
+      "preview": "week04-assets/slide-26-preview.webp",
+      "thumb": "week04-assets/slide-26-thumb.webp"
+    },
+    {
+      "id": "slide-27",
+      "title": "Variation can inform research on standardization",
+      "number": 27,
+      "alt": "First consider fossil dimensions. Plavcan compares relative size variation in fossil and living samples while evaluating small samples, sex and species mixtures, and the dimensions measured. Then consider archaeological production: compare like dimensions of projectile points, ceramics or bricks within comparable contexts. Low spread can be consistent with standardization. Recovery, sorting and measurement can also reduce apparent spread. For mortuary assemblages, boxplots can describe unequal distributions of grave goods before explaining their origin. The lecture’s numerical CV examples are illustrative, with no universal cutoff for species mixing or craft specialization.",
+      "explanation": "First consider fossil dimensions. Plavcan compares relative size variation in fossil and living samples while evaluating small samples, sex and species mixtures, and the dimensions measured. Then consider archaeological production: compare like dimensions of projectile points, ceramics or bricks within comparable contexts. Low spread can be consistent with standardization. Recovery, sorting and measurement can also reduce apparent spread. For mortuary assemblages, boxplots can describe unequal distributions of grave goods before explaining their origin. The lecture’s numerical CV examples are illustrative, with no universal cutoff for species mixing or craft specialization.",
+      "keywords": "applications",
+      "artwork": "week04-assets/slide-27-artwork.webp",
+      "preview": "week04-assets/slide-27-preview.webp",
+      "thumb": "week04-assets/slide-27-thumb.webp"
+    },
+    {
+      "id": "slide-28",
+      "title": "Concept check · A large measurement",
+      "number": 28,
+      "alt": "A constructed assemblage changes from 7, 11, 18, 20, 24 to 7, 11, 18, 20, 44 mm. Which pair is unchanged? A. Mean and SD. B. Range and SD. C. Median and IQR.",
+      "explanation": "A constructed assemblage changes from 7, 11, 18, 20, 24 to 7, 11, 18, 20, 44 mm. Which pair is unchanged? A. Mean and SD. B. Range and SD. C. Median and IQR.",
+      "keywords": "q2",
+      "artwork": "week04-assets/slide-28-artwork.webp",
+      "preview": "week04-assets/slide-28-preview.webp",
+      "thumb": "week04-assets/slide-28-thumb.webp"
+    },
+    {
+      "id": "slide-29",
+      "title": "Answer · Median and IQR",
+      "number": 29,
+      "alt": "C. The middle three ranks stay at 11, 18 and 20 mm. Median and IQR stay at 18 and 9 mm. The right endpoint changes, and the mean, range and sample SD increase.",
+      "explanation": "C. The middle three ranks stay at 11, 18 and 20 mm. Median and IQR stay at 18 and 9 mm. The right endpoint changes, and the mean, range and sample SD increase.",
+      "keywords": "a2",
+      "artwork": "week04-assets/slide-29-artwork.webp",
+      "preview": "week04-assets/slide-29-preview.webp",
+      "thumb": "week04-assets/slide-29-thumb.webp"
+    },
+    {
+      "id": "slide-30",
+      "title": "What can bone collagen tell us about diet?",
+      "number": 30,
+      "alt": "El Argar society flourished in southeastern Spain around 2200–1550 cal BCE. Knipper et al. (2020, PLOS ONE 15:e0229398) compare the large fortified center La Bastida and the smaller settlement of Gatas. The study measured carbon and nitrogen isotope values in charred cereals and in human and animal bone collagen. Compare the plant, animal and human evidence before inferring dietary differences.",
+      "explanation": "El Argar society flourished in southeastern Spain around 2200–1550 cal BCE. Knipper et al. (2020, PLOS ONE 15:e0229398) compare the large fortified center La Bastida and the smaller settlement of Gatas. The study measured carbon and nitrogen isotope values in charred cereals and in human and animal bone collagen. Compare the plant, animal and human evidence before inferring dietary differences.",
+      "keywords": "case",
+      "artwork": "week04-assets/slide-30-artwork.webp",
+      "preview": "week04-assets/slide-30-preview.webp",
+      "thumb": "week04-assets/slide-30-thumb.webp"
+    },
+    {
+      "id": "slide-31",
+      "title": "Carbon and nitrogen record different pathways",
+      "number": 31,
+      "alt": "δ¹³C reflects the carbon isotope composition of dietary inputs and can distinguish some food webs. δ¹⁵N can vary with trophic position, breastfeeding and plant baselines shaped by manuring. In Knipper et al., higher human values at La Bastida cannot be interpreted as a simple difference in meat intake. The authors assessed grains and animals as well as human collagen. The measured collagen values are in ‰ relative to reference standards.",
+      "explanation": "δ¹³C reflects the carbon isotope composition of dietary inputs and can distinguish some food webs. δ¹⁵N can vary with trophic position, breastfeeding and plant baselines shaped by manuring. In Knipper et al., higher human values at La Bastida cannot be interpreted as a simple difference in meat intake. The authors assessed grains and animals as well as human collagen. The measured collagen values are in ‰ relative to reference standards.",
+      "keywords": "isotopes",
+      "artwork": "week04-assets/slide-31-artwork.webp",
+      "preview": "week04-assets/slide-31-preview.webp",
+      "thumb": "week04-assets/slide-31-thumb.webp"
+    },
+    {
+      "id": "slide-32",
+      "title": "Audit the observations before summarizing",
+      "number": 32,
+      "alt": "Knipper et al. sampled 75 human individuals (52 at La Bastida and 23 at Gatas). After collagen-quality screening, the teaching CSV retains 69 individuals: 48 at La Bastida and 21 at Gatas. One row represents one retained individual. Check source identifiers, site counts and missingness for each isotope. The lecture pools δ¹³C only for a descriptive demonstration. Keep site labels and both isotope variables for the workbook comparison.",
+      "explanation": "Knipper et al. sampled 75 human individuals (52 at La Bastida and 23 at Gatas). After collagen-quality screening, the teaching CSV retains 69 individuals: 48 at La Bastida and 21 at Gatas. One row represents one retained individual. Check source identifiers, site counts and missingness for each isotope. The lecture pools δ¹³C only for a descriptive demonstration. Keep site labels and both isotope variables for the workbook comparison.",
+      "keywords": "audit",
+      "artwork": "week04-assets/slide-32-artwork.webp",
+      "preview": "week04-assets/slide-32-preview.webp",
+      "thumb": "week04-assets/slide-32-thumb.webp"
+    },
+    {
+      "id": "slide-33",
+      "title": "Look at shape before picking a summary",
+      "number": 33,
+      "alt": "Histogram of pooled human bone-collagen δ¹³C for 69 individuals from La Bastida and Gatas. The horizontal axis shows δ¹³C in per mille and the vertical axis shows counts. From −20.0 to −17.0‰, the six 0.5‰ bins contain 4, 26, 21, 11, 4, 3 observations from left to right. The tallest bar spans −19.5 to −19.0‰. Most observations cluster between −19.5 and −18.5‰, with a longer tail toward higher (less negative) values. Dots below the axis mark individual observations. The solid blue line marks the mean (-18.81‰) and the dashed amber line marks the median (-18.91‰).",
+      "explanation": "Each dot is a reported human δ¹³C measurement from the course CSV, with the two sites pooled for this demonstration. Bins are fixed at 0.5‰. The lines show the sample mean and median. Pooling is useful for practicing description but can conceal site, age or chronological patterns.",
+      "keywords": "empirical",
+      "artwork": "week04-assets/slide-33-artwork.webp",
+      "preview": "week04-assets/slide-33-preview.webp",
+      "thumb": "week04-assets/slide-33-thumb.webp"
+    },
+    {
+      "id": "slide-34",
+      "title": "Calculate and visualize the same data in R",
+      "number": 34,
+      "alt": "From the extracted workbook project root, the alternate path is data/knipper2020_humans.csv. The displayed example uses the repository-root path assignments/assignment01_knipper_descriptive/data/knipper2020_humans.csv. Check file existence, dimensions, columns, site counts and missingness. Run the displayed code from the ANTH418 repository root, the directory containing _quarto.yml. The code reads the Assignment 1 teaching CSV and computes a short pooled δ¹³C summary and matching histogram. Base R sd() uses n−1 and IQR() uses type-7 quantiles by default.",
+      "explanation": "From the extracted workbook project root, the alternate path is data/knipper2020_humans.csv. The displayed example uses the repository-root path assignments/assignment01_knipper_descriptive/data/knipper2020_humans.csv. Check file existence, dimensions, columns, site counts and missingness. Run the displayed code from the ANTH418 repository root, the directory containing _quarto.yml. The code reads the Assignment 1 teaching CSV and computes a short pooled δ¹³C summary and matching histogram. Base R sd() uses n−1 and IQR() uses type-7 quantiles by default.",
+      "keywords": "r",
+      "artwork": "week04-assets/slide-34-artwork.webp",
+      "preview": "week04-assets/slide-34-preview.webp",
+      "thumb": "week04-assets/slide-34-thumb.webp",
+      "code": "# Run from the ANTH418 repository root (with _quarto.yml).\npath <- file.path(\"assignments\", \"assignment01_knipper_descriptive\",\n                  \"data\", \"knipper2020_humans.csv\")\nd <- read.csv(path)\nx <- d$d13c[!is.na(d$d13c)]\nc(n = length(x), mean = mean(x), median = median(x),\n  sd = sd(x), IQR = IQR(x))\nhist(x, breaks = seq(floor(2 * min(x))/2,\n                    ceiling(2 * max(x))/2, by = .5),\n     right = FALSE, xlab = \"δ13C (‰)\", main = \"\")"
+    },
+    {
+      "id": "slide-35",
+      "title": "Reshape measurements without losing their identity",
+      "number": 35,
+      "alt": "Retain an individual identifier and site, then use pivot_longer() to put d13c and d15n into isotope and value columns. Two long rows can refer to one individual. Count usable measurements within each site and isotope. Inspect faceted histograms before summarizing. Keep bin edges and x-axis limits comparable across sites within each isotope. The workbook uses 12 bins. The pooled demonstration uses separately documented 0.5‰ bins.",
+      "explanation": "Retain an individual identifier and site, then use pivot_longer() to put d13c and d15n into isotope and value columns. Two long rows can refer to one individual. Count usable measurements within each site and isotope. Inspect faceted histograms before summarizing. Keep bin edges and x-axis limits comparable across sites within each isotope. The workbook uses 12 bins. The pooled demonstration uses separately documented 0.5‰ bins.",
+      "keywords": "reshape",
+      "artwork": "week04-assets/slide-35-artwork.webp",
+      "preview": "week04-assets/slide-35-preview.webp",
+      "thumb": "week04-assets/slide-35-thumb.webp"
+    },
+    {
+      "id": "slide-36",
+      "title": "Summarize groups on a common scale",
+      "number": 36,
+      "alt": "Use group_by(site, isotope) and summarise() for usable n, mean, median, sample SD, Q1, Q3, IQR, raw MAD, minimum, maximum and range. The companion code demonstrates the pattern on constructed groups A and B. Compare histograms and boxplots, compare mean with median and SD with IQR, and inspect flagged values in their original rows before deciding how to handle them. Keep precision in calculations and round only for display. Use the workbook for the real site-by-isotope comparison.",
+      "explanation": "Use group_by(site, isotope) and summarise() for usable n, mean, median, sample SD, Q1, Q3, IQR, raw MAD, minimum, maximum and range. The companion code demonstrates the pattern on constructed groups A and B. Compare histograms and boxplots, compare mean with median and SD with IQR, and inspect flagged values in their original rows before deciding how to handle them. Keep precision in calculations and round only for display. Use the workbook for the real site-by-isotope comparison.",
+      "keywords": "grouped",
+      "artwork": "week04-assets/slide-36-artwork.webp",
+      "preview": "week04-assets/slide-36-preview.webp",
+      "thumb": "week04-assets/slide-36-thumb.webp",
+      "code": "library(dplyr)\nvessels <- tibble(context = rep(c(\"A\", \"B\"), each = 5),\n                  mm = c(14, 15, 16, 17, 18, 8, 12, 16, 20, 24))\nvessels |>\n  group_by(context) |>\n  summarise(n = sum(!is.na(mm)), mean = mean(mm), median = median(mm),\n            sd = sd(mm), q1 = quantile(mm, .25), q3 = quantile(mm, .75),\n            iqr = IQR(mm), mad = mad(mm, constant = 1),\n            min = min(mm), max = max(mm), range = max(mm) - min(mm))"
+    },
+    {
+      "id": "slide-37",
+      "title": "A statistical result and an archaeological claim",
+      "number": 37,
+      "alt": "The pooled summary characterizes the retained individuals. It cannot isolate the mechanism producing the distribution. Age, dietary baseline, chronology and preservation can all affect the observed composition. The published study used animal and plant isotope measurements to evaluate site-specific dietary baselines. The authors interpreted the combined evidence as consistent with a largely barley-based diet with some contribution from animal products. The pooled chart here does not reproduce that analysis. For site comparisons, inspect comparable distributions and report usable counts before making claims.",
+      "explanation": "The pooled summary characterizes the retained individuals. It cannot isolate the mechanism producing the distribution. Age, dietary baseline, chronology and preservation can all affect the observed composition. The published study used animal and plant isotope measurements to evaluate site-specific dietary baselines. The authors interpreted the combined evidence as consistent with a largely barley-based diet with some contribution from animal products. The pooled chart here does not reproduce that analysis. For site comparisons, inspect comparable distributions and report usable counts before making claims.",
+      "keywords": "interpret",
+      "artwork": "week04-assets/slide-37-artwork.webp",
+      "preview": "week04-assets/slide-37-preview.webp",
+      "thumb": "week04-assets/slide-37-thumb.webp"
+    },
+    {
+      "id": "slide-38",
+      "title": "Concept check · What does a mean establish?",
+      "number": 38,
+      "alt": "After pooling two sites, you have one mean δ¹³C for all measured individuals. What can you conclude? A. The populations ate the same foods. B. The arithmetic center of the observed pooled values. C. The cause of differences among individuals.",
+      "explanation": "After pooling two sites, you have one mean δ¹³C for all measured individuals. What can you conclude? A. The populations ate the same foods. B. The arithmetic center of the observed pooled values. C. The cause of differences among individuals.",
+      "keywords": "q3",
+      "artwork": "week04-assets/slide-38-artwork.webp",
+      "preview": "week04-assets/slide-38-preview.webp",
+      "thumb": "week04-assets/slide-38-thumb.webp"
+    },
+    {
+      "id": "slide-39",
+      "title": "Answer · Report what was summarized",
+      "number": 39,
+      "alt": "B. A pooled mean describes the arithmetic center of the reported values. It carries neither a site comparison nor direct evidence about which foods produced the observed values.",
+      "explanation": "B. A pooled mean describes the arithmetic center of the reported values. It carries neither a site comparison nor direct evidence about which foods produced the observed values.",
+      "keywords": "a3",
+      "artwork": "week04-assets/slide-39-artwork.webp",
+      "preview": "week04-assets/slide-39-preview.webp",
+      "thumb": "week04-assets/slide-39-thumb.webp"
+    },
+    {
+      "id": "slide-40",
+      "title": "Choose, calculate, and interpret",
+      "number": 40,
+      "alt": "Inspect the unit, scale, missingness and distribution. Choose and compute summaries, inspect the plots, and explain the archaeological limits. Practice in the workbook, then restart R and render from a clean session using project-relative paths. Ask what you measured, which result matters, what interpretation is consistent with the data, and which claim would need more evidence.",
+      "explanation": "Inspect the unit, scale, missingness and distribution. Choose and compute summaries, inspect the plots, and explain the archaeological limits. Practice in the workbook, then restart R and render from a clean session using project-relative paths. Ask what you measured, which result matters, what interpretation is consistent with the data, and which claim would need more evidence.",
+      "keywords": "finish",
+      "artwork": "week04-assets/slide-40-artwork.webp",
+      "preview": "week04-assets/slide-40-preview.webp",
+      "thumb": "week04-assets/slide-40-thumb.webp"
+    }
+  ],
+  "sections": [
+    {
+      "title": "From observations to distributions",
+      "start": 1
+    },
+    {
+      "title": "Locate the center",
+      "start": 7
+    },
+    {
+      "title": "Measure spread",
+      "start": 15
+    },
+    {
+      "title": "Case study: El Argar diets",
+      "start": 30
+    }
+  ]
+}
