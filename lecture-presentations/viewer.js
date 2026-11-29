@@ -18,7 +18,7 @@ export function mount(root, lecture) {
     return modes.includes(explicit) ? explicit : modes.includes(saved) ? saved : defaultMode();
   };
   const indexFromURL = () => {
-    const linked = slides.findIndex(slide => location.hash === "#" + slide.id);
+    const linked = slides.findIndex(slide => [slide.id, ...(slide.aliases || [])].some(id => location.hash === "#" + id));
     const saved = Number(storage("getItem", "progress"));
     return linked >= 0 ? linked : Number.isInteger(saved) && saved >= 0 && saved < slides.length ? saved : 0;
   };
@@ -99,7 +99,7 @@ export function mount(root, lecture) {
   }
 
   function companion(slide) {
-    const details = make("details", {className: "lv-companion"},
+    const details = make("details", {className: "lv-companion", open: slide.expanded === true},
       make("summary", {textContent: "Slide explanation"}));
     for (const paragraph of slide.explanation.split("\n\n")) {
       details.append(make("p", {textContent: paragraph}));
@@ -244,6 +244,8 @@ export function mount(root, lecture) {
     stage.replaceChildren(artwork(slides[index], false));
     if (focused) stage.firstChild.focus({preventScroll: true});
     currentText.replaceChildren(companion(slides[index]));
+    if (slides[index].expanded) single.prepend(currentText);
+    else stage.after(currentText);
     thumbs.querySelector("[aria-current]")?.removeAttribute("aria-current");
     const thumbnail = thumbnailButtons[index];
     thumbnail.setAttribute("aria-current", "true");
@@ -322,8 +324,11 @@ export function mount(root, lecture) {
           event.preventDefault();
           navigate(slide.number - 1);
         };
+        const image = artwork(slide, true);
+        const explanation = companion(slide);
+        const content = slide.expanded ? [explanation, image] : [image, explanation];
         const article = make("article", {id: slide.id, className: "lv-slide"},
-          make("h2", {}, link), artwork(slide, true), companion(slide));
+          make("h2", {}, link), ...content);
         articles.push(article);
         scroll.append(article);
       });

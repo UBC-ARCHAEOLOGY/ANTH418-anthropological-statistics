@@ -1,0 +1,24 @@
+---
+title: "Week 5 — Exploratory Data Analysis and Visualization"
+toc: false
+page-layout: full
+css: viewer.css
+---
+
+```{=html}
+<div class="lecture-viewer" id="lecture-viewer"><p role="status">Loading presentation…</p></div>
+<script type="module">
+import {mount} from "./viewer.js";
+const root = document.getElementById("lecture-viewer");
+try {
+  const response = await fetch("./week05-assets/manifest.json");
+  if (!response.ok) throw new Error(response.statusText);
+  mount(root, await response.json());
+} catch (error) {
+  root.textContent = "The presentation could not load. Serve the site over HTTP and reload.";
+  console.error(error);
+}
+</script>
+```
+
+[Study Guide](../weeks/week05.qmd) · [Practice Workbook](../practice-workbooks/week05.qmd) · [Week 5 readings](../syllabus.qmd#week-5-5-7-october-2026)

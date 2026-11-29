@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #faf8f2"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="155.20896" transform="rotate(-0 184.7808 155.20896)">Standardized position</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="155.20896" transform="rotate(-0 465.408 155.20896)">Language A</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="155.20896" transform="rotate(-0 746.0352 155.20896)">Language B</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_2">
+     <path d="M 160.092675 239.667648 
+L 209.468925 239.667648 
+Q 217.168925 239.667648 217.168925 231.967648 
+L 217.168925 218.418273 
+Q 217.168925 210.718273 209.468925 210.718273 
+L 160.092675 210.718273 
+Q 152.392675 210.718273 152.392675 218.418273 
+L 152.392675 231.967648 
+Q 152.392675 239.667648 160.092675 239.667648 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="229.056085" transform="rotate(-0 184.7808 229.056085)">Mother</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_3">
+     <path d="M 447.918937 239.667648 
+L 482.897062 239.667648 
+Q 490.597062 239.667648 490.597062 231.967648 
+L 490.597062 218.418273 
+Q 490.597062 210.718273 482.897062 210.718273 
+L 447.918937 210.718273 
+Q 440.218937 210.718273 440.218937 218.418273 
+L 440.218937 231.967648 
+Q 440.218937 239.667648 447.918937 239.667648 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="229.056085" transform="rotate(-0 465.408 229.056085)">luma</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_4">
+     <path d="M 732.913481 239.667648 
+L 759.156919 239.667648 
+Q 766.856919 239.667648 766.856919 231.967648 
+L 766.856919 218.418273 
+Q 766.856919 210.718273 759.156919 210.718273 
+L 732.913481 210.718273 
+Q 725.213481 210.718273 725.213481 218.418273 
+L 725.213481 231.967648 
+Q 725.213481 239.667648 732.913481 239.667648 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="229.056085" transform="rotate(-0 746.0352 229.056085)">tavi</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_5">
+     <path d="M 132.829862 402.030528 
+L 236.731738 402.030528 
+Q 244.431737 402.030528 244.431737 394.330528 
+L 244.431737 380.781153 
+Q 244.431737 373.081153 236.731738 373.081153 
+L 132.829862 373.081153 
+Q 125.129862 373.081153 125.129862 380.781153 
+L 125.129862 394.330528 
+Q 125.129862 402.030528 132.829862 402.030528 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="391.418965" transform="rotate(-0 184.7808 391.418965)">Mother’s sister</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_6">
+     <path d="M 447.918937 402.030528 
+L 482.897062 402.030528 
+Q 490.597062 402.030528 490.597062 394.330528 
+L 490.597062 380.781153 
+Q 490.597062 373.081153 482.897062 373.081153 
+L 447.918937 373.081153 
+Q 440.218937 373.081153 440.218937 380.781153 
+L 440.218937 394.330528 
+Q 440.218937 402.030528 447.918937 402.030528 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="391.418965" transform="rotate(-0 465.408 391.418965)">luma</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_7">
+     <path d="M 730.257856 402.030528 
+L 761.812544 402.030528 
+Q 769.512544 402.030528 769.512544 394.330528 
+L 769.512544 380.781153 
+Q 769.512544 373.081153 761.812544 373.081153 
+L 730.257856 373.081153 
+Q 722.557856 373.081153 722.557856 380.781153 
+L 722.557856 394.330528 
+Q 722.557856 402.030528 730.257856 402.030528 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="391.418965" transform="rotate(-0 746.0352 391.418965)">neta</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="fill: #087777; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="55.296" y="31.104" transform="rotate(-0 55.296 31.104)">ANTH418  /  WEEK 05</text>
+  </g>
+  <g id="text_11">
+   <text style="fill: #17324a; font: 700 24px 'DejaVu Sans'; text-anchor: start" x="55.296" y="69.984" transform="rotate(-0 55.296 69.984)">One genealogical grid can reveal different term groupings</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #17324a; font: 11px 'DejaVu Sans'; text-anchor: start" x="55.296" y="480.5568" transform="rotate(-0 55.296 480.5568)">Constructed terms. Repeated 'luma' in Language A shows a shared term; Language B uses distinct terms.</text>
+  </g>
+ </g>
+</svg>

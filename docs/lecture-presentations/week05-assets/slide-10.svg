@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #faf8f2"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="155.20896" transform="rotate(-0 184.7808 155.20896)">Variables</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="155.20896" transform="rotate(-0 465.408 155.20896)">Question</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="155.20896" transform="rotate(-0 746.0352 155.20896)">Display</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_2">
+     <path d="M 152.803925 239.667648 
+L 216.757675 239.667648 
+Q 224.457675 239.667648 224.457675 231.967648 
+L 224.457675 218.418273 
+Q 224.457675 210.718273 216.757675 210.718273 
+L 152.803925 210.718273 
+Q 145.103925 210.718273 145.103925 218.418273 
+L 145.103925 231.967648 
+Q 145.103925 239.667648 152.803925 239.667648 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="229.056085" transform="rotate(-0 184.7808 229.056085)">Category</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_3">
+     <path d="M 413.707531 239.667648 
+L 517.108469 239.667648 
+Q 524.808469 239.667648 524.808469 231.967648 
+L 524.808469 218.418273 
+Q 524.808469 210.718273 517.108469 210.718273 
+L 413.707531 210.718273 
+Q 406.007531 210.718273 406.007531 218.418273 
+L 406.007531 231.967648 
+Q 406.007531 239.667648 413.707531 239.667648 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="229.056085" transform="rotate(-0 465.408 229.056085)">How common?</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="325.0944" y="230.159835" transform="rotate(-0 325.0944 230.159835)">→</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_4">
+     <path d="M 713.643794 239.667648 
+L 778.426606 239.667648 
+Q 786.126606 239.667648 786.126606 231.967648 
+L 786.126606 218.418273 
+Q 786.126606 210.718273 778.426606 210.718273 
+L 713.643794 210.718273 
+Q 705.943794 210.718273 705.943794 218.418273 
+L 705.943794 231.967648 
+Q 705.943794 239.667648 713.643794 239.667648 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="229.056085" transform="rotate(-0 746.0352 229.056085)">Bar chart</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="605.7216" y="230.159835" transform="rotate(-0 605.7216 230.159835)">→</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_5">
+     <path d="M 109.167675 293.788607 
+L 260.393925 293.788607 
+Q 268.093925 293.788607 268.093925 286.088607 
+L 268.093925 272.539232 
+Q 268.093925 264.839232 260.393925 264.839232 
+L 109.167675 264.839232 
+Q 101.467675 264.839232 101.467675 272.539232 
+L 101.467675 286.088607 
+Q 101.467675 293.788607 109.167675 293.788607 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="283.177045" transform="rotate(-0 184.7808 283.177045)">One numeric variable</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_6">
+     <path d="M 401.186281 293.788607 
+L 529.629719 293.788607 
+Q 537.329719 293.788607 537.329719 286.088607 
+L 537.329719 272.539232 
+Q 537.329719 264.839232 529.629719 264.839232 
+L 401.186281 264.839232 
+Q 393.486281 264.839232 393.486281 272.539232 
+L 393.486281 286.088607 
+Q 393.486281 293.788607 401.186281 293.788607 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="283.177045" transform="rotate(-0 465.408 283.177045)">What distribution?</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="325.0944" y="284.280795" transform="rotate(-0 325.0944 284.280795)">→</text>
+   </g>
+   <g id="text_12">
+    <g id="patch_7">
+     <path d="M 676.847856 293.788607 
+L 815.222544 293.788607 
+Q 822.922544 293.788607 822.922544 286.088607 
+L 822.922544 272.539232 
+Q 822.922544 264.839232 815.222544 264.839232 
+L 676.847856 264.839232 
+Q 669.147856 264.839232 669.147856 272.539232 
+L 669.147856 286.088607 
+Q 669.147856 293.788607 676.847856 293.788607 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="283.177045" transform="rotate(-0 746.0352 283.177045)">Histogram / boxplot</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="605.7216" y="284.280795" transform="rotate(-0 605.7216 284.280795)">→</text>
+   </g>
+   <g id="text_14">
+    <g id="patch_8">
+     <path d="M 114.057831 347.909567 
+L 255.503769 347.909567 
+Q 263.203769 347.909567 263.203769 340.209567 
+L 263.203769 326.660192 
+Q 263.203769 318.960193 255.503769 318.960193 
+L 114.057831 318.960193 
+Q 106.357831 318.960193 106.357831 326.660192 
+L 106.357831 340.209567 
+Q 106.357831 347.909567 114.057831 347.909567 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="337.298005" transform="rotate(-0 184.7808 337.298005)">Numeric + category</text>
+   </g>
+   <g id="text_15">
+    <g id="patch_9">
+     <path d="M 388.543625 347.909567 
+L 542.272375 347.909567 
+Q 549.972375 347.909567 549.972375 340.209567 
+L 549.972375 326.660192 
+Q 549.972375 318.960193 542.272375 318.960193 
+L 388.543625 318.960193 
+Q 380.843625 318.960193 380.843625 326.660192 
+L 380.843625 340.209567 
+Q 380.843625 347.909567 388.543625 347.909567 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="337.298005" transform="rotate(-0 465.408 337.298005)">How do groups differ?</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="325.0944" y="338.401755" transform="rotate(-0 325.0944 338.401755)">→</text>
+   </g>
+   <g id="text_17">
+    <g id="patch_10">
+     <path d="M 687.7952 347.909567 
+L 804.2752 347.909567 
+Q 811.9752 347.909567 811.9752 340.209567 
+L 811.9752 326.660192 
+Q 811.9752 318.960193 804.2752 318.960193 
+L 687.7952 318.960193 
+Q 680.0952 318.960193 680.0952 326.660192 
+L 680.0952 340.209567 
+Q 680.0952 347.909567 687.7952 347.909567 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="337.298005" transform="rotate(-0 746.0352 337.298005)">Boxplot + points</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="605.7216" y="338.401755" transform="rotate(-0 605.7216 338.401755)">→</text>
+   </g>
+   <g id="text_19">
+    <g id="patch_11">
+     <path d="M 106.646581 402.030528 
+L 262.915019 402.030528 
+Q 270.615019 402.030528 270.615019 394.330528 
+L 270.615019 380.781153 
+Q 270.615019 373.081153 262.915019 373.081153 
+L 106.646581 373.081153 
+Q 98.946581 373.081153 98.946581 380.781153 
+L 98.946581 394.330528 
+Q 98.946581 402.030528 106.646581 402.030528 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="391.418965" transform="rotate(-0 184.7808 391.418965)">Two numeric variables</text>
+   </g>
+   <g id="text_20">
+    <g id="patch_12">
+     <path d="M 367.566594 402.030528 
+L 563.249406 402.030528 
+Q 570.949406 402.030528 570.949406 394.330528 
+L 570.949406 380.781153 
+Q 570.949406 373.081153 563.249406 373.081153 
+L 367.566594 373.081153 
+Q 359.866594 373.081153 359.866594 380.781153 
+L 359.866594 394.330528 
+Q 359.866594 402.030528 367.566594 402.030528 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="391.418965" transform="rotate(-0 465.408 391.418965)">How do they vary together?</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="325.0944" y="392.522715" transform="rotate(-0 325.0944 392.522715)">→</text>
+   </g>
+   <g id="text_22">
+    <g id="patch_13">
+     <path d="M 707.363481 402.030528 
+L 784.706919 402.030528 
+Q 792.406919 402.030528 792.406919 394.330528 
+L 792.406919 380.781153 
+Q 792.406919 373.081153 784.706919 373.081153 
+L 707.363481 373.081153 
+Q 699.663481 373.081153 699.663481 380.781153 
+L 699.663481 394.330528 
+Q 699.663481 402.030528 707.363481 402.030528 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="391.418965" transform="rotate(-0 746.0352 391.418965)">Scatterplot</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="605.7216" y="392.522715" transform="rotate(-0 605.7216 392.522715)">→</text>
+   </g>
+  </g>
+  <g id="text_24">
+   <text style="fill: #087777; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="55.296" y="31.104" transform="rotate(-0 55.296 31.104)">ANTH418  /  WEEK 05</text>
+  </g>
+  <g id="text_25">
+   <text style="fill: #17324a; font: 700 24px 'DejaVu Sans'; text-anchor: start" x="55.296" y="69.984" transform="rotate(-0 55.296 69.984)">Pick the first graphic from the variables</text>
+  </g>
+  <g id="text_26">
+   <text style="fill: #17324a; font: 11px 'DejaVu Sans'; text-anchor: start" x="55.296" y="480.5568" transform="rotate(-0 55.296 480.5568)">Use facets or colour to add a grouping variable when it serves the comparison.</text>
+  </g>
+ </g>
+</svg>

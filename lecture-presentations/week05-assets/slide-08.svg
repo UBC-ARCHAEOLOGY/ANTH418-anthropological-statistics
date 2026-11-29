@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #faf8f2"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="155.20896" transform="rotate(-0 184.7808 155.20896)">Global mapping</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="155.20896" transform="rotate(-0 465.408 155.20896)">Layer</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="155.20896" transform="rotate(-0 746.0352 155.20896)">Layer encodings</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_2">
+     <path d="M 132.230487 248.569898 
+L 237.331112 248.569898 
+Q 245.031113 248.569898 245.031113 240.869898 
+L 245.031113 209.516023 
+Q 245.031113 201.816023 237.331112 201.816023 
+L 132.230487 201.816023 
+Q 124.530487 201.816023 124.530487 209.516023 
+L 124.530487 240.869898 
+Q 124.530487 248.569898 132.230487 248.569898 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'" transform="translate(138.487831 220.153835)">x: macroarea</text>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'" transform="translate(132.230487 237.958335)">y: record count</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_3">
+     <path d="M 438.981906 239.667648 
+L 491.834094 239.667648 
+Q 499.534094 239.667648 499.534094 231.967648 
+L 499.534094 218.418273 
+Q 499.534094 210.718273 491.834094 210.718273 
+L 438.981906 210.718273 
+Q 431.281906 210.718273 431.281906 218.418273 
+L 431.281906 231.967648 
+Q 431.281906 239.667648 438.981906 239.667648 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="229.056085" transform="rotate(-0 465.408 229.056085)">Boxplot</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="325.0944" y="230.159835" transform="rotate(-0 325.0944 230.159835)">→</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_4">
+     <path d="M 717.373481 248.569898 
+L 774.696919 248.569898 
+Q 782.396919 248.569898 782.396919 240.869898 
+L 782.396919 209.516023 
+Q 782.396919 201.816023 774.696919 201.816023 
+L 717.373481 201.816023 
+Q 709.673481 201.816023 709.673481 209.516023 
+L 709.673481 240.869898 
+Q 709.673481 248.569898 717.373481 248.569898 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'" transform="translate(720.129731 220.153835)">x and y</text>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'" transform="translate(717.373481 237.958335)">Fixed fill</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="605.7216" y="230.159835" transform="rotate(-0 605.7216 230.159835)">→</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_5">
+     <path d="M 132.230487 410.932777 
+L 237.331112 410.932777 
+Q 245.031113 410.932777 245.031113 403.232777 
+L 245.031113 371.878902 
+Q 245.031113 364.178902 237.331112 364.178902 
+L 132.230487 364.178902 
+Q 124.530487 364.178902 124.530487 371.878902 
+L 124.530487 403.232777 
+Q 124.530487 410.932777 132.230487 410.932777 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'" transform="translate(138.487831 382.516715)">x: macroarea</text>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'" transform="translate(132.230487 400.321215)">y: record count</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_6">
+     <path d="M 416.408 402.030528 
+L 514.408 402.030528 
+Q 522.108 402.030528 522.108 394.330528 
+L 522.108 380.781153 
+Q 522.108 373.081153 514.408 373.081153 
+L 416.408 373.081153 
+Q 408.708 373.081153 408.708 380.781153 
+L 408.708 394.330528 
+Q 408.708 402.030528 416.408 402.030528 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="391.418965" transform="rotate(-0 465.408 391.418965)">Jittered points</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="325.0944" y="392.522715" transform="rotate(-0 325.0944 392.522715)">→</text>
+   </g>
+   <g id="text_12">
+    <g id="patch_7">
+     <path d="M 681.295044 410.932777 
+L 810.775356 410.932777 
+Q 818.475356 410.932777 818.475356 403.232777 
+L 818.475356 371.878902 
+Q 818.475356 364.178902 810.775356 364.178902 
+L 681.295044 364.178902 
+Q 673.595044 364.178902 673.595044 371.878902 
+L 673.595044 403.232777 
+Q 673.595044 410.932777 681.295044 410.932777 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'" transform="translate(720.129731 382.516715)">x and y</text>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'" transform="translate(681.295044 400.321215)">Colour: macroarea</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #17324a; font: 18px 'DejaVu Sans'; text-anchor: middle" x="605.7216" y="392.522715" transform="rotate(-0 605.7216 392.522715)">→</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="fill: #087777; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="55.296" y="31.104" transform="rotate(-0 55.296 31.104)">ANTH418  /  WEEK 05</text>
+  </g>
+  <g id="text_15">
+   <text style="fill: #17324a; font: 700 24px 'DejaVu Sans'; text-anchor: start" x="55.296" y="69.984" transform="rotate(-0 55.296 69.984)">Trace the global mapping into each layer</text>
+  </g>
+  <g id="text_16">
+   <text style="fill: #17324a; font: 11px 'DejaVu Sans'; text-anchor: start" x="55.296" y="480.5568" transform="rotate(-0 55.296 480.5568)">Constructed specification. The point layer adds a colour mapping; both layers keep the same x and y.</text>
+  </g>
+ </g>
+</svg>

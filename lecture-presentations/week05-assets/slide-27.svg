@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #faf8f2"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="155.20896" transform="rotate(-0 184.7808 155.20896)">Father favoured</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="155.20896" transform="rotate(-0 465.408 155.20896)">Inconclusive</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #17324a; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="155.20896" transform="rotate(-0 746.0352 155.20896)">Mother favoured</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_2">
+     <path d="M 153.63955 239.667648 
+L 215.92205 239.667648 
+Q 223.62205 239.667648 223.62205 231.967648 
+L 223.62205 218.418273 
+Q 223.62205 210.718273 215.92205 210.718273 
+L 153.63955 210.718273 
+Q 145.93955 210.718273 145.93955 218.418273 
+L 145.93955 231.967648 
+Q 145.93955 239.667648 153.63955 239.667648 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="229.056085" transform="rotate(-0 184.7808 229.056085)">[pa], [ta]</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_3">
+     <path d="M 448.837687 239.667648 
+L 481.978312 239.667648 
+Q 489.678312 239.667648 489.678312 231.967648 
+L 489.678312 218.418273 
+Q 489.678312 210.718273 481.978312 210.718273 
+L 448.837687 210.718273 
+Q 441.137687 210.718273 441.137687 218.418273 
+L 441.137687 231.967648 
+Q 441.137687 239.667648 448.837687 239.667648 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="229.056085" transform="rotate(-0 465.408 229.056085)">[ma]</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_4">
+     <path d="M 713.209575 239.667648 
+L 778.860825 239.667648 
+Q 786.560825 239.667648 786.560825 231.967648 
+L 786.560825 218.418273 
+Q 786.560825 210.718273 778.860825 210.718273 
+L 713.209575 210.718273 
+Q 705.509575 210.718273 705.509575 218.418273 
+L 705.509575 231.967648 
+Q 705.509575 239.667648 713.209575 239.667648 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="229.056085" transform="rotate(-0 746.0352 229.056085)">[na], [ŋa]</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_5">
+     <path d="M 121.687831 402.030528 
+L 247.873769 402.030528 
+Q 255.573769 402.030528 255.573769 394.330528 
+L 255.573769 380.781153 
+Q 255.573769 373.081153 247.873769 373.081153 
+L 121.687831 373.081153 
+Q 113.987831 373.081153 113.987831 380.781153 
+L 113.987831 394.330528 
+Q 113.987831 402.030528 121.687831 402.030528 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="184.7808" y="391.418965" transform="rotate(-0 184.7808 391.418965)">Interval below 0.5</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_6">
+     <path d="M 402.555656 402.030528 
+L 528.260344 402.030528 
+Q 535.960344 402.030528 535.960344 394.330528 
+L 535.960344 380.781153 
+Q 535.960344 373.081153 528.260344 373.081153 
+L 402.555656 373.081153 
+Q 394.855656 373.081153 394.855656 380.781153 
+L 394.855656 394.330528 
+Q 394.855656 402.030528 402.555656 402.030528 
+z
+" style="fill: #f2e8d9"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="465.408" y="391.418965" transform="rotate(-0 465.408 391.418965)">Interval spans 0.5</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_7">
+     <path d="M 682.178794 402.030528 
+L 809.891606 402.030528 
+Q 817.591606 402.030528 817.591606 394.330528 
+L 817.591606 380.781153 
+Q 817.591606 373.081153 809.891606 373.081153 
+L 682.178794 373.081153 
+Q 674.478794 373.081153 674.478794 380.781153 
+L 674.478794 394.330528 
+Q 674.478794 402.030528 682.178794 402.030528 
+z
+" style="fill: #e5efec"/>
+    </g>
+    <text style="fill: #17324a; font: 14px 'DejaVu Sans'; text-anchor: middle" x="746.0352" y="391.418965" transform="rotate(-0 746.0352 391.418965)">Interval above 0.5</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="fill: #087777; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="55.296" y="31.104" transform="rotate(-0 55.296 31.104)">ANTH418  /  WEEK 05</text>
+  </g>
+  <g id="text_11">
+   <text style="fill: #17324a; font: 700 24px 'DejaVu Sans'; text-anchor: start" x="55.296" y="69.984" transform="rotate(-0 55.296 69.984)">Which sounds favour which parental referent?</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #17324a; font: 11px 'DejaVu Sans'; text-anchor: start" x="55.296" y="480.5568" transform="rotate(-0 55.296 480.5568)">Qualitative summary of Passmore et al. (2023), Fig. 2. The column positions are categories, not estimates.</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,545 @@
+{
+  "number": 5,
+  "title": "Exploratory Data Analysis and Visualization",
+  "slideCount": 34,
+  "slides": [
+    {
+      "id": "week05-inquiry",
+      "aliases": [
+        "slide-01"
+      ],
+      "number": 1,
+      "title": "EDA starts with a question",
+      "alt": "EDA starts with a question. Inspect → Describe → Visualize → Compare Question → Revise → Investigate What does one row represent?",
+      "explanation": "Inspect → describe → visualize → compare → question → revise. A blank field can send us back to documentation, and a plot can change the question. Ask what the observational unit will be before opening the plotting tool.",
+      "code": "",
+      "keywords": " Opening; §1 I; IX",
+      "expanded": false,
+      "artwork": "week05-assets/slide-01.svg",
+      "thumb": "week05-assets/slide-01-thumb.png"
+    },
+    {
+      "id": "week05-inference",
+      "aliases": [
+        "slide-02"
+      ],
+      "number": 2,
+      "title": "What can the observed rows support?",
+      "alt": "Three boxes progress from observed distribution through a recurrence question to independent or prespecified evidence.",
+      "explanation": "“Counts are right-skewed in these rows” is descriptive. A claim about languages generally requires a sampling or inference design. Exploration can generate a hypothesis; an appropriate prespecified test or independent evidence can assess it. Pause for students to revise a causal claim.",
+      "code": "",
+      "keywords": "W05-Inference §2 I.1",
+      "expanded": false,
+      "artwork": "week05-assets/slide-02.svg",
+      "thumb": "week05-assets/slide-02-thumb.png"
+    },
+    {
+      "id": "week05-quartet",
+      "aliases": [
+        "slide-03"
+      ],
+      "number": 3,
+      "title": "Similar summaries can hide four different patterns",
+      "alt": "Four shared-axis scatterplots with almost equal correlation and fits show different shapes, an outlier and leverage.",
+      "explanation": "All four correlations are near 0.816. With the axes held fixed, identify curvature, a vertical outlier and a high-leverage x value. Investigate the unusual point and its provenance before excluding it.",
+      "code": "",
+      "keywords": "W05-Anscombe §2; §17 I; VIII.10",
+      "expanded": false,
+      "artwork": "week05-assets/slide-03.svg",
+      "thumb": "week05-assets/slide-03-thumb.png"
+    },
+    {
+      "id": "week05-channels",
+      "aliases": [
+        "slide-04"
+      ],
+      "number": 4,
+      "title": "Read magnitude from a common baseline",
+      "alt": "Dots and zero-origin bars show the same two values on identical numerical axes.",
+      "explanation": "Use position or length for magnitude and hue or a few distinct shapes for category identity. Redundant shape or direct labels help when colour is hard to distinguish. Nominal labels have no inherent order; ordinal ranks keep their order, and their spacing need not be equal.",
+      "code": "",
+      "keywords": "W05-Channels §3; §15 II.2; VIII.9",
+      "expanded": false,
+      "artwork": "week05-assets/slide-04.svg",
+      "thumb": "week05-assets/slide-04-thumb.png"
+    },
+    {
+      "id": "week05-audience",
+      "aliases": [
+        "slide-05"
+      ],
+      "number": 5,
+      "title": "A display serves a reader and a purpose",
+      "alt": "Two bar panels show the same heights on zero-origin and truncated scales.",
+      "explanation": "Compare the same two bars at zero and with a clipped origin. Exploratory views help an analyst find patterns; explanatory views guide an audience to a specific comparison with clear context. An axis zoom can be useful for points if declared, but bar lengths need their baseline. Check opacity, group sizes, scale, denominators and smoothers.",
+      "code": "",
+      "keywords": "W05-Baseline §17 VIII.10",
+      "expanded": false,
+      "artwork": "week05-assets/slide-05.svg",
+      "thumb": "week05-assets/slide-05-thumb.png"
+    },
+    {
+      "id": "week05-grammar",
+      "aliases": [
+        "slide-06"
+      ],
+      "number": 6,
+      "title": "Follow rows through the ggplot specification",
+      "alt": "A left-to-right diagram traces five values through three intervals to three bar heights.",
+      "explanation": "Start with a data frame, map x inside aes(), add a histogram layer, then labs() and theme_minimal(). The stat counts intervals before the geom draws bars. Position adjustments can stack, dodge or jitter marks. Use the companion code to build the plot one step at a time.",
+      "code": "library(ggplot2)\npath <- \"assignments/assignment02_kinbank_visualization/data/kinbank_teaching.csv\"\nkinbank <- read.csv(path, na.strings = c(\"\", \"NA\"))\nmacro <- subset(kinbank, !is.na(macroarea))\ngeo <- subset(kinbank, complete.cases(latitude, longitude))\nthird <- subset(kinbank, complete.cases(latitude, macroarea))\n\nprint(ggplot(kinbank))\nbase <- ggplot(kinbank, aes(x = kin_term_count))\nprint(base)\nprint(base + geom_histogram(binwidth = 25, boundary = 0, closed = \"left\") +\n  labs(x = \"Form records per language\", y = \"Languages\") + theme_minimal())\n\nlayered <- ggplot(macro, aes(x = macroarea, y = kin_term_count)) +\n  geom_boxplot(fill = \"white\", outlier.shape = NA) +\n  geom_point(aes(colour = macroarea),\n    position = position_jitter(width = .15, height = 0, seed = 418),\n    alpha = .25) +\n  labs(x = \"Macroarea\", y = \"Form records per language\") +\n  theme_minimal()\nprint(layered + coord_flip())\n\nspatial <- ggplot(third, aes(latitude, kin_term_count))\nprint(spatial + geom_point(aes(colour = macroarea), alpha = .5))\nprint(spatial + geom_point(colour = \"steelblue\", alpha = .5))\nprint(spatial + geom_point(aes(colour = \"steelblue\"), alpha = .5))\n",
+      "keywords": "W05-Grammar §4; §6 Practice 1 III.3",
+      "expanded": false,
+      "artwork": "week05-assets/slide-06.svg",
+      "thumb": "week05-assets/slide-06-thumb.png"
+    },
+    {
+      "id": "week05-mapping",
+      "aliases": [
+        "slide-07"
+      ],
+      "number": 7,
+      "title": "Mapping creates an encoding; setting changes appearance",
+      "alt": "A three-row comparison traces specifying colour through marks and guides.",
+      "explanation": "A variable mapped to colour creates a scale and usually a legend. A fixed colour outside aes() applies the chosen style. A constant string inside aes() creates one mapped level, not the requested colour. Read the mapping, geom, setting, labels and theme in the companion before executing.",
+      "code": "",
+      "keywords": "W05-Mapping §5; §6 Practice 1A III.4",
+      "expanded": false,
+      "artwork": "week05-assets/slide-07.svg",
+      "thumb": "week05-assets/slide-07-thumb.png"
+    },
+    {
+      "id": "week05-layers",
+      "aliases": [
+        "slide-08"
+      ],
+      "number": 8,
+      "title": "One mapping can feed two different layers",
+      "alt": "Both paths inherit x and y; the box uses fixed fill and the jittered points map group colour.",
+      "explanation": "The box and raw points inherit macroarea and count. Only the points map colour by macroarea. Jitter is a position adjustment; offset on the category axis only so record values stay unchanged. A layer can supply its own data or override the inherited mapping.",
+      "code": "",
+      "keywords": "W05-Layers §6 Practice 1A; §14 III.3–4; V.6",
+      "expanded": false,
+      "artwork": "week05-assets/slide-08.svg",
+      "thumb": "week05-assets/slide-08-thumb.png"
+    },
+    {
+      "id": "week05-scales-guides",
+      "aliases": [
+        "slide-09"
+      ],
+      "number": 9,
+      "title": "From value to position to guide",
+      "alt": "From value to position to guide. Scale and guide · value → position, hue or shape → axis or legend Coordinates · place positions and control what is visible Theme · style non-data elements Compare coord_cartesian() zoom with position scale limits.",
+      "explanation": "Ask where the reader decodes a colour or x location. A scale translates data to aesthetics and supplies breaks, axes or legends. Coordinates place the positions; coord_flip() swaps the display axes and coord_cartesian() zooms without recomputing the stat. Position scale limits can remove data before a stat. Themes style non-data elements.",
+      "code": "",
+      "keywords": " §13 III; VII.8",
+      "expanded": false,
+      "artwork": "week05-assets/slide-09.svg",
+      "thumb": "week05-assets/slide-09-thumb.png"
+    },
+    {
+      "id": "week05-chart-choice",
+      "aliases": [
+        "slide-10"
+      ],
+      "number": 10,
+      "title": "The variable combination determines the first graphic",
+      "alt": "Four rows connect variable combinations and questions to recommended displays.",
+      "explanation": "Category → bar; numerical values → histogram or boxplot; numeric by category → boxplot plus points; two numeric variables → scatterplot; add small multiples or encoding to examine a third variable. Choose by the question. The point stat preserves values, the bar stat counts, the histogram bins, and the boxplot computes summaries.",
+      "code": "",
+      "keywords": "W05-Choice §3; §7 II.2; III–V",
+      "expanded": false,
+      "artwork": "week05-assets/slide-10.svg",
+      "thumb": "week05-assets/slide-10-thumb.png"
+    },
+    {
+      "id": "week05-bar-denominator",
+      "aliases": [
+        "slide-11"
+      ],
+      "number": 11,
+      "title": "Count rows or draw supplied heights",
+      "alt": "Two paths distinguish raw rows counted by geom_bar() from precomputed heights drawn by geom_col().",
+      "explanation": "geom_bar() counts rows; geom_col() takes heights from y. Order nominal bars deliberately and keep ordinal order. A count and a proportion answer different questions: the share of Papunesian records is 518/1,287 with all rows versus 518/1,249 among known macroareas. Label the denominator.",
+      "code": "",
+      "keywords": "W05-Bar §7–8; §16 III.3; X.13; XIX.22",
+      "expanded": false,
+      "artwork": "week05-assets/slide-11.svg",
+      "thumb": "week05-assets/slide-11-thumb.png"
+    },
+    {
+      "id": "week05-one-variable",
+      "aliases": [
+        "slide-12"
+      ],
+      "number": 12,
+      "title": "Four displays preserve different information",
+      "alt": "The same seven measurements appear as a strip plot, histogram, Gaussian density estimate and boxplot.",
+      "explanation": "A strip shows each value, a histogram groups values by interval, a smoothed density estimates shape with area one, and a boxplot compresses center and spread. Align the four axes; ask which panel reveals the observed extremes as individual records.",
+      "code": "",
+      "keywords": "W05-Distribution §3; §7; §9–10 IV.5; V.6",
+      "expanded": false,
+      "artwork": "week05-assets/slide-12.svg",
+      "thumb": "week05-assets/slide-12-thumb.png"
+    },
+    {
+      "id": "week05-bin-width",
+      "aliases": [
+        "slide-13"
+      ],
+      "number": 13,
+      "title": "Hold the data and axes fixed while bins change",
+      "alt": "Three histograms of 1,287 represented languages use 25, 50 and 100 form-record intervals, common axes, and origin zero.",
+      "explanation": "The three displays count all 1,287 languages. Ask what remains visible across widths 25, 50 and 100. The Guide uses widths 10, 25, 50; Workbook XI uses 30/60 bins. In a count histogram wider bins aggregate more records, so cross-panel peak heights depend on interval width.",
+      "code": "library(ggplot2)\n\npath <- \"assignments/assignment02_kinbank_visualization/data/kinbank_teaching.csv\"\nkinbank <- read.csv(path, na.strings = c(\"\", \"NA\"))\nwidths <- c(25, 50, 100)\nlimit <- ceiling(max(kinbank$kin_term_count) / max(widths)) * max(widths)\ncounts <- lapply(widths, function(width) {\n  breaks <- seq(0, limit, by = width)\n  hist(kinbank$kin_term_count, breaks = breaks, right = FALSE,\n       fuzz = 0, plot = FALSE)$counts\n})\nstopifnot(all(vapply(counts, sum, numeric(1)) == nrow(kinbank)))\nymax <- max(unlist(counts)) * 1.08\n\nfor (width in widths) {\n  print(\n    ggplot(kinbank, aes(x = kin_term_count)) +\n      geom_histogram(breaks = seq(0, limit, by = width), closed = \"left\") +\n      coord_cartesian(xlim = c(0, limit), ylim = c(0, ymax)) +\n      labs(title = paste(\"Bin width =\", width),\n           x = \"Form records per language\", y = \"Languages\")\n  )\n}\n",
+      "keywords": "W05-Bins §9 IV.5; XI.14",
+      "expanded": false,
+      "artwork": "week05-assets/slide-13.svg",
+      "thumb": "week05-assets/slide-13-thumb.png"
+    },
+    {
+      "id": "week05-whiskers",
+      "aliases": [
+        "slide-14"
+      ],
+      "number": 14,
+      "title": "Read a whisker as an observed value inside a fence",
+      "alt": "A horizontal boxplot and raw dots show quartiles, both dashed fences and the point at 15.",
+      "explanation": "From Q1 and Q3 compute IQR and place fences 1.5 IQR away. A whisker ends at the outermost observed value inside the fence. Show observations beyond the whiskers separately; check their provenance. An outlying point can be a valid record.",
+      "code": "",
+      "keywords": "W05-Whiskers §7; §10 V.6; XII.15",
+      "expanded": false,
+      "artwork": "week05-assets/slide-14.svg",
+      "thumb": "week05-assets/slide-14-thumb.png"
+    },
+    {
+      "id": "week05-scatter",
+      "aliases": [
+        "slide-15"
+      ],
+      "number": 15,
+      "title": "Read co-variation before interpreting a smoother",
+      "alt": "A latitude-by-record-count plot colours 1,155 complete cases by macroarea; the caption identifies its subset.",
+      "explanation": "One point pairs latitude with a record count. Check within-group and pooled patterns, overlap and coverage. LOESS and GAM provide exploratory fitted trends whose span or smoothness changes the curve. A smooth curve cannot establish a causal relation.",
+      "code": "",
+      "keywords": "W05-Third-Variable §3; §17–18 XIV.17",
+      "expanded": false,
+      "artwork": "week05-assets/slide-15.svg",
+      "thumb": "week05-assets/slide-15-thumb.png"
+    },
+    {
+      "id": "week05-points-box",
+      "aliases": [
+        "slide-16"
+      ],
+      "number": 16,
+      "title": "Raw dots show what the group summaries compress",
+      "alt": "Matched horizontal boxplot panels share group order and scale; the second adds observations.",
+      "explanation": "The panels use the same 1,249 rows with known macroarea, group order and x scale. Read group sizes from labels and overlap from raw dots. A violin mirrors a smoothed density; width depends on normalization and smoothing, and small groups can yield unstable shapes.",
+      "code": "",
+      "keywords": "W05-Boxplots §10; §14 XII.15",
+      "expanded": false,
+      "artwork": "week05-assets/slide-16.svg",
+      "thumb": "week05-assets/slide-16-thumb.png"
+    },
+    {
+      "id": "week05-many-variables",
+      "aliases": [
+        "slide-17"
+      ],
+      "number": 17,
+      "title": "Three ways to inspect many variables",
+      "alt": "Three ways to inspect many variables. Scatterplot matrix · inspect pairwise patterns. Clustered heatmap · compare profiles using a declared distance. PCA biplot · show scores and variable vectors on selected axes. What can the displayed components preserve?",
+      "explanation": "Use a scatterplot matrix for pairwise patterns, a clustered heatmap for groupings dependent on scaling, distance and linkage, and a PCA biplot for scores and variable vectors on selected components. Explain that a projected view preserves only some variance and check scales when units differ.",
+      "code": "",
+      "keywords": " §3 extension II.2 extension",
+      "expanded": false,
+      "artwork": "week05-assets/slide-17.svg",
+      "thumb": "week05-assets/slide-17-thumb.png"
+    },
+    {
+      "id": "week05-comparison",
+      "aliases": [
+        "slide-18"
+      ],
+      "number": 18,
+      "title": "Choose the arrangement for the comparison",
+      "alt": "Matched panels, an overlay and a direct difference chart show the same three cases.",
+      "explanation": "Compare the same two groups in matched panels, on one shared axis, or as a directly plotted contrast. Side-by-side panels avoid overlap; a shared panel makes overlap visible; a contrast compresses the original values. With many groups, prefer small multiples with clearly labelled axes.",
+      "code": "",
+      "keywords": "W05-Compare §11–12 VI.7; VII.8; XIV.17",
+      "expanded": false,
+      "artwork": "week05-assets/slide-18.svg",
+      "thumb": "week05-assets/slide-18-thumb.png"
+    },
+    {
+      "id": "week05-facet-scales",
+      "aliases": [
+        "slide-19"
+      ],
+      "number": 19,
+      "title": "Free axes change what positions can be compared",
+      "alt": "Two groups displayed with shared then free axes. A values span 20–26 and B values span 60–80.",
+      "explanation": "On shared axes A's largest value is smaller than B's smallest. Free axes expose internal detail but require reading the tick labels before comparing across panels. For direct between-group comparisons begin with fixed scales.",
+      "code": "",
+      "keywords": "W05-Scales §11–13; §17 VII.8; XV.18",
+      "expanded": false,
+      "artwork": "week05-assets/slide-19.svg",
+      "thumb": "week05-assets/slide-19-thumb.png"
+    },
+    {
+      "id": "week05-residuals",
+      "aliases": [
+        "slide-20"
+      ],
+      "number": 20,
+      "title": "Specify the baseline before drawing deviations",
+      "alt": "Three bar panels compare observed, baseline and signed difference with zero line.",
+      "explanation": "Equal expected counts are a constructed baseline. Observed 78, 60 and 42 give differences +18, 0 and −18 relative to 60. A different expectation gives different residuals; a departure motivates investigation.",
+      "code": "",
+      "keywords": "W05-Residuals §12; §17 extension VI.7",
+      "expanded": false,
+      "artwork": "week05-assets/slide-20.svg",
+      "thumb": "week05-assets/slide-20-thumb.png"
+    },
+    {
+      "id": "week05-two-snapshots",
+      "aliases": [
+        "slide-21"
+      ],
+      "number": 21,
+      "title": "Keep the paper and teaching denominators visible",
+      "alt": "Two labelled columns separate publication-era totals from the later course freeze.",
+      "explanation": "The paper reported 1,229 spoken and signed languages and 210,903 kinterms; its 115 core kin types are a search framework. At least 3.28 billion speakers describes estimated coverage. The later frozen teaching table has 1,287 represented languages and 218,412 form records. One row is one represented language; coverage does not establish representativeness.",
+      "code": "",
+      "keywords": "W05-Snapshots §18 IX.11; XVII.20",
+      "expanded": false,
+      "artwork": "week05-assets/slide-21.svg",
+      "thumb": "week05-assets/slide-21-thumb.png"
+    },
+    {
+      "id": "week05-audit",
+      "aliases": [
+        "slide-22"
+      ],
+      "number": 22,
+      "title": "Count missing fields before making a plot",
+      "alt": "Horizontal counts are family 199, macroarea 38, latitude 130 and longitude 130. Rows may contribute to multiple bars.",
+      "explanation": "Field counts can overlap in the same row. Missing family, macroarea and coordinates are metadata gaps. Record the row unit, variables and snapshot; document an inclusion rule and recalculate n for each graph.",
+      "code": "print(colSums(is.na(kinbank)))\naudited <- transform(kinbank,\n  area = ifelse(is.na(macroarea), \"Missing macroarea\", macroarea))\narea_counts <- as.data.frame(table(audited$area))\nnames(area_counts) <- c(\"area\", \"n\")\nprint(area_counts)\nprint(ggplot(audited, aes(area)) + geom_bar() + coord_flip())\nprint(ggplot(area_counts, aes(area, n)) + geom_col() + coord_flip())\n\nprint(ggplot(geo, aes(longitude, latitude)) +\n  geom_point(alpha = .35) + labs(x = \"Longitude (degrees)\", y = \"Latitude (degrees)\"))\ngeo_area <- subset(geo, !is.na(macroarea))\nmap <- ggplot(geo_area, aes(longitude, latitude))\nprint(map + geom_point(aes(colour = macroarea), alpha = .4))\nprint(map + geom_point(alpha = .4) + facet_wrap(~ macroarea))\n",
+      "keywords": "W05-Audit §1; §18; §22 IX.11; X.12",
+      "expanded": false,
+      "artwork": "week05-assets/slide-22.svg",
+      "thumb": "week05-assets/slide-22-thumb.png"
+    },
+    {
+      "id": "week05-composition",
+      "aliases": [
+        "slide-23"
+      ],
+      "number": 23,
+      "title": "See whose records shape the evidence",
+      "alt": "Ordered bars compare macroarea representation including missing macroarea.",
+      "explanation": "Papunesia contributes 518 of 1,287 rows and 38 rows lack macroarea. Ask why this chart matters before interpreting distributions. The bars measure representation in the table and cannot measure global language prevalence.",
+      "code": "",
+      "keywords": "W05-Composition §8; §17–18; §24G X.13; XVIII.21",
+      "expanded": false,
+      "artwork": "week05-assets/slide-23.svg",
+      "thumb": "week05-assets/slide-23-thumb.png"
+    },
+    {
+      "id": "week05-geography",
+      "aliases": [
+        "slide-24"
+      ],
+      "number": 24,
+      "title": "Overplotting hides some recorded locations",
+      "alt": "Longitude and latitude scatterplot of 1,157 languages with both coordinates, using transparent marks.",
+      "explanation": "One point per language with both coordinates, n=1,157. Transparency helps reveal concentrated locations; longitude and latitude are angular coordinates and separation on the figure is not a uniform distance. Compare one-panel colour with macroarea facets, especially when overlap hides groups.",
+      "code": "",
+      "keywords": "W05-Geography §12; §17–18; §20 XIII.16; XIV.17; XVI.19",
+      "expanded": false,
+      "artwork": "week05-assets/slide-24.svg",
+      "thumb": "week05-assets/slide-24-thumb.png"
+    },
+    {
+      "id": "week05-etic",
+      "aliases": [
+        "slide-25"
+      ],
+      "number": 25,
+      "title": "One term can cover multiple genealogical positions",
+      "alt": "A grid compares two constructed languages for two genealogical positions.",
+      "explanation": "The same standardized grid can map to one local term or two. Distinguish position, term, linked form record and a merger. Similar record totals can conceal different categories, and documentation affects the total.",
+      "code": "",
+      "keywords": "W05-Etic §19 XVII.20",
+      "expanded": false,
+      "artwork": "week05-assets/slide-25.svg",
+      "thumb": "week05-assets/slide-25-thumb.png"
+    },
+    {
+      "id": "week05-dependence",
+      "aliases": [
+        "slide-26"
+      ],
+      "number": 26,
+      "title": "Facets describe family patterns; shared history remains",
+      "alt": "Six common-axis histograms compare the largest recorded families and label each sample size.",
+      "explanation": "Only the six most represented known families are shown. Common descent may induce phylogenetic dependence; contact, borrowing, common environments and regional history can induce spatial dependence. Galton’s Problem concerns treating historically related observations as independent evidence. Faceting diagnoses possible structure; a suitable model is needed to account for it.",
+      "code": "for (bins in c(30, 60)) {\n  print(ggplot(kinbank, aes(kin_term_count)) + geom_histogram(bins = bins))\n}\nfamilies <- head(sort(table(kinbank$family), decreasing = TRUE), 6L)\nfamily_data <- subset(kinbank, family %in% names(families))\nfamily_plot <- ggplot(family_data, aes(kin_term_count)) +\n  geom_histogram(binwidth = 50, boundary = 0, closed = \"left\")\nprint(family_plot + facet_wrap(~ family, scales = \"fixed\"))\nprint(family_plot + facet_wrap(~ family, scales = \"free\"))\n",
+      "keywords": "W05-Families §11; §20 XV.18; XVI.19",
+      "expanded": false,
+      "artwork": "week05-assets/slide-26.svg",
+      "thumb": "week05-assets/slide-26-thumb.png"
+    },
+    {
+      "id": "week05-parent-sounds",
+      "aliases": [
+        "slide-27"
+      ],
+      "number": 27,
+      "title": "The paper estimates a conditional probability",
+      "alt": "A qualitative display sorts five sounds by where their 89% highest posterior density intervals lie relative to the 0.5 baseline.",
+      "explanation": "The fitted comparison takes parental words, codes mother as 1 and father as 0, and accounts for linguistic relationships. [na] and [ŋa] favour mother; [pa] and [ta] favour father; [ma] is inconclusive. Read 89% highest posterior density intervals against 0.5 in the article. Avoid the v2 ranges, which blur individual sounds and the model estimand.",
+      "code": "",
+      "keywords": "W05-Parent-Sounds §18–20 extension XVI–XVII extension",
+      "expanded": false,
+      "artwork": "week05-assets/slide-27.svg",
+      "thumb": "week05-assets/slide-27-thumb.png"
+    },
+    {
+      "id": "week05-bantu",
+      "aliases": [
+        "slide-28"
+      ],
+      "number": 28,
+      "title": "Compare dependent and independent evolutionary models",
+      "alt": "Three signed log Bayes factors on a shared number line with reference thresholds at −2 and +2.",
+      "explanation": "For 56 Bantu societies, compare models of bifurcate-merging terms and allowable cross-cousin marriage using phylogenies. Under the paper’s criterion, −0.83 and −0.18 are inconclusive and −2.28 supports independent evolution for the men’s terminology coding. Keep the model, variables and sample attached to the result.",
+      "code": "",
+      "keywords": "W05-Bantu §20 extension XVI.19 extension",
+      "expanded": false,
+      "artwork": "week05-assets/slide-28.svg",
+      "thumb": "week05-assets/slide-28-thumb.png"
+    },
+    {
+      "id": "week05-debug",
+      "aliases": [
+        "slide-29"
+      ],
+      "number": 29,
+      "title": "Predict the figure before correcting the code",
+      "alt": "Predict the figure before correcting the code. 1. Why does aes(colour = 'blue') produce a legend? 2. What does a histogram need on x? 3. Which geom accepts heights supplied in n? Check data, mapping, marks, scales and the claim.",
+      "explanation": "Ask students to identify a fixed colour accidentally mapped, missing x for a histogram, and precomputed counts sent to geom_bar(). Fix one at a time in the companion. Then audit data, mapping, geom/stat, comparison, scale, interpretation and missingness.",
+      "code": "",
+      "keywords": " §16; §22 XIX.22",
+      "expanded": false,
+      "artwork": "week05-assets/slide-29.svg",
+      "thumb": "week05-assets/slide-29-thumb.png"
+    },
+    {
+      "id": "week05-assignment",
+      "aliases": [
+        "slide-30"
+      ],
+      "number": 30,
+      "title": "From inspection to a reproducible comparison",
+      "alt": "From inspection to a reproducible comparison. Inspect rows and missing metadata. Plot representation and compare more than one binning. Design a grouped comparison and check dependence. Save the code and state a bounded interpretation.",
+      "explanation": "Inspect, plot representation, compare two binnings, make one purposeful grouped view, check dependence, and write a bounded interpretation. Save script, data path and choices. No formal tests required. Progress from Read to Modify to Construct to Interpret; compare the resulting figure with the intended question.",
+      "code": "",
+      "keywords": " §21–23 XVIII.21; XX",
+      "expanded": false,
+      "artwork": "week05-assets/slide-30.svg",
+      "thumb": "week05-assets/slide-30-thumb.png"
+    },
+    {
+      "id": "week05-practice",
+      "aliases": [
+        "slide-31"
+      ],
+      "number": 31,
+      "title": "Practice before the reveal",
+      "alt": "Practice before the reveal. A. Predict the three colour mappings/settings (p. 7). B. Which bar command uses supplied counts (p. 11)? C. What persists across 25, 50, 100 widths (p. 13)? D. What does adding raw points reveal (p. 16)? E. Which axes permit direct comparison (p. 19)? F. Rewrite the causal macroarea claim as description. G. Why inspect the sample composition (p. 23)?",
+      "explanation": "Write your predictions before opening page 32.\n\nA. Predict the result of geom_point(aes(colour = macroarea)), geom_point(colour = \"steelblue\"), and geom_point(aes(colour = \"steelblue\")). Assume the same data and x/y mappings.\n\nB. Which command takes supplied counts in a column n, geom_bar() or geom_col(aes(y = n))? Which command counts raw rows?\n\nC. Inspect the three histograms on page 13: same 1,287 languages, common axes and left-closed bins from zero of widths 25, 50 and 100. Identify one stable and one bin-sensitive feature.\n\nD. On page 16, compare the boxes alone with the same boxes and the raw points. The group order, observations and scale are held fixed. What becomes visible?\n\nE. On page 19, groups A and B contain the same values in both displays. Which axes let you directly compare positions between groups?\n\nF. Rewrite “Macroarea causes differences in kinship complexity” as a descriptive claim. One row is one represented language; kin_term_count counts linked form records.\n\nG. Why inspect the page 23 composition chart before comparing terminology records? The bars count represented languages, with missing macroarea kept visible.",
+      "code": "",
+      "keywords": " §24 IV–X; XIX.22",
+      "expanded": true,
+      "artwork": "week05-assets/slide-31.svg",
+      "thumb": "week05-assets/slide-31-thumb.png"
+    },
+    {
+      "id": "week05-reveal",
+      "aliases": [
+        "slide-32"
+      ],
+      "number": 32,
+      "title": "Explain what changed and what the plot supports",
+      "alt": "Explain what changed and what the plot supports. A. Group scale · fixed colour · one mapped level. B. geom_col() uses supplied heights; geom_bar() counts. C. Right tail persists; peaks depend on bin width. D. Points reveal overlap, concentrations and extremes. E. Shared axes preserve positional comparisons. F. Describe linked form records in the observed sample. G. Representation and omissions shape the comparison.",
+      "explanation": "Compare each answer with your prediction on page 31.\n\nA. A variable creates a grouped scale, a setting gives a literal colour, and a mapped constant creates one scale level.\n\nB. geom_col() uses the y values; geom_bar() computes counts from rows.\n\nC. The right tail persists. Peaks and their counts depend on aggregation.\n\nD. Points show overlap, clusters and extremes; group labels give sample sizes when overlap hides points.\n\nE. Shared axes preserve direct positional comparisons.\n\nF. “In the frozen teaching sample, counts of linked form records vary within and across recorded macroareas.”\n\nG. Group representation and metadata omissions affect which records are being compared.",
+      "code": "",
+      "keywords": " §24 IV–X; XIX.22",
+      "expanded": true,
+      "artwork": "week05-assets/slide-32.svg",
+      "thumb": "week05-assets/slide-32-thumb.png"
+    },
+    {
+      "id": "week05-readings",
+      "aliases": [
+        "slide-33"
+      ],
+      "number": 33,
+      "title": "Select a reading for the question at hand",
+      "alt": "Select a reading for the question at hand. Required · Beecham, Chapters 3–4; Passmore et al. (2023). R workflow · Thulin, Chapter 4; R for Data Science. Grammar and layers · ggplot2 book. Communication and comparison · Healy.",
+      "explanation": "Beecham and Passmore are required. Use Thulin for procedural EDA and multivariate context; R4DS for practice; ggplot2 3e for mechanics; Healy for communicating substantive comparisons. The local print ggplot2 is 2e; do not conflate with the online 3e.",
+      "code": "",
+      "keywords": " §25 Mastery references",
+      "expanded": false,
+      "artwork": "week05-assets/slide-33.svg",
+      "thumb": "week05-assets/slide-33-thumb.png"
+    },
+    {
+      "id": "week05-exit",
+      "aliases": [
+        "slide-34"
+      ],
+      "number": 34,
+      "title": "End with one answerable next question",
+      "alt": "End with one answerable next question. One supported description One limit on interpretation One question to investigate next",
+      "explanation": "Return to the opening. Identify a supported description, one limitation and the next evidence needed. Explain why choosing a graphic is part of statistical reasoning and identify which operation you would rerun if the question changes.",
+      "code": "",
+      "keywords": " §26 Final challenge",
+      "expanded": false,
+      "artwork": "week05-assets/slide-34.svg",
+      "thumb": "week05-assets/slide-34-thumb.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Explore and describe",
+      "start": 1
+    },
+    {
+      "title": "Build a plot",
+      "start": 6
+    },
+    {
+      "title": "Read distributions",
+      "start": 12
+    },
+    {
+      "title": "Design comparisons",
+      "start": 18
+    },
+    {
+      "title": "Kinbank",
+      "start": 21
+    },
+    {
+      "title": "Practice and interpret",
+      "start": 29
+    }
+  ],
+  "pdf": "week05-assets/week05-visual-master.pdf",
+  "pdfFilename": "ANTH418_Week05.pdf"
+}
