@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="921.6" height="518.4" viewBox="0 0 921.6 518.4">
+<rect width="921.6" height="518.4" fill="#faf8f2"/>
+<text x="55" y="31" font-size="12" font-weight="700" font-family="Arial,sans-serif" fill="#087777">ANTH418  /  WEEK 09</text>
+<text x="55" y="70" font-size="25" font-weight="700" font-family="Arial,sans-serif" fill="#17324a">Explain the design and numbers behind each answer</text>
+<rect x="55" y="99" width="812" height="1" fill="#A6B6B5"/>
+<text x="68" y="144" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">A. Pair differences +2, +1, +2, +3 mm; paired SE 0.408 mm.</text>
+<text x="68" y="190" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">B. t = 4 or 2; the +2 mm effect stays fixed.</text>
+<text x="68" y="236" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">C. One-sample t = 2.070 at 5 df; binary z = 2.00.</text>
+<text x="68" y="282" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">D. +1.0899‰; common SE 0.4133‰, different df.</text>
+<text x="68" y="328" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">E. d ≈ 1.179; g ≈ 1.130. Interpret the raw interval first.</text>
+<text x="68" y="374" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">F. Mean and rank comparisons ask different questions.</text>
+<text x="68" y="420" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">G. A period contrast alone cannot identify a water mechanism.</text>
+</svg>

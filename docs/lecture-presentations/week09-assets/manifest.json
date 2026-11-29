@@ -1,0 +1,417 @@
+{
+  "number": 9,
+  "title": "Comparing Two Groups: t-tests",
+  "slideCount": 26,
+  "slides": [
+    {
+      "id": "week09-question",
+      "aliases": [
+        "slide-01"
+      ],
+      "number": 1,
+      "title": "What makes a difference persuasive?",
+      "alt": "What makes a difference persuasive?. Define the question and observational unit. State the signed difference and its uncertainty. Return to the archaeological claim.",
+      "explanation": "Begin with the question, population and observational unit. Chance alone makes sample means differ. Read direction, magnitude, uncertainty, compatibility with a zero-difference model and archaeological meaning.",
+      "code": "",
+      "keywords": " Overview; objectives I.1",
+      "expanded": false,
+      "artwork": "week09-assets/slide-01.svg",
+      "thumb": "week09-assets/slide-01-thumb.png"
+    },
+    {
+      "id": "week09-one-sample",
+      "aliases": [
+        "slide-02"
+      ],
+      "number": 2,
+      "title": "Compare one mean with a benchmark",
+      "alt": "Raw constructed point lengths and one-sample t interval use a shared centimetre axis.",
+      "explanation": "Read the artwork: How far is the sample mean from the benchmark?\n\nConstructed projectile lengths 6.8, 7.0, 7.2, 7.6, 7.8 and 8.0 cm give mean 7.4 cm. Compare μ with a prespecified 7.0 cm benchmark. Use (x̄−7)/(s/√6), df=5 and the two-sided t reference. For a small sample, require independent units and a defensible approximately normal shape without influential extremes.",
+      "code": "",
+      "keywords": "W09-One-Sample §§4–6 extension II–V",
+      "expanded": false,
+      "artwork": "week09-assets/slide-02.svg",
+      "thumb": "week09-assets/slide-02-thumb.png"
+    },
+    {
+      "id": "week09-t-reference",
+      "aliases": [
+        "slide-03"
+      ],
+      "number": 3,
+      "title": "Read the reference curve, not individual observations",
+      "alt": "Matched density curves center on zero; dashed boundaries mark the central 95 percent of t with five degrees of freedom.",
+      "explanation": "Read the artwork: Which reference places more probability in the far tails?\n\nWhen population variability is estimated, the reference is wider-tailed at low df than a normal curve. The central 95% of t with df=5 is bounded by ±2.571. As df grows the reference approaches normal. The curve is for a test statistic under assumptions, not the distribution of point lengths.",
+      "code": "",
+      "keywords": "W09-T-Reference §§5–6 V.5",
+      "expanded": false,
+      "artwork": "week09-assets/slide-03.svg",
+      "thumb": "week09-assets/slide-03-thumb.png"
+    },
+    {
+      "id": "week09-design",
+      "aliases": [
+        "slide-04"
+      ],
+      "number": 4,
+      "title": "The design determines the observational unit",
+      "alt": "Matched panels show the same values treated as unrelated groups or as four paired observations.",
+      "explanation": "Read the artwork: What makes pairing possible with these values?\n\nThe same constructed measurements can illustrate two different study designs: unrelated specimens in each column, or the same four specimens measured twice. Only the latter connects justified pairs. The independent comparison uses two sets of observation units; the paired comparison uses four independent pairs. Equal group size cannot establish pairing, and different ages do not guarantee independence within context.",
+      "code": "",
+      "keywords": "W09-Design §1; Design comes first I.1; VII.7",
+      "expanded": false,
+      "artwork": "week09-assets/slide-04.svg",
+      "thumb": "week09-assets/slide-04-thumb.png"
+    },
+    {
+      "id": "week09-direction",
+      "aliases": [
+        "slide-05"
+      ],
+      "number": 5,
+      "title": "Set the subtraction order before analysis",
+      "alt": "Set the subtraction order before analysis. Independent groups · define Group 1 minus Group 2. Paired measurements · define second minus first within each pair. Reversing subtraction changes the sign and reflects the interval.",
+      "explanation": "For independent samples use x̄₁−x̄₂. For paired data define second−first or first−second and use it consistently for all pairs. Reversing both inputs changes the sign of the contrast and t, and swaps/negates the interval endpoints. The symmetric two-sided p-value stays the same.",
+      "code": "",
+      "keywords": " §2 II.2",
+      "expanded": false,
+      "artwork": "week09-assets/slide-05.svg",
+      "thumb": "week09-assets/slide-05-thumb.png"
+    },
+    {
+      "id": "week09-se",
+      "aliases": [
+        "slide-06"
+      ],
+      "number": 6,
+      "title": "Every SE belongs to an analysis design",
+      "alt": "Formula table compares Welch, pooled Student and paired SEs.",
+      "explanation": "Read the artwork: Which variability enters the paired SE?\n\nRepeated sampling changes the estimated difference even when the true difference is zero. Welch SE is √(s₁²/n₁+s₂²/n₂); Student SE is sₚ√(1/n₁+1/n₂); paired SE is sΔ/√m for m independent pairs. SD is spread of individual measurements or differences; SE is the spread of their estimator across repetitions. Changes in n, variance and covariance affect precision.",
+      "code": "",
+      "keywords": "W09-SE-Design §3 III.3",
+      "expanded": false,
+      "artwork": "week09-assets/slide-06.svg",
+      "thumb": "week09-assets/slide-06-thumb.png"
+    },
+    {
+      "id": "week09-fixed-effect",
+      "aliases": [
+        "slide-07"
+      ],
+      "number": 7,
+      "title": "Hold the effect fixed and change its precision",
+      "alt": "Two horizontal 95% intervals share a +2 mm point and df 18, with SE 0.5 or 1.0 and t of 4 or 2.",
+      "explanation": "Read the artwork: Can the same effect yield two t values and interval widths?\n\nSame constructed effect +2 mm and same df=18 in both panels/rows, with different hypothetical SEs. Against null 0, SE 0.5 gives t=4 and a narrower interval; SE 1.0 gives t=2 and a wider interval. Read t as (estimate−null)/SE. A larger t is not necessarily a bigger raw effect.",
+      "code": "",
+      "keywords": "W09-SE-Effect §§4,9 IV.4; X.10",
+      "expanded": false,
+      "artwork": "week09-assets/slide-07.svg",
+      "thumb": "week09-assets/slide-07-thumb.png"
+    },
+    {
+      "id": "week09-variance",
+      "aliases": [
+        "slide-08"
+      ],
+      "number": 8,
+      "title": "Welch separates; Student pools",
+      "alt": "Welch separates; Student pools. Welch keeps group variance contributions separate. Pooled Student assumes a common population variance. Equal sample sizes can yield the same SE under both methods.",
+      "explanation": "Welch uses distinct variance contributions and is the independent-groups default here. Student pools sample variance with weights n₁−1 and n₂−1 under a justified common population variance model. Equal n gives sₚ²=(s₁²+s₂²)/2, hence identical SE with either method in this special case. Welch does not address dependence, severe outliers or a broken sampling design.",
+      "code": "",
+      "keywords": " §§7,11 VI.6; XIX.19; XXI.21",
+      "expanded": false,
+      "artwork": "week09-assets/slide-08.svg",
+      "thumb": "week09-assets/slide-08-thumb.png"
+    },
+    {
+      "id": "week09-df",
+      "aliases": [
+        "slide-09"
+      ],
+      "number": 9,
+      "title": "Degrees of freedom determine the t reference",
+      "alt": "Degrees of freedom determine the t reference. One sample · n − 1; paired · complete pairs minus 1. Pooled Student · n₁ + n₂ − 2. Welch · variance-weighted df, often fractional.",
+      "explanation": "One sample df=n−1; paired df=m−1; independent pooled df=n₁+n₂−2. Welch–Satterthwaite df is (v₁+v₂)²/[v₁²/(n₁−1)+v₂²/(n₂−1)] where vᵢ=sᵢ²/nᵢ. Fractional df are expected. Same t at lower df can give a larger p and wider interval.",
+      "code": "",
+      "keywords": " §§5–7,11 V.5; VI.6; XXI.21",
+      "expanded": false,
+      "artwork": "week09-assets/slide-09.svg",
+      "thumb": "week09-assets/slide-09-thumb.png"
+    },
+    {
+      "id": "week09-diagnostics",
+      "aliases": [
+        "slide-10"
+      ],
+      "number": 10,
+      "title": "Design checks come before distribution checks",
+      "alt": "A diagnostic map separates design evidence, distribution and influence, spread and normality tests.",
+      "explanation": "Read the artwork: Can Shapiro–Wilk establish independence?\n\nMeaningful quantitative outcome and independent units or justified pairs first. Inspect raw observations, influential extremes, Q–Q plots and spread; use difference scores for paired shape. Shapiro–Wilk can inform judgments about normality, not prove it or test independence. Levene may inform spread, not require a pass/fail switch before Welch. Equal n does not solve pseudoreplication.",
+      "code": "",
+      "keywords": "W09-Diagnostics §8 VIII.8; IX.9; XVIII.18",
+      "expanded": false,
+      "artwork": "week09-assets/slide-10.svg",
+      "thumb": "week09-assets/slide-10-thumb.png"
+    },
+    {
+      "id": "week09-interval",
+      "aliases": [
+        "slide-11"
+      ],
+      "number": 11,
+      "title": "Interpret the interval as a range of effect sizes",
+      "alt": "Interpret the interval as a range of effect sizes. Estimate ± critical t × SE. Read sign, plausible magnitudes and precision together. Coverage describes a repeated procedure under its assumptions.",
+      "explanation": "Estimate ± t critical × SE. Under method assumptions, repeated 95% intervals cover the fixed target about 95% of the time. Report direction, magnitude and precision, including near-zero and meaningful alternatives; a CI that crosses zero can still be consistent with large effects. Conditional uncertainty does not fix sampling or chronology bias.",
+      "code": "",
+      "keywords": " §9 X.10",
+      "expanded": false,
+      "artwork": "week09-assets/slide-11.svg",
+      "thumb": "week09-assets/slide-11-thumb.png"
+    },
+    {
+      "id": "week09-standardized",
+      "aliases": [
+        "slide-12"
+      ],
+      "number": 12,
+      "title": "Put raw units before standardized magnitude",
+      "alt": "Put raw units before standardized magnitude. Raw effect first · +1.0899‰ Δ¹³C. Cohen’s d · effect divided by pooled within-group SD. Hedges’ g · d × approximate small-sample correction.",
+      "explanation": "Cohen’s d is signed raw difference divided by pooled within-group SD. Hedges’ g in this lesson uses J≈1−3/[4(n₁+n₂−2)−1], multiplying d. This conventional descriptive denominator does not impose a pooled model on the Welch inference. Standardization expresses within-group SD units; raw ‰ still carries the plant-isotope meaning, and neither metric alone establishes substantive importance.",
+      "code": "",
+      "keywords": " §10 XI.11; XX.20",
+      "expanded": false,
+      "artwork": "week09-assets/slide-12.svg",
+      "thumb": "week09-assets/slide-12-thumb.png"
+    },
+    {
+      "id": "week09-paired-differences",
+      "aliases": [
+        "slide-13"
+      ],
+      "number": 13,
+      "title": "Reduce every complete pair to one difference",
+      "alt": "Connected first and second observations share an mm scale; each pair becomes one signed difference.",
+      "explanation": "Read the artwork: Which number enters the analysis for each specimen?\n\nUse the same values as the design figure, second minus first: 2,1,2,3 mm. Mean 2, SD √(2/3), SE≈0.408, df=3. Analyze four difference scores with a one-sample t method, not eight measurements. Positive within-pair covariance can reduce the spread of differences, but pairing must be supported by the study.",
+      "code": "point_cm <- c(6.8, 7, 7.2, 7.6, 7.8, 8)\nbenchmark <- t.test(point_cm, mu = 7)\nprint(benchmark)\n\nestimate <- 2\nSE <- c(0.5, 1)\ncrit <- qt(.975, df = 18)\nprint(data.frame(estimate, SE, t = estimate/SE,\n                 lower = estimate-crit*SE, upper = estimate+crit*SE))\n\nfirst <- c(2,4,5,7)\nsecond <- c(4,5,7,10)\ndifferences <- second - first\npaired <- t.test(second, first, paired = TRUE)\npair_as_one_sample <- t.test(differences, mu = 0)\n# This is a different hypothetical design with the same numeric values.\nhypothetical_independent <- t.test(second, first, paired = FALSE)\nprint(data.frame(first, second, differences))\nprint(c(mean_difference = mean(differences), SD_difference = sd(differences),\n        SE_paired = sd(differences)/sqrt(length(differences)),\n        SE_hypothetical_independent = sqrt(var(second)/4+var(first)/4)))\nprint(paired)\n",
+      "keywords": "W09-Paired-Differences §§1,3 VII.7",
+      "expanded": false,
+      "artwork": "week09-assets/slide-13.svg",
+      "thumb": "week09-assets/slide-13-thumb.png"
+    },
+    {
+      "id": "week09-method",
+      "aliases": [
+        "slide-14"
+      ],
+      "number": 14,
+      "title": "Match the procedure to the design and question",
+      "alt": "Method table separates independent, matched and binary outcomes and their estimands.",
+      "explanation": "Read the artwork: Which procedure addresses a paired mean rather than a rank contrast?\n\nMean contrasts: Welch for unrelated groups, pooled Student if common variance is defensible, paired t for the mean of within-pair differences. Mann–Whitney rank-sum for independent distributional/rank separation; a location or median interpretation requires additional shape assumptions. Signed-rank uses paired signed ranks, usually requiring symmetry for a location interpretation. A permutation or bootstrap follows defensible exchangeability or sampling units; neither supplies missing design assumptions.",
+      "code": "",
+      "keywords": "W09-Method §12 XII.12; XXII.22",
+      "expanded": false,
+      "artwork": "week09-assets/slide-14.svg",
+      "thumb": "week09-assets/slide-14-thumb.png"
+    },
+    {
+      "id": "week09-report",
+      "aliases": [
+        "slide-15"
+      ],
+      "number": 15,
+      "title": "State the statistical argument in order",
+      "alt": "State the statistical argument in order. Report groups, raw distributions, n, mean and SD. Give signed effect, interval, t, df and p. Interpret magnitude and state design limits.",
+      "explanation": "Report groups, n, raw distributions, means and SDs, ordered difference, interval, t, df and two-sided p, then effect size and design limits. Statistical uncertainty and archaeological meaning are distinct. Include what would change if the variance model or group definition changed.",
+      "code": "",
+      "keywords": " R workflow; Key distinctions XVII–XXIV",
+      "expanded": false,
+      "artwork": "week09-assets/slide-15.svg",
+      "thumb": "week09-assets/slide-15-thumb.png"
+    },
+    {
+      "id": "week09-proportions",
+      "aliases": [
+        "slide-16"
+      ],
+      "number": 16,
+      "title": "Binary outcomes use a z approximation",
+      "alt": "A table contrasts null z formulas and constructed binary inputs with sufficient expected counts.",
+      "explanation": "Read the artwork: Which SE uses pooled counts?\n\nA one-sample score z test uses null p₀ in √[p₀(1−p₀)/n]. For independent two-group proportions under equality, pool successes and trials for the null SE; confidence intervals need their own construction. Require independent binary observations, fixed denominators, and enough null-expected successes and failures (e.g. at least 10 in each group under a conservative rule). Use exact binomial or Fisher conditional inference when suitable for sparse independent outcomes; paired binary data need a paired procedure.",
+      "code": "x <- 60L\nn <- 100L\np0 <- .5\nse0 <- sqrt(p0*(1-p0)/n)\nz1 <- (x/n-p0)/se0\nprint(c(z = z1, p_two_sided = 2*pnorm(-abs(z1))))\nprint(c(null_successes = n*p0, null_failures = n*(1-p0)))\n\nsuccesses <- c(60L,45L)\ntrials <- c(100L,90L)\npool_prop <- sum(successes)/sum(trials)\nse_prop <- sqrt(pool_prop*(1-pool_prop)*sum(1/trials))\nz2 <- (successes[1]/trials[1]-successes[2]/trials[2])/se_prop\nprint(c(pooled = pool_prop, z = z2, p_two_sided = 2*pnorm(-abs(z2))))\nprint(rbind(null_successes = trials*pool_prop, null_failures = trials*(1-pool_prop)))\n",
+      "keywords": "W09-Proportions Original extension XII.12 extension",
+      "expanded": false,
+      "artwork": "week09-assets/slide-16.svg",
+      "thumb": "week09-assets/slide-16-thumb.png"
+    },
+    {
+      "id": "week09-tell-site",
+      "aliases": [
+        "slide-17"
+      ],
+      "number": 17,
+      "title": "Tell Tweini combines different evidence streams",
+      "alt": "Tell Tweini combines different evidence streams. Tell Tweini · northern Levant, Bronze to Iron Age. 410 plant assays in the source-derived teaching table. An assay can combine several seeds or grains.",
+      "explanation": "Tell Tweini in the northern Levant provides a Bronze-to-Iron Age archaeological sequence. Plants, animals and humans describe different units and scales of evidence. The 410-row plant table represents source plant assays. Fuller reports homogenizing about 4–6 grains or seeds for many assays, while barley was measured as individual grains. One CSV row therefore need not represent one biological plant; check assay and context before treating records as independent.",
+      "code": "",
+      "keywords": " Case setting XIII–XIV; XXII.23",
+      "expanded": false,
+      "artwork": "week09-assets/slide-17.svg",
+      "thumb": "week09-assets/slide-17-thumb.png"
+    },
+    {
+      "id": "week09-isotope",
+      "aliases": [
+        "slide-18"
+      ],
+      "number": 18,
+      "title": "Distinguish measured δ¹³C and derived Δ¹³C",
+      "alt": "A three-stage display traces laboratory measurement, correction and derived discrimination in per mille.",
+      "explanation": "Read the artwork: Which carbon quantity enters the classroom test?\n\nThe source corrects charred plant δ¹³C and combines corrected plant and atmospheric δ¹³C to derive discrimination Δ¹³C. Higher Δ¹³C in this C3 weed is consistent with higher water availability under an ecophysiological model. δ¹³C and Δ¹³C are distinct quantities, both often expressed in ‰, and the CSV column measure uses the literal label delta13c for Δ¹³C.",
+      "code": "",
+      "keywords": "W09-Isotope Case; Workflow XIII–XV",
+      "expanded": false,
+      "artwork": "week09-assets/slide-18.svg",
+      "thumb": "week09-assets/slide-18-thumb.png"
+    },
+    {
+      "id": "week09-raw-points",
+      "aliases": [
+        "slide-19"
+      ],
+      "number": 19,
+      "title": "Compare the source-valid records before testing",
+      "alt": "Raw jittered values and mean 95% t intervals for ten observations per group, on the same Δ¹³C per-mille scale.",
+      "explanation": "Read the artwork: Which group has the higher mean, and do raw points overlap?\n\nFilter 410 rows to Lolium cf. multiflorum, source-derived Δ¹³C and the named periods. Plot each of the ten values per period and the group means, with separate mean intervals on one shared Δ¹³C scale. Group means 17.8656‰ and 16.7757‰. The effect direction is Middle minus Late; the mean contrast gets its own CI on a difference scale.",
+      "code": "",
+      "keywords": "W09-Tell-Tweini Assignment 6 XIV–XVII",
+      "expanded": false,
+      "artwork": "week09-assets/slide-19.svg",
+      "thumb": "week09-assets/slide-19-thumb.png"
+    },
+    {
+      "id": "week09-welch-student",
+      "aliases": [
+        "slide-20"
+      ],
+      "number": 20,
+      "title": "One contrast, two independent variance models",
+      "alt": "Two horizontal 95% intervals on a common difference axis, with zero and the same point estimate marked.",
+      "explanation": "Read the artwork: What changes when both tests have the same SE?\n\nWelch primary: +1.0899‰, SE 0.4133‰, t=2.6372, df≈14.30, 95% CI [0.2053,1.9746]‰, p=.01924. Student secondary: same SE and t under equal n, df=18, CI [0.2216,1.9582]‰, p=.01674. A different reference distribution changes uncertainty and the p-value even when the observed effect and SE agree.\n\nThe two period SDs are 0.647901‰ (Middle) and 1.135019‰ (Late). The pooled SD is 0.924133‰, Cohen’s d=1.179392 and approximate Hedges’ g=1.129559 (J=0.9577465 with pooled df=18). This standardization is a descriptive companion to the raw effect and the primary Welch interval.",
+      "code": "",
+      "keywords": "W09-Welch-Student §§7,9–11; Case XIX–XXI",
+      "expanded": false,
+      "artwork": "week09-assets/slide-20.svg",
+      "thumb": "week09-assets/slide-20-thumb.png"
+    },
+    {
+      "id": "week09-paper-vs-class",
+      "aliases": [
+        "slide-21"
+      ],
+      "number": 21,
+      "title": "Compare the paper result with the course outputs",
+      "alt": "Table separates the reported paper value from the Welch and Student results of the frozen classroom computation.",
+      "explanation": "Read the artwork: Which p-value did Fuller and colleagues report?\n\nThe publication reports an independent-samples t-test p=.015 for Middle versus Late Bronze Age wild ryegrass. The frozen course data give .01924 by Welch and .01674 by pooled Student. Keep all three as distinct outputs. The paper’s ryegrass paragraph does not give enough test details to resolve the difference; do not label the classroom result an exact replication.",
+      "code": "",
+      "keywords": "W09-Publication Case; R workflow XXI.21; XXII.23",
+      "expanded": false,
+      "artwork": "week09-assets/slide-21.svg",
+      "thumb": "week09-assets/slide-21-thumb.png"
+    },
+    {
+      "id": "week09-water-interpretation",
+      "aliases": [
+        "slide-22"
+      ],
+      "number": 22,
+      "title": "Read the plant-water signal with its archaeological alternatives",
+      "alt": "Read the plant-water signal with its archaeological alternatives. Higher Δ¹³C is consistent with differences in plant water status. Check crop association, timing, field location and cultivation. The period contrast alone does not identify irrigation or climate.",
+      "explanation": "The frozen comparison indicates higher mean Δ¹³C in Middle than Late Bronze Age ryegrass, consistent with differing water status for these samples. Fuller discusses changing crop association and reduced moisture. Field position, crop association, growth stage, cultivation, irrigation and regional climate could contribute. Interpret specimen selection and context; a period contrast cannot distinguish irrigation from climate.",
+      "code": "",
+      "keywords": " Case interpretation XXII.23",
+      "expanded": false,
+      "artwork": "week09-assets/slide-22.svg",
+      "thumb": "week09-assets/slide-22-thumb.png"
+    },
+    {
+      "id": "week09-r-workflow",
+      "aliases": [
+        "slide-23"
+      ],
+      "number": 23,
+      "title": "Run a reproducible comparison from the course root",
+      "alt": "Run a reproducible comparison from the course root. Audit the frozen CSV and select the taxon, measure and periods. Show raw points, means and spread. Keep Middle minus Late. Report Welch first, then compare pooled Student and the paper.",
+      "explanation": "Inspect schema and period counts, preserve taxon and measurement definitions, plot and summarize, Welch first, report raw effect and uncertainty, then standardized effects and pooled comparison. Inspect provenance and raw distributions before interpreting the numbers. The root-relative CSV path and all actual code are in the companion.",
+      "code": "path <- \"assignments/assignment06_tell_tweini_ttest/data/tell_tweini_ttest.csv\"\nplants <- read.csv(path, na.strings = c(\"\", \"NA\"))\nrequired <- c(\"source_row_id\",\"period\",\"taxon\",\"measure\",\"isotope_value\")\nstopifnot(all(required %in% names(plants)), is.numeric(plants$isotope_value),\n          nrow(plants)==410L, !anyNA(plants$source_row_id),\n          anyDuplicated(plants$source_row_id)==0L)\nprint(table(plants$period))\nprint(table(plants$measure))\nrye <- subset(plants, taxon == \"Lolium cf. multiflorum\" & measure == \"delta13c\" &\n                       period %in% c(\"Middle Bronze Age\",\"Late Bronze Age\"))\nmba <- rye$isotope_value[rye$period == \"Middle Bronze Age\"]\nlba <- rye$isotope_value[rye$period == \"Late Bronze Age\"]\nstopifnot(length(mba)==10L, length(lba)==10L, all(is.finite(c(mba,lba))))\ndescribe <- function(x) c(n=length(x), mean=mean(x), SD=sd(x))\nprint(rbind(Middle = describe(mba), Late = describe(lba)))\nstripchart(list(Middle=mba,Late=lba), method=\"stack\", pch=19,\n           xlab=\"Source-derived Delta13C (per mille)\")\nop <- par(mfrow=c(1,2))\nqqnorm(mba, main=\"Middle Bronze Age\"); qqline(mba)\nqqnorm(lba, main=\"Late Bronze Age\"); qqline(lba)\npar(op)\nprint(c(shapiro_mba = shapiro.test(mba)$p.value,\n        shapiro_lba = shapiro.test(lba)$p.value))\n\nn1 <- length(mba); n2 <- length(lba)\ns1sq <- var(mba); s2sq <- var(lba)\ndiff <- mean(mba)-mean(lba)\nw1 <- s1sq/n1; w2 <- s2sq/n2\nse_w <- sqrt(w1+w2)\ndf_w <- (w1+w2)^2/(w1^2/(n1-1)+w2^2/(n2-1))\ndf_s <- n1+n2-2\nsp <- sqrt(((n1-1)*s1sq+(n2-1)*s2sq)/df_s)\nse_s <- sp*sqrt(1/n1+1/n2)\nwelch <- t.test(mba,lba, var.equal=FALSE, alternative=\"two.sided\")\nstudent <- t.test(mba,lba, var.equal=TRUE, alternative=\"two.sided\")\nd <- diff/sp\nJ <- 1-3/(4*df_s-1)\ng <- J*d\nprint(rbind(\n  Welch=c(effect=diff, SE=se_w, t=unname(welch$statistic), df=df_w,\n          lower=welch$conf.int[1], upper=welch$conf.int[2], p=welch$p.value),\n  Student=c(effect=diff, SE=se_s, t=unname(student$statistic), df=df_s,\n            lower=student$conf.int[1], upper=student$conf.int[2], p=student$p.value)))\nprint(c(pooled_SD=sp, cohen_d=d, J_approx=J, hedges_g_approx=g))\n",
+      "keywords": " Workflow XIII–XXV",
+      "expanded": false,
+      "artwork": "week09-assets/slide-23.svg",
+      "thumb": "week09-assets/slide-23-thumb.png"
+    },
+    {
+      "id": "week09-practice",
+      "aliases": [
+        "slide-24"
+      ],
+      "number": 24,
+      "title": "Work the checks before viewing feedback",
+      "alt": "Work the checks before viewing feedback. A. Contrast independent and paired study designs. B. Hold the effect fixed while SE changes. C. Compare a one-sample t test and a proportion z test. D. Calculate the Tell Tweini difference and Welch SE. E. Translate the raw effect into d and approximate g. F. Choose a method for a mean or rank question. G. Link the published result to a bounded interpretation.",
+      "explanation": "Provide all A–G questions, data and conditions. Ask learners to identify the observational unit before selecting a formula, and state the subtraction order before computing. Keep the next page hidden until predictions are recorded.\n\nA. Four bone lengths in the first column are 2, 4, 5, 7 mm; the second column contains 4, 5, 7, 10 mm. Compare two study designs using these numeric values: four different bones per group with no matches versus the same four bones measured twice in the listed order. Define second minus first. Identify the observational unit in each design, compute the four paired differences and their mean, and name the SE for each design. Why would a random pairing of unrelated bones be invalid?\n\nB. Two constructed independent comparisons each estimate +2 mm, test a null difference of zero and use df=18. One has SE=0.5 mm and the other SE=1.0 mm. Use t*=2.101 for a 95% interval. Compute both t statistics and intervals. Explain why the larger absolute statistic need not be a larger effect.\n\nC. A constructed sample of six independent projectile-point lengths in cm is (6.8, 7.0, 7.2, 7.6, 7.8, 8.0). Assume the shape supports the small-sample model and compare mean length with a fixed 7.0 cm benchmark. Use the sample SD and identify df and t. In a separate independent binary example, 60 out of 100 trials are successes. Test p₀=.50, using the uncorrected score z approximation, and check expected successes and failures. Which reference belongs to each comparison?\n\nD. The frozen Tell Tweini Δ¹³C groups have n₁=n₂=10, means 17.8656‰ and 16.7757‰, and sample SDs 0.6479‰ and 1.1350‰. Group 1 is Middle Bronze Age. Compute the signed difference and Welch SE. Explain why the pooled and Welch SEs match here, and why Welch can give fractional df versus Student df=18. Would a large Shapiro–Wilk p-value prove that several assays from one context are independent?\n\nE. The independent Tell Tweini comparison gives Welch 95% CI [0.2053, 1.9746]‰ and pooled within-group SD 0.924133‰. Use the effect from D to calculate Cohen’s d and the approximate g with J = 1−3/(4×18−1). Interpret the raw interval before the standardized values. What remains uncertain even though both endpoints exceed zero?\n\nF. For unrelated groups, contrast a raw mean question with a rank/distribution question. For repeated measurements with defensible nonzero differences, contrast paired t and signed-rank. State an assumption or interpretation limit for each rank option. Why does larger n or a favorable diagnostic p-value not justify a method that ignores the matching or context?\n\nG. Fuller et al. report p=.015 for wild ryegrass across Middle and Late Bronze Age; the classroom Welch and pooled calculations use the frozen 10+10 Δ¹³C subset. Describe how measured plant δ¹³C relates to derived Δ¹³C, state the direction of the teaching contrast, and propose one interpretation plus at least two alternatives or contextual checks. Can the comparison establish irrigation or attribute the pattern to climate?",
+      "code": "",
+      "keywords": " Study questions XXIII–XXIV",
+      "expanded": true,
+      "artwork": "week09-assets/slide-24.svg",
+      "thumb": "week09-assets/slide-24-thumb.png"
+    },
+    {
+      "id": "week09-reveal",
+      "aliases": [
+        "slide-25"
+      ],
+      "number": 25,
+      "title": "Explain the design and numbers behind each answer",
+      "alt": "Explain the design and numbers behind each answer. A. Pair differences +2, +1, +2, +3 mm; paired SE 0.408 mm. B. t = 4 or 2; the +2 mm effect stays fixed. C. One-sample t = 2.070 at 5 df; binary z = 2.00. D. +1.0899‰; common SE 0.4133‰, different df. E. d ≈ 1.179; g ≈ 1.130. Interpret the raw interval first. F. Mean and rank comparisons ask different questions. G. A period contrast alone cannot identify a water mechanism.",
+      "explanation": "Reveal complete reasoning, not just a decision. Compare paired and hypothetical independent analyses of the same numbers. Read Tell Tweini as a proxy with plausible alternative explanations.\n\nA. Distinct bones are the units for unrelated groups; complete bone pairs are the units for remeasurement. Differences are 2, 1, 2 and 3 mm, mean +2 mm. For these constructed numbers the paired SE is 0.408 mm; treating them as data from the different unrelated design gives a Welch SE of 1.683 mm. The link must come from design and pair IDs, not numerical similarity.\n\nB. t=4 with SE 0.5 and CI [0.95, 3.05] mm. t=2 with SE 1.0 and CI [−0.10, 4.10] mm. Both estimates are +2 mm. The difference in t reflects uncertainty at fixed effect, and width follows the same SE change.\n\nC. Mean length is 7.4; SE≈0.1932 cm, t≈2.070 with df=5. This is a one-sample t comparison with its sample SD. The binary null expects 50 successes and 50 failures; z=(0.60−0.50)/0.05=2.00 uses the standard normal reference and null-model SE.\n\nD. The signed difference is +1.0899‰ and SE is about .4133‰. Equal group sizes make sₚ²=(s₁²+s₂²)/2, so multiplying by 2/n gives the same SE² as Welch, even when sample variances differ. Welch separately weights uncertainty contributions and approximates df as 14.30, whereas pooled df=18. Shapiro–Wilk addresses shape; specimen and context provenance determine the dependence question.\n\nE. Compatible positive contrast magnitudes under Welch span roughly +0.21 to +1.97‰. d≈1.179 and g≈1.130 after the small-sample approximation. The standardized values are within-group SD units, not ‰. Neither interval nor d solves uncertain representativeness, contextual clustering or the archaeological mechanism.\n\nF. Welch estimates a difference in means for independent groups and Mann–Whitney compares ranks/distributions. A median-shift interpretation requires comparable distributional shapes. Paired t analyzes the mean of difference scores; signed-rank analyzes signed ranks with symmetry conditions for a location interpretation. Neither rank method repairs clustering or arbitrary matching.\n\nG. Measured plant δ¹³C is char-corrected and related to the atmospheric isotope baseline in the source derivation of Δ¹³C. Higher mean Δ¹³C in the Middle Bronze Age is consistent with varied water availability for this C3 weed. Check crop association, field conditions, growth timing and sampling context. Irrigation and climatic change are possible mechanisms among several. The distinct paper and course p-values do not identify one.",
+      "code": "",
+      "keywords": " Study questions; Key distinctions XXIV–XXV",
+      "expanded": true,
+      "artwork": "week09-assets/slide-25.svg",
+      "thumb": "week09-assets/slide-25-thumb.png"
+    },
+    {
+      "id": "week09-exit",
+      "aliases": [
+        "slide-26"
+      ],
+      "number": 26,
+      "title": "Report one justified claim and one limitation",
+      "alt": "Report one justified claim and one limitation. Report the design, signed effect, uncertainty and test. State what these specimens support. Name one limit and one piece of evidence that would help.",
+      "explanation": "Describe the design and signed raw effect with uncertainty, test reference and magnitude. Explain why the sampling units and archaeological mechanism constrain the conclusion even when the p-value is small.",
+      "code": "",
+      "keywords": " Take-Home XXV; Final challenge",
+      "expanded": false,
+      "artwork": "week09-assets/slide-26.svg",
+      "thumb": "week09-assets/slide-26-thumb.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Design and uncertainty",
+      "start": 1
+    },
+    {
+      "title": "Variance, effect and procedure",
+      "start": 8
+    },
+    {
+      "title": "Tell Tweini",
+      "start": 17
+    },
+    {
+      "title": "Practice and feedback",
+      "start": 24
+    }
+  ],
+  "pdf": "week09-assets/week09-visual-master.pdf",
+  "pdfFilename": "ANTH418_Week09.pdf"
+}

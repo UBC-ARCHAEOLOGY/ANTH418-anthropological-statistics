@@ -1,0 +1,24 @@
+---
+title: "Week 9 — Comparing Two Groups: t-tests"
+toc: false
+page-layout: full
+css: viewer.css
+---
+
+```{=html}
+<div class="lecture-viewer" id="lecture-viewer"><p role="status">Loading presentation…</p></div>
+<script type="module">
+import {mount} from "./viewer.js";
+const root = document.getElementById("lecture-viewer");
+try {
+  const response = await fetch("./week09-assets/manifest.json");
+  if (!response.ok) throw new Error(response.statusText);
+  mount(root, await response.json());
+} catch (error) {
+  root.textContent = "The presentation could not load. Serve the site over HTTP and reload.";
+  console.error(error);
+}
+</script>
+```
+
+[Study Guide](../weeks/week09.qmd) · [Practice Workbook](../practice-workbooks/week09.qmd) · [Week 9 readings](../syllabus.qmd#week-9-2-4-november-2026)
