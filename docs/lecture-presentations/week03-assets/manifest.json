@@ -1,0 +1,280 @@
+{
+  "number": 3,
+  "title": "Measurement and Research Design",
+  "version": "Week 3 release",
+  "pdf": "week03-assets/week03-visual-master.pdf",
+  "slideCount": 23,
+  "sections": [
+    {
+      "title": "From questions to measurements",
+      "start": 1
+    },
+    {
+      "title": "Design research under constraints",
+      "start": 9
+    },
+    {
+      "title": "Match the claim to the design",
+      "start": 13
+    },
+    {
+      "title": "Audit the isotope data",
+      "start": 18
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "number": 1,
+      "title": "Measurement and research design",
+      "alt": "Question → Measurement → Design → Inference",
+      "explanation": "In Week 2 we counted rows in the Knipper file. Ask what one row represents before treating that count as a denominator. Then trace the original lecture sequence from definitions and measurement quality to design and inference.",
+      "keywords": "From questions to measurements",
+      "artwork": "week03-assets/slide-01-artwork.webp",
+      "preview": "week03-assets/slide-01-preview.webp",
+      "thumb": "week03-assets/slide-01-thumb.webp"
+    },
+    {
+      "id": "slide-02",
+      "number": 2,
+      "title": "From a concept to an observation",
+      "alt": "Concept → Definition → Indicator → Value",
+      "explanation": "Diet is a broad concept. Human bone-collagen isotope values are indicators relevant to some aspects of diet. State what was measured, the protocol and unit, and the assumptions connecting the value to the concept.",
+      "keywords": "From questions to measurements",
+      "artwork": "week03-assets/slide-02-artwork.webp",
+      "preview": "week03-assets/slide-02-preview.webp",
+      "thumb": "week03-assets/slide-02-thumb.webp"
+    },
+    {
+      "id": "slide-03",
+      "number": 3,
+      "title": "One indicator or several dimensions?",
+      "alt": "Single dimension: vessel wall thickness · Several dimensions: household well-being",
+      "explanation": "An indicator may capture one dimension well while leaving other dimensions unmeasured. Document how dimensions are chosen and, if combined, how they are weighted. Check whether the definition travels across contexts.",
+      "keywords": "From questions to measurements",
+      "artwork": "week03-assets/slide-03-artwork.webp",
+      "preview": "week03-assets/slide-03-preview.webp",
+      "thumb": "week03-assets/slide-03-thumb.webp"
+    },
+    {
+      "id": "slide-04",
+      "number": 4,
+      "title": "Predictors and outcomes express a question",
+      "alt": "Predictor X · Outcome Y · Rival explanation Z",
+      "explanation": "Variable roles depend on the research question. An association does not establish which way an effect runs. The original lecture’s school example shows how an operational definition or weak theory can encourage a reversed account. Compare plausible directions before fitting a model.",
+      "keywords": "From questions to measurements",
+      "artwork": "week03-assets/slide-04-artwork.webp",
+      "preview": "week03-assets/slide-04-preview.webp",
+      "thumb": "week03-assets/slide-04-thumb.webp"
+    },
+    {
+      "id": "slide-05",
+      "number": 5,
+      "title": "Four measurement scales",
+      "alt": "Nominal: artifact class · Ordinal: preservation grade · Interval: calendar year · Ratio: thickness in mm",
+      "explanation": "Nominal values distinguish categories. Ordinal values also have order. Equal differences are interpretable on interval and ratio scales. Ratio scales add a meaningful zero. The fact that a column contains numbers does not establish its scale.",
+      "keywords": "From questions to measurements",
+      "artwork": "week03-assets/slide-05-artwork.webp",
+      "preview": "week03-assets/slide-05-preview.webp",
+      "thumb": "week03-assets/slide-05-thumb.webp"
+    },
+    {
+      "id": "slide-06",
+      "number": 6,
+      "title": "Preserve original detail",
+      "alt": "Record the measured thickness. · Derive size classes for a specific comparison. · Keep the thresholds and original values.",
+      "explanation": "A coarse class cannot recover the individual measurements that produced it. Collect at a level justified by the instrument and question. Keep the original column and document the grouping rule.",
+      "keywords": "From questions to measurements",
+      "artwork": "week03-assets/slide-06-artwork.webp",
+      "preview": "week03-assets/slide-06-preview.webp",
+      "thumb": "week03-assets/slide-06-thumb.webp"
+    },
+    {
+      "id": "slide-07",
+      "number": 7,
+      "title": "Four checks on measurement quality",
+      "alt": "Reliability: repeatability · Precision: measurement detail or random spread · Accuracy: agreement with a reference · Validity: support for the intended interpretation",
+      "explanation": "Resolution and repeated scatter are related to precision but involve different checks. Test interobserver agreement when people classify objects. Use calibration to check accuracy, and examine face, content, criterion or construct evidence as appropriate for validity.",
+      "keywords": "From questions to measurements",
+      "artwork": "week03-assets/slide-07-artwork.webp",
+      "preview": "week03-assets/slide-07-preview.webp",
+      "thumb": "week03-assets/slide-07-thumb.webp"
+    },
+    {
+      "id": "slide-08",
+      "number": 8,
+      "title": "A repeatable reading can be biased",
+      "alt": "Three constructed readings at 21.9, 22.0 and 22.1 mm cluster about 2 mm above a reference marker at 20 mm.",
+      "explanation": "These constructed readings cluster tightly but sit about 2 mm above the reference. Reliability does not establish accuracy, and calibrating a device does not by itself establish the validity of a proxy for diet or status.",
+      "keywords": "From questions to measurements",
+      "artwork": "week03-assets/slide-08-artwork.webp",
+      "preview": "week03-assets/slide-08-preview.webp",
+      "thumb": "week03-assets/slide-08-thumb.webp"
+    },
+    {
+      "id": "slide-09",
+      "number": 9,
+      "title": "A question must survive contact with the field",
+      "alt": "Question · Evidence and access · Ethics, time and resources",
+      "explanation": "Research moves iteratively between the literature, feasible evidence, and design. Before expanding a project, check whether the data and permissions support the measurement and comparison the question requires.",
+      "keywords": "Design research under constraints",
+      "artwork": "week03-assets/slide-09-artwork.webp",
+      "preview": "week03-assets/slide-09-preview.webp",
+      "thumb": "week03-assets/slide-09-thumb.webp"
+    },
+    {
+      "id": "slide-10",
+      "number": 10,
+      "title": "Name the kind of social variable",
+      "alt": "Internal states · External states · Reported behavior · Observed behavior · Artifacts and environments",
+      "explanation": "The original lecture distinguishes reported behavior from observed behavior. It groups artifacts and environments as material or spatial evidence. The typology guides the choice of evidence and its unit. Also distinguish categorical from quantitative predictors and outcomes. The four pairings suggest different summaries and graphics without deciding by themselves what inference is justified.",
+      "keywords": "Design research under constraints",
+      "artwork": "week03-assets/slide-10-artwork.webp",
+      "preview": "week03-assets/slide-10-preview.webp",
+      "thumb": "week03-assets/slide-10-thumb.webp"
+    },
+    {
+      "id": "slide-11",
+      "number": 11,
+      "title": "Data type and analysis can cross",
+      "alt": "Narratives can be coded and counted. · Numerical patterns can guide qualitative inquiry.",
+      "explanation": "Describe the data type and the analytic operation separately. Community categories can emerge through free lists or pile sorts and later be recorded systematically. State who takes part and which meanings are lost or retained through coding.",
+      "keywords": "Design research under constraints",
+      "artwork": "week03-assets/slide-11-artwork.webp",
+      "preview": "week03-assets/slide-11-preview.webp",
+      "thumb": "week03-assets/slide-11-thumb.webp"
+    },
+    {
+      "id": "slide-12",
+      "number": 12,
+      "title": "Mixed methods need a point of integration",
+      "alt": "QUAL → QUAN: build an instrument · QUAN → QUAL: explain a pattern · Concurrent: compare strands",
+      "explanation": "Decide which question drives the design and where strands inform each other: sampling, instrument design, interpretation, or another specified step. A sequential design uses what the first strand found to shape the second. Later in the lecture, revisit sequential designs and see how researchers and participants can share decisions.",
+      "keywords": "Design research under constraints",
+      "artwork": "week03-assets/slide-12-artwork.webp",
+      "preview": "week03-assets/slide-12-preview.webp",
+      "thumb": "week03-assets/slide-12-thumb.webp"
+    },
+    {
+      "id": "slide-13",
+      "number": 13,
+      "title": "Design is a blueprint for inference",
+      "alt": "Objective → Sample → Measure → Analyze → Interpret",
+      "explanation": "Exploratory and confirmatory goals form a continuum. Document which decisions preceded inspection and which were made in response to the observations. Preserve an analysis plan when assessing a prespecified hypothesis.",
+      "keywords": "Match the claim to the design",
+      "artwork": "week03-assets/slide-13-artwork.webp",
+      "preview": "week03-assets/slide-13-preview.webp",
+      "thumb": "week03-assets/slide-13-thumb.webp"
+    },
+    {
+      "id": "slide-14",
+      "number": 14,
+      "title": "Four questions for a causal claim",
+      "alt": "Does X vary with Y? · Could Z explain both? · Did X precede Y? · How could X affect Y?",
+      "explanation": "Covariation, nonspuriousness, temporal precedence and mechanism guide the course’s causal audit. The evidence for each depends on design and assumptions. A correlation alone cannot settle those questions.",
+      "keywords": "Match the claim to the design",
+      "artwork": "week03-assets/slide-14-artwork.webp",
+      "preview": "week03-assets/slide-14-preview.webp",
+      "thumb": "week03-assets/slide-14-thumb.webp"
+    },
+    {
+      "id": "slide-15",
+      "number": 15,
+      "title": "What does one row represent?",
+      "alt": "Person · Measurement · Context · Site",
+      "explanation": "The Week 2 teaching extract has 69 unique source rows and one retained person per row. In primary records, a row may describe a laboratory determination rather than an individual or site. Link repeated rows with identifiers. Collect at the lowest useful and ethical level while keeping links to larger units. A site-average association cannot identify the association among individuals within sites.",
+      "keywords": "Match the claim to the design",
+      "artwork": "week03-assets/slide-15-artwork.webp",
+      "preview": "week03-assets/slide-15-preview.webp",
+      "thumb": "week03-assets/slide-15-thumb.webp"
+    },
+    {
+      "id": "slide-16",
+      "number": 16,
+      "title": "Three choices describe a design",
+      "alt": "Observational or experimental · Cross-sectional or longitudinal · Single-case or comparative",
+      "explanation": "Crossing three binary choices yields eight basic combinations. Observations made at multiple time points can form a longitudinal design without an intervention. Repeated laboratory readings at one time point assess measurement repeatability. A comparison between sites is observational when the investigator did not assign the exposures or conditions.",
+      "keywords": "Match the claim to the design",
+      "artwork": "week03-assets/slide-16-artwork.webp",
+      "preview": "week03-assets/slide-16-preview.webp",
+      "thumb": "week03-assets/slide-16-thumb.webp"
+    },
+    {
+      "id": "slide-17",
+      "number": 17,
+      "title": "Build the next strand with participants",
+      "alt": "QUAL → QUAN: develop a measure · QUAN → QUAL: investigate a pattern · Co-design questions and protocols",
+      "explanation": "In sequential mixed methods, earlier findings shape the next phase. Participatory research can share decisions about questions, measures and protocols. Action research goes further by planning an intervention, observing results and refining the action with participants.",
+      "keywords": "Match the claim to the design",
+      "artwork": "week03-assets/slide-17-artwork.webp",
+      "preview": "week03-assets/slide-17-preview.webp",
+      "thumb": "week03-assets/slide-17-thumb.webp"
+    },
+    {
+      "id": "slide-18",
+      "number": 18,
+      "title": "An isotope value is a measurement and a proxy",
+      "alt": "Measurement: a collagen isotope value · Proxy: evidence relevant to diet",
+      "explanation": "The isotope measurement is direct for the submitted sample and indirect for diet. The measured δ¹³C and δ¹⁵N values are per mille relative to reference ratios. Preservation, age, animal and crop baselines, and sampling decisions can matter. Consider competing explanations rather than treating the site label or isotope value as a dietary category.",
+      "keywords": "Audit the isotope data",
+      "artwork": "week03-assets/slide-18-artwork.webp",
+      "preview": "week03-assets/slide-18-preview.webp",
+      "thumb": "week03-assets/slide-18-thumb.webp"
+    },
+    {
+      "id": "slide-19",
+      "number": 19,
+      "title": "Document how a row was produced",
+      "alt": "Selection · Collagen screening · Laboratory result · Teaching extract",
+      "explanation": "The study selected 75 people. After collagen-quality exclusions, 69 people were retained in the teaching file. Record identifiers, sampling frame, exclusions and transformation rules. A codebook should identify units, category meanings, and missingness. FAIR concerns findability, accessibility, interoperability and reuse, which can coexist with controlled access.",
+      "keywords": "Audit the isotope data",
+      "artwork": "week03-assets/slide-19-artwork.webp",
+      "preview": "week03-assets/slide-19-preview.webp",
+      "thumb": "week03-assets/slide-19-thumb.webp"
+    },
+    {
+      "id": "slide-20",
+      "number": 20,
+      "title": "Concept check: rows or people?",
+      "alt": "Two laboratory rows share an individual ID. · The research question compares people. · What should you check before counting?",
+      "explanation": "Explain how you would establish the intended unit before interpreting the denominator. Do not assume that repeated IDs are mistakes or independent people.",
+      "keywords": "Audit the isotope data",
+      "artwork": "week03-assets/slide-20-artwork.webp",
+      "preview": "week03-assets/slide-20-preview.webp",
+      "thumb": "week03-assets/slide-20-thumb.webp"
+    },
+    {
+      "id": "slide-21",
+      "number": 21,
+      "title": "Answer: inspect the recorded unit",
+      "alt": "Check why the same ID occurs. · Keep repeated measures linked. · Count people using the documented design.",
+      "explanation": "Repeated rows could represent a planned repeat, different kinds of measurements, or an error. Keep provenance visible and choose the analysis after checking which explanation applies.",
+      "keywords": "Audit the isotope data",
+      "artwork": "week03-assets/slide-21-artwork.webp",
+      "preview": "week03-assets/slide-21-preview.webp",
+      "thumb": "week03-assets/slide-21-thumb.webp"
+    },
+    {
+      "id": "slide-22",
+      "number": 22,
+      "title": "Reproduce the calculation and assess the claim",
+      "alt": "Reproduce: trace data and code to output. · Replicate: evaluate the claim with new evidence.",
+      "explanation": "A rerun can establish computational reproducibility for a documented environment. Replication and robustness address additional questions and can be difficult when contexts or data-producing processes differ. Evaluate the suitability of evidence and methods for the claim.",
+      "keywords": "Audit the isotope data",
+      "artwork": "week03-assets/slide-22-artwork.webp",
+      "preview": "week03-assets/slide-22-preview.webp",
+      "thumb": "week03-assets/slide-22-thumb.webp"
+    },
+    {
+      "id": "slide-23",
+      "number": 23,
+      "title": "Finish with a design check",
+      "alt": "What do I measure? · What is my unit? · What can my design support?",
+      "explanation": "Use the workbook to audit the Knipper file, identify a defensible comparison and list what evidence would change the interpretation. Leave a codebook and a rendering record another reader can inspect.",
+      "keywords": "Audit the isotope data",
+      "artwork": "week03-assets/slide-23-artwork.webp",
+      "preview": "week03-assets/slide-23-preview.webp",
+      "thumb": "week03-assets/slide-23-thumb.webp"
+    }
+  ]
+}

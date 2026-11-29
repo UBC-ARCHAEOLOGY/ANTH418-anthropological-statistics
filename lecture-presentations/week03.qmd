@@ -1,0 +1,26 @@
+---
+title: "Week 3 — Measurement and Research Design"
+toc: false
+page-layout: full
+css: viewer.css
+---
+
+```{=html}
+<div class="lecture-viewer" id="lecture-viewer"><p role="status">Loading presentation…</p></div>
+<script type="module">
+import {mount} from "./viewer.js";
+const root = document.getElementById("lecture-viewer");
+try {
+  const response = await fetch("./week03-assets/manifest.json");
+  if (!response.ok) throw new Error(response.statusText);
+  mount(root, await response.json());
+} catch (error) {
+  root.textContent = "The presentation could not load. Serve the site over HTTP and reload.";
+  console.error(error);
+}
+</script>
+```
+
+[Study Guide](../weeks/week03.qmd) · [Practice Workbook](../practice-workbooks/week03.qmd) · [Week 3 readings](../syllabus.qmd#week-3-21-23-september-2026)
+
+The syllabus lists Bernard (2018), chapters 4 and 15, as required reading. Bernard and Wutich (2027), chapters 1–3, are conceptual references for the Study Guide.

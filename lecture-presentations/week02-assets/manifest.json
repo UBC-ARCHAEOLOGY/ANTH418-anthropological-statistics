@@ -1,0 +1,301 @@
+{
+  "number": 2,
+  "title": "Using R, RStudio, and Quarto",
+  "version": "Week 2 release",
+  "pdf": "week02-assets/week02-visual-master.pdf",
+  "slideCount": 24,
+  "sections": [
+    {
+      "title": "An analysis another person can follow",
+      "start": 1
+    },
+    {
+      "title": "Set up a project you can rerun",
+      "start": 5
+    },
+    {
+      "title": "Read and write short R expressions",
+      "start": 9
+    },
+    {
+      "title": "Work with an archaeological CSV",
+      "start": 14
+    },
+    {
+      "title": "Show a reader what ran",
+      "start": 20
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "number": 1,
+      "title": "Using R, RStudio, and Quarto",
+      "alt": "Question → Data → Code → Evidence",
+      "explanation": "Follow an archaeological question through a small, rerunnable analysis. Use the Knipper et al. teaching dataset to learn how data and code support a claim.",
+      "keywords": "An analysis another person can follow",
+      "artwork": "week02-assets/slide-01-artwork.webp",
+      "preview": "week02-assets/slide-01-preview.webp",
+      "thumb": "week02-assets/slide-01-thumb.webp"
+    },
+    {
+      "id": "slide-02",
+      "number": 2,
+      "title": "Start with the question",
+      "alt": "What is one observation? · Which values will we use? · What can we conclude?",
+      "explanation": "Before comparing La Bastida and Gatas, decide what a row represents and record how observations enter the analysis. A command is useful when it answers a question the reader understands.",
+      "keywords": "An analysis another person can follow",
+      "artwork": "week02-assets/slide-02-artwork.webp",
+      "preview": "week02-assets/slide-02-preview.webp",
+      "thumb": "week02-assets/slide-02-thumb.webp"
+    },
+    {
+      "id": "slide-03",
+      "number": 3,
+      "title": "What makes an analysis legible?",
+      "alt": "Code runs · Comments explain steps · Prose explains decisions",
+      "explanation": "A literate analysis integrates prose and executable code around an argument. Explain why you filter observations, show the command and report the consequence. A copied number can drift away from the command that produced it.",
+      "keywords": "An analysis another person can follow",
+      "artwork": "week02-assets/slide-03-artwork.webp",
+      "preview": "week02-assets/slide-03-preview.webp",
+      "thumb": "week02-assets/slide-03-thumb.webp"
+    },
+    {
+      "id": "slide-04",
+      "number": 4,
+      "title": "Reproducibility starts during analysis",
+      "alt": "Record inputs · Record transformations · Review the result",
+      "explanation": "Code supplied by AI or another person still needs to be read, run, and checked against the research question. A successful render confirms that the documented computation runs in that environment. Evaluate measurement quality, assumptions, and interpretation separately.",
+      "keywords": "An analysis another person can follow",
+      "artwork": "week02-assets/slide-04-artwork.webp",
+      "preview": "week02-assets/slide-04-preview.webp",
+      "thumb": "week02-assets/slide-04-thumb.webp"
+    },
+    {
+      "id": "slide-05",
+      "number": 5,
+      "title": "Three tools, three jobs",
+      "alt": "R calculates · RStudio organizes your work · Quarto renders the report",
+      "explanation": "R executes calculations, RStudio provides an editor, Console and project interface, and Quarto combines prose with executed code and results. Write lasting code in a file. Use the Console to try small expressions.",
+      "keywords": "Set up a project you can rerun",
+      "artwork": "week02-assets/slide-05-artwork.webp",
+      "preview": "week02-assets/slide-05-preview.webp",
+      "thumb": "week02-assets/slide-05-thumb.webp"
+    },
+    {
+      "id": "slide-06",
+      "number": 6,
+      "title": "Check the setup in order",
+      "alt": "Install R → Open RStudio → Check Quarto",
+      "explanation": "Run R.version.string in the R Console. In the Terminal use quarto --version or quarto check. Render the guide’s minimal test document before working on course data. Follow the current Study Guide for the installation links and operating-system details.",
+      "keywords": "Set up a project you can rerun",
+      "artwork": "week02-assets/slide-06-artwork.webp",
+      "preview": "week02-assets/slide-06-preview.webp",
+      "thumb": "week02-assets/slide-06-thumb.webp"
+    },
+    {
+      "id": "slide-07",
+      "number": 7,
+      "title": "Put files inside the project",
+      "alt": "project/ · analysis.qmd · data/knipper2020_humans.csv",
+      "explanation": "Open the project and check getwd() and list.files(). A project-relative path makes the report portable. The course repository example later in this lecture uses its existing assignments directory.",
+      "keywords": "Set up a project you can rerun",
+      "artwork": "week02-assets/slide-07-artwork.webp",
+      "preview": "week02-assets/slide-07-preview.webp",
+      "thumb": "week02-assets/slide-07-thumb.webp"
+    },
+    {
+      "id": "slide-08",
+      "number": 8,
+      "title": "One source produces the report",
+      "alt": "Write Markdown → Run R cells → Render HTML",
+      "explanation": "A Quarto document combines YAML metadata, headings and paragraphs, fenced executable code cells, and generated output. Save it before rendering. The source file is what you edit and the rendered HTML is what you read or share.",
+      "keywords": "Set up a project you can rerun",
+      "artwork": "week02-assets/slide-08-artwork.webp",
+      "preview": "week02-assets/slide-08-preview.webp",
+      "thumb": "week02-assets/slide-08-thumb.webp"
+    },
+    {
+      "id": "slide-09",
+      "number": 9,
+      "title": "Give a result a name",
+      "alt": "R example. The assignment arrow stores a vector in x. The selectable code is in the slide explanation.",
+      "explanation": "The assignment arrow stores a vector in x. c() combines values, and mean() receives the object as an argument. Object names are case sensitive. Use ?mean to inspect arguments and defaults.",
+      "keywords": "Read and write short R expressions",
+      "code": "x <- c(2, 4, 6)\nmean(x)",
+      "artwork": "week02-assets/slide-09-artwork.webp",
+      "preview": "week02-assets/slide-09-preview.webp",
+      "thumb": "week02-assets/slide-09-thumb.webp"
+    },
+    {
+      "id": "slide-10",
+      "number": 10,
+      "title": "Look at values and types",
+      "alt": "c(2, 4, 6) → numeric · c(\"A\", \"B\") → character · c(TRUE, FALSE) → logical",
+      "explanation": "A vector normally has one underlying type. Mixing numeric and character values can coerce the numbers to character. NA marks missing values. Use is.na() to detect them and explain any decision to omit them.",
+      "keywords": "Read and write short R expressions",
+      "artwork": "week02-assets/slide-10-artwork.webp",
+      "preview": "week02-assets/slide-10-preview.webp",
+      "thumb": "week02-assets/slide-10-thumb.webp"
+    },
+    {
+      "id": "slide-11",
+      "number": 11,
+      "title": "Rows and columns answer different questions",
+      "alt": "Rows: observations · Columns: variables · Cells: recorded values",
+      "explanation": "One row of this teaching extract represents one retained human individual, and site is a grouping variable. A data frame can contain columns of different types. A tibble is a data-frame variant with a compact print method. str() displays column types. A column’s R storage type is different from the meaning of the variable, which Week 3 examines.",
+      "keywords": "Read and write short R expressions",
+      "artwork": "week02-assets/slide-11-artwork.webp",
+      "preview": "week02-assets/slide-11-preview.webp",
+      "thumb": "week02-assets/slide-11-thumb.webp"
+    },
+    {
+      "id": "slide-12",
+      "number": 12,
+      "title": "Install once, load in each session",
+      "alt": "install.packages(\"tidyverse\") · library(tidyverse)",
+      "explanation": "Install a package in the environment where you work. Load it in every new session that needs it, or refer to a function as package::function. In a submitted report, load needed packages in a setup cell and put installation instructions in the documentation.",
+      "keywords": "Read and write short R expressions",
+      "artwork": "week02-assets/slide-12-artwork.webp",
+      "preview": "week02-assets/slide-12-preview.webp",
+      "thumb": "week02-assets/slide-12-thumb.webp"
+    },
+    {
+      "id": "slide-13",
+      "number": 13,
+      "title": "Read a pipe as a sequence",
+      "alt": "Data → Select columns → Filter rows → Summarize",
+      "explanation": "The native pipe passes its left side into the next call. select() keeps columns, filter() keeps rows, mutate() creates or changes columns, and group_by() defines groups for subsequent computations such as summarise(). Inspect intermediate objects while learning.",
+      "keywords": "Read and write short R expressions",
+      "artwork": "week02-assets/slide-13-artwork.webp",
+      "preview": "week02-assets/slide-13-preview.webp",
+      "thumb": "week02-assets/slide-13-thumb.webp"
+    },
+    {
+      "id": "slide-14",
+      "number": 14,
+      "title": "Start with the dataset and its provenance",
+      "alt": "La Bastida and Gatas · Human bone collagen · Carbon and nitrogen isotope values",
+      "explanation": "The course file is a teaching extract from the Knipper et al. study of Bronze Age diets and farming in southeastern Iberia. This lecture imports and checks it. Use the article and data documentation to understand how the measurements were produced.",
+      "keywords": "Work with an archaeological CSV",
+      "artwork": "week02-assets/slide-14-artwork.webp",
+      "preview": "week02-assets/slide-14-preview.webp",
+      "thumb": "week02-assets/slide-14-thumb.webp"
+    },
+    {
+      "id": "slide-15",
+      "number": 15,
+      "title": "Import and inspect before computing",
+      "alt": "R example. Run this code from the course repository root. The selectable code is in the slide explanation.",
+      "explanation": "Run this code from the course repository root. The code verifies the CSV path, imports it, and prints dimensions and column names. In a downloaded workbook use the workbook’s own data directory. Check that source_row_id has no duplicates in this extract. Week 3 asks whether an identifier would still represent the same level in the raw laboratory records.",
+      "keywords": "Work with an archaeological CSV",
+      "code": "# Run from the ANTH418 repository root.\ncsv <- file.path(\n  \"assignments\", \"assignment01_knipper_descriptive\",\n  \"data\", \"knipper2020_humans.csv\"\n)\nstopifnot(file.exists(csv))\nknipper <- read.csv(csv)\ndim(knipper)\nnames(knipper)\nstr(knipper)\nstopifnot(!anyDuplicated(knipper$source_row_id))",
+      "artwork": "week02-assets/slide-15-artwork.webp",
+      "preview": "week02-assets/slide-15-preview.webp",
+      "thumb": "week02-assets/slide-15-thumb.webp"
+    },
+    {
+      "id": "slide-16",
+      "number": 16,
+      "title": "Select variables, then decide which rows to keep",
+      "alt": "R example. Keeping columns changes what you can inspect, while filtering changes the set of observations. The selectable code is in the slide explanation.",
+      "explanation": "Keeping columns changes what you can inspect, while filtering changes the set of observations. First count missing values by variable and decide how to handle them. The accompanying example filters only for the exploratory carbon display.",
+      "keywords": "Work with an archaeological CSV",
+      "code": "isotopes <- knipper[c(\"site\", \"d13c\", \"d15n\")]\ncolSums(is.na(isotopes))\ncarbon <- subset(isotopes, !is.na(d13c))",
+      "artwork": "week02-assets/slide-16-artwork.webp",
+      "preview": "week02-assets/slide-16-preview.webp",
+      "thumb": "week02-assets/slide-16-thumb.webp"
+    },
+    {
+      "id": "slide-17",
+      "number": 17,
+      "title": "A summary needs its denominator",
+      "alt": "R example. A count audit describes this teaching file. The selectable code is in the slide explanation.",
+      "explanation": "A count audit describes this teaching file. It does not support an inference about diet or population differences. In grouped summaries, specify the grouping variables and show whether the denominator counts all rows or only usable values.",
+      "keywords": "Work with an archaeological CSV",
+      "code": "table(knipper$site)\nnrow(carbon)",
+      "artwork": "week02-assets/slide-17-artwork.webp",
+      "preview": "week02-assets/slide-17-preview.webp",
+      "thumb": "week02-assets/slide-17-thumb.webp"
+    },
+    {
+      "id": "slide-18",
+      "number": 18,
+      "title": "Build a plot from a mapping and a layer",
+      "alt": "Histogram of pooled human bone-collagen δ¹³C for 69 people. The horizontal axis shows δ¹³C in ‰ and the vertical axis shows counts. The tallest bin is −19.5 to −19.0‰. Most values are between −19.5 and −18.5‰, with a longer tail toward less-negative values. The six 0.5‰ bins from −20.0 to −17.0‰ contain 4, 26, 21, 11, 4 and 3 observations.",
+      "explanation": "The copyable example uses base R hist() with six shared 0.5‰ bins for the pooled teaching demonstration. The tallest bin is −19.5 to −19.0‰, and the observed distribution has a longer tail toward less-negative values. In the workbook’s ggplot2 workflow, aes() links variables to features of the plot and geom_histogram() adds the layer. The pooled teaching display is for learning the workflow. Explore reasonable bin widths and show a clear unit before interpreting the shape.",
+      "keywords": "Work with an archaeological CSV",
+      "code": "hist(carbon$d13c, breaks = seq(-20, -17, by = 0.5),\n     right = FALSE, xlab = \"Bone-collagen carbon isotope value (per mille)\",\n     main = \"Pooled teaching observations\")",
+      "artwork": "week02-assets/slide-18-artwork.webp",
+      "preview": "week02-assets/slide-18-preview.webp",
+      "thumb": "week02-assets/slide-18-thumb.webp"
+    },
+    {
+      "id": "slide-19",
+      "number": 19,
+      "title": "Exploring and explaining serve different purposes",
+      "alt": "Explore: try and compare · Explain: curate and label",
+      "explanation": "Exploratory plots help you find missingness, anomalies, and candidate patterns. An explanatory plot gives a reader the relevant comparison, units, and context. Keep enough record of exploration to make the final choice inspectable.",
+      "keywords": "Work with an archaeological CSV",
+      "artwork": "week02-assets/slide-19-artwork.webp",
+      "preview": "week02-assets/slide-19-preview.webp",
+      "thumb": "week02-assets/slide-19-thumb.webp"
+    },
+    {
+      "id": "slide-20",
+      "number": 20,
+      "title": "Use inline R for results in sentences",
+      "alt": "R example. The rendered example uses the literal inline expression shown here to insert the observed row count into a sentence. The selectable code is in the slide explanation.",
+      "explanation": "The rendered example uses the literal inline expression shown here to insert the observed row count into a sentence. Inline R evaluates a short expression in prose. The variables it refers to must be defined in an earlier cell. Re-render after changing the data. In a cell, echo controls code visibility, warning controls warning display, and eval controls whether the cell executes.",
+      "keywords": "Show a reader what ran",
+      "code": "The file has `r nrow(knipper)` observations.",
+      "artwork": "week02-assets/slide-20-artwork.webp",
+      "preview": "week02-assets/slide-20-preview.webp",
+      "thumb": "week02-assets/slide-20-thumb.webp"
+    },
+    {
+      "id": "slide-21",
+      "number": 21,
+      "title": "Diagnose the first error",
+      "alt": "Object missing → check names and execution order · File missing → check project and path · Function missing → check package and spelling",
+      "explanation": "If the Console shows +, check for an unfinished expression such as an unmatched quote or parenthesis. Escape cancels the pending input in RStudio. Resolve the first error before interpreting downstream errors.",
+      "keywords": "Show a reader what ran",
+      "artwork": "week02-assets/slide-21-artwork.webp",
+      "preview": "week02-assets/slide-21-preview.webp",
+      "thumb": "week02-assets/slide-21-thumb.webp"
+    },
+    {
+      "id": "slide-22",
+      "number": 22,
+      "title": "Concept check: where did the object come from?",
+      "alt": "The Console prints x. · A fresh render says object 'x' not found. · What must change in the document?",
+      "explanation": "Explain how the Console can have an object that the render cannot see. Then predict where the definition of x belongs in the Quarto document.",
+      "keywords": "Show a reader what ran",
+      "artwork": "week02-assets/slide-22-artwork.webp",
+      "preview": "week02-assets/slide-22-preview.webp",
+      "thumb": "week02-assets/slide-22-thumb.webp"
+    },
+    {
+      "id": "slide-23",
+      "number": 23,
+      "title": "Answer: define it before you use it",
+      "alt": "Add the code that creates x. · Place it above the first reference to x. · Render from a clean session.",
+      "explanation": "The report must create all objects it uses. Include the imports and package calls that the report actually depends on. Clean rendering detects hidden session state and stale manual output.",
+      "keywords": "Show a reader what ran",
+      "artwork": "week02-assets/slide-23-artwork.webp",
+      "preview": "week02-assets/slide-23-preview.webp",
+      "thumb": "week02-assets/slide-23-thumb.webp"
+    },
+    {
+      "id": "slide-24",
+      "number": 24,
+      "title": "Close the loop",
+      "alt": "Question → Import → Inspect → Plot → Explain → Render",
+      "explanation": "Use the Practice Workbook to run the sequence yourself. Be ready to explain the observed unit, the choices you made in code, and what the output can support. Week 3 pursues the measurement and design behind those choices.",
+      "keywords": "Show a reader what ran",
+      "artwork": "week02-assets/slide-24-artwork.webp",
+      "preview": "week02-assets/slide-24-preview.webp",
+      "thumb": "week02-assets/slide-24-thumb.webp"
+    }
+  ]
+}

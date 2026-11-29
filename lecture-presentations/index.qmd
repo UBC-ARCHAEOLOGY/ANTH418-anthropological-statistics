@@ -3,8 +3,8 @@ title: Lecture Presentations
 ---
 
 - Week 1 — Introduction: Why Quantitative Anthropology? · Pending review
-- Week 2 — Using R, RStudio, and Quarto · Pending review
-- Week 3 — Research Design, Measurement, Data Provenance, and Reproducibility · Pending review
+- [Week 2 — Using R, RStudio, and Quarto](week02.qmd)
+- [Week 3 — Measurement and Research Design](week03.qmd)
 - [Week 4 — Measures of Central Tendency and Dispersion](week04.qmd)
 - Week 5 — Exploratory Data Analysis and Visualization · Pending review
 - Week 6 — Transformations, Missing Values, and Analytical Decisions · Pending review

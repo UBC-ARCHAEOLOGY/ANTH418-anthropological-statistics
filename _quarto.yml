@@ -8,6 +8,8 @@ project:
     - syllabus.qmd
     - lecture-notes/index.qmd
     - lecture-presentations/index.qmd
+    - lecture-presentations/week02.qmd
+    - lecture-presentations/week03.qmd
     - lecture-presentations/week04.qmd
     - weeks/week02.qmd
     - weeks/week03.qmd
@@ -46,6 +48,8 @@ project:
   resources:
     - .nojekyll
     - lecture-presentations/viewer.js
+    - lecture-presentations/week02-assets/**
+    - lecture-presentations/week03-assets/**
     - lecture-presentations/week04-assets/**
     - downloads/assignments/ANTH418_assignment08_iron_anova.zip
     - downloads/assignments/ANTH418_assignment09_kukui_correlation.zip
