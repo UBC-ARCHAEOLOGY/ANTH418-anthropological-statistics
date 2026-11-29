@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #faf8f2"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 269.29152 228.096 
+L 560.51712 228.096 
+L 560.51712 160.704 
+L 269.29152 160.704 
+z
+" style="fill: #ffffff; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="fill: #17324a; font: 16px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="414.90432" y="198.815" transform="rotate(-0 414.90432 198.815)">H₀ true</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 560.51712 228.096 
+L 851.74272 228.096 
+L 851.74272 160.704 
+L 560.51712 160.704 
+z
+" style="fill: #ffffff; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="fill: #17324a; font: 16px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="706.12992" y="198.815" transform="rotate(-0 706.12992 198.815)">Specified alternative true</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 116.36652 295.488 
+L 269.29152 295.488 
+L 269.29152 228.096 
+L 116.36652 228.096 
+z
+" style="fill: #ffffff; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="fill: #17324a; font: 16px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="131.65902" y="266.207" transform="rotate(-0 131.65902 266.207)">Reject H₀</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 269.29152 295.488 
+L 560.51712 295.488 
+L 560.51712 228.096 
+L 269.29152 228.096 
+z
+" style="fill: #f3ddca; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="fill: #17324a; font: 16px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="414.90432" y="266.207" transform="rotate(-0 414.90432 266.207)">Type I error (α)</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 560.51712 295.488 
+L 851.74272 295.488 
+L 851.74272 228.096 
+L 560.51712 228.096 
+z
+" style="fill: #dbece9; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="fill: #17324a; font: 16px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="706.12992" y="266.207" transform="rotate(-0 706.12992 266.207)">Correct detection (power)</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 116.36652 362.88 
+L 269.29152 362.88 
+L 269.29152 295.488 
+L 116.36652 295.488 
+z
+" style="fill: #ffffff; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="fill: #17324a; font: 16px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="131.65902" y="333.599" transform="rotate(-0 131.65902 333.599)">Do not reject H₀</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 269.29152 362.88 
+L 560.51712 362.88 
+L 560.51712 295.488 
+L 269.29152 295.488 
+z
+" style="fill: #dbece9; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="fill: #17324a; font: 16px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="414.90432" y="333.599" transform="rotate(-0 414.90432 333.599)">Correct non-rejection</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 560.51712 362.88 
+L 851.74272 362.88 
+L 851.74272 295.488 
+L 560.51712 295.488 
+z
+" style="fill: #f3ddca; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="fill: #17324a; font: 16px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="706.12992" y="333.649" transform="rotate(-0 706.12992 333.649)">Type II error (β)</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="fill: #087777; font: 700 13px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="55.296" y="31.104" transform="rotate(-0 55.296 31.104)">ANTH418  /  WEEK 08</text>
+  </g>
+  <g id="text_10">
+   <text style="fill: #17324a; font: 700 24px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="55.296" y="72.576" transform="rotate(-0 55.296 72.576)">Decision errors depend on which model is true</text>
+  </g>
+  <g id="text_11">
+   <text style="fill: #17324a; font: 12px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(55.296 465.992625)">Type I error is measured under the null. Type II error and power depend on a specified alternative.</text>
+   <text style="fill: #17324a; font: 12px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(55.296 479.52)">Power = 1 − β for that alternative and design. Non-rejection leaves uncertainty about the null.</text>
+  </g>
+ </g>
+</svg>

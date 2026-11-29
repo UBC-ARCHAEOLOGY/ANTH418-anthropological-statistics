@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #faf8f2"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 50.688 177.2928 
+L 266.3424 177.2928 
+L 266.3424 124.416 
+L 50.688 124.416 
+z
+" style="fill: #dceae7; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="fill: #17324a; font: 700 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="62.548992" y="154.205962" transform="rotate(-0 62.548992 154.205962)">Stage</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 266.3424 177.2928 
+L 399.0528 177.2928 
+L 399.0528 124.416 
+L 266.3424 124.416 
+z
+" style="fill: #dceae7; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="fill: #17324a; font: 700 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="273.641472" y="154.303619" transform="rotate(-0 273.641472 154.303619)">Number</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 399.0528 177.2928 
+L 880.128 177.2928 
+L 880.128 124.416 
+L 399.0528 124.416 
+z
+" style="fill: #dceae7; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="fill: #17324a; font: 700 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="425.511936" y="154.303619" transform="rotate(-0 425.511936 154.303619)">Selection rule</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 50.688 230.1696 
+L 266.3424 230.1696 
+L 266.3424 177.2928 
+L 50.688 177.2928 
+z
+" style="fill: #f5f4ec; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="62.548992" y="207.180419" transform="rotate(-0 62.548992 207.180419)">Supporting workbook</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 266.3424 230.1696 
+L 399.0528 230.1696 
+L 399.0528 177.2928 
+L 266.3424 177.2928 
+z
+" style="fill: #f5f4ec; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="273.641472" y="207.180419" transform="rotate(-0 273.641472 207.180419)">134</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 399.0528 230.1696 
+L 880.128 230.1696 
+L 880.128 177.2928 
+L 399.0528 177.2928 
+z
+" style="fill: #f5f4ec; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="425.511936" y="207.180419" transform="rotate(-0 425.511936 207.180419)">Archaeological specimens</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 50.688 283.0464 
+L 266.3424 283.0464 
+L 266.3424 230.1696 
+L 50.688 230.1696 
+z
+" style="fill: #f0e8db; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="62.548992" y="260.057219" transform="rotate(-0 62.548992 260.057219)">Teaching CSV</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 266.3424 283.0464 
+L 399.0528 283.0464 
+L 399.0528 230.1696 
+L 266.3424 230.1696 
+z
+" style="fill: #f0e8db; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="273.641472" y="260.057219" transform="rotate(-0 273.641472 260.057219)">127</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 399.0528 283.0464 
+L 880.128 283.0464 
+L 880.128 230.1696 
+L 399.0528 230.1696 
+z
+" style="fill: #f0e8db; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="425.511936" y="260.057219" transform="rotate(-0 425.511936 260.057219)">Recorded δ¹³C values</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 50.688 335.9232 
+L 266.3424 335.9232 
+L 266.3424 283.0464 
+L 50.688 283.0464 
+z
+" style="fill: #f5f4ec; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="62.548992" y="312.934019" transform="rotate(-0 62.548992 312.934019)">Source-valid carbon</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 266.3424 335.9232 
+L 399.0528 335.9232 
+L 399.0528 283.0464 
+L 266.3424 283.0464 
+z
+" style="fill: #f5f4ec; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="273.641472" y="312.934019" transform="rotate(-0 273.641472 312.934019)">115</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 399.0528 335.9232 
+L 880.128 335.9232 
+L 880.128 283.0464 
+L 399.0528 283.0464 
+z
+" style="fill: #f5f4ec; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="425.511936" y="312.934019" transform="rotate(-0 425.511936 312.934019)">12 carbon values excluded by source flags</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 50.688 388.8 
+L 266.3424 388.8 
+L 266.3424 335.9232 
+L 50.688 335.9232 
+z
+" style="fill: #f0e8db; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="62.548992" y="365.810819" transform="rotate(-0 62.548992 365.810819)">Teaching contrast</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 266.3424 388.8 
+L 399.0528 388.8 
+L 399.0528 335.9232 
+L 266.3424 335.9232 
+z
+" style="fill: #f0e8db; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="273.641472" y="365.810819" transform="rotate(-0 273.641472 365.810819)">15 + 50</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 399.0528 388.8 
+L 880.128 388.8 
+L 880.128 335.9232 
+L 399.0528 335.9232 
+z
+" style="fill: #f0e8db; stroke: #faf8f2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="fill: #17324a; font: 12.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="425.511936" y="365.810819" transform="rotate(-0 425.511936 365.810819)">Oztoyahualco minus Moon Pyramid alone</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="fill: #087777; font: 700 13px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="55.296" y="31.104" transform="rotate(-0 55.296 31.104)">ANTH418  /  WEEK 08</text>
+  </g>
+  <g id="text_17">
+   <text style="fill: #17324a; font: 700 24px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="55.296" y="72.576" transform="rotate(-0 55.296 72.576)">Apply the source carbon flags before comparing contexts</text>
+  </g>
+  <g id="text_18">
+   <text style="fill: #17324a; font: 12px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(55.296 466.082625)">Course provenance: the paper reports 114 archaeological δ¹³C values overall. The source flags retain 115.</text>
+   <text style="fill: #17324a; font: 12px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(55.296 479.52)">No undocumented exclusion was added to force agreement.</text>
+  </g>
+ </g>
+</svg>

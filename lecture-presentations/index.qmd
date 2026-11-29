@@ -9,7 +9,7 @@ title: Lecture Presentations
 - [Week 5 — Exploratory Data Analysis and Visualization](week05.qmd)
 - [Week 6 — Transformations, Missing Values, and Analytical Decisions](week06.qmd)
 - [Week 7 — Probability, Sampling, and Sampling Distributions](week07.qmd)
-- Week 8 — Confidence Intervals and Hypothesis Testing · Pending review
+- [Week 8 — Confidence Intervals and Hypothesis Testing](week08.qmd)
 - Week 9 — Comparing Two Groups: t-tests · Pending review
 - Week 10 — Midterm Break · Midterm break
 - Week 11 — Chi-Square and Tests of Proportions · Pending review

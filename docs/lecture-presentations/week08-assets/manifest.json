@@ -1,0 +1,462 @@
+{
+  "number": 8,
+  "title": "Confidence Intervals and Hypothesis Testing",
+  "slideCount": 29,
+  "slides": [
+    {
+      "id": "week08-question",
+      "aliases": [
+        "slide-01"
+      ],
+      "number": 1,
+      "title": "Estimate, quantify, test, interpret",
+      "alt": "Estimate, quantify, test, interpret. Estimate the pattern in the original units. Quantify uncertainty and define the null reference. Return to the archaeological question.",
+      "explanation": "Follow one question from observations through effect and uncertainty, then a null-model comparison and an archaeological claim. Ask what would be meaningful in the original measurement units before testing.",
+      "code": "",
+      "keywords": " Opening; Objectives I.1",
+      "expanded": false,
+      "artwork": "week08-assets/slide-01.svg",
+      "thumb": "week08-assets/slide-01-thumb.png"
+    },
+    {
+      "id": "week08-samples",
+      "aliases": [
+        "slide-02"
+      ],
+      "number": 2,
+      "title": "Who could enter the excavated sample?",
+      "alt": "Who could enter the excavated sample?. Target parameter · a property of the population. Sample statistic · a calculation from observed specimens. Deposition, recovery and laboratory selection shape eligibility.",
+      "explanation": "Define target, sample and observation unit. Population μ, σ², P and μ₁−μ₂ are fixed parameters; sample mean, s², sample proportion and difference vary. Deposition, preservation, recovery, curation and analytical selection govern eligibility. A confidence interval around a biased estimate can be numerically narrow.",
+      "code": "",
+      "keywords": " §1; §16 I.1; XI.11",
+      "expanded": false,
+      "artwork": "week08-assets/slide-02.svg",
+      "thumb": "week08-assets/slide-02-thumb.png"
+    },
+    {
+      "id": "week08-estimate",
+      "aliases": [
+        "slide-03"
+      ],
+      "number": 3,
+      "title": "Name the difference and its units first",
+      "alt": "Name the difference and its units first. Point estimate · direction and magnitude. SE · sampling variability of the estimator. Interval · the estimate plus a statement of precision.",
+      "explanation": "A point gives estimated magnitude. An interval shows which magnitudes remain compatible with the data and method. Individual SD measures observation spread, SE measures variation of an estimate across repeated samples, and the margin is the critical multiplier times SE in a symmetric method.",
+      "code": "",
+      "keywords": " §2; Key distinctions II.2; XIV.14",
+      "expanded": false,
+      "artwork": "week08-assets/slide-03.svg",
+      "thumb": "week08-assets/slide-03-thumb.png"
+    },
+    {
+      "id": "week08-width",
+      "aliases": [
+        "slide-04"
+      ],
+      "number": 4,
+      "title": "Confidence level and precision change width differently",
+      "alt": "Two matched panels place confidence level and SE on separate axes of comparison at one common point estimate.",
+      "explanation": "Read the artwork: Which change widens intervals if SE stays fixed?\n\nHold the point estimate fixed. Larger critical multipliers widen intervals at fixed SE. At one confidence level, a smaller SE narrows the interval. The confidence level describes repeated coverage under assumptions; one full interval width is twice the margin for symmetric methods. A narrow interval alone does not validate the target or design.",
+      "code": "",
+      "keywords": "W08-Width §§2–3 II.2; V.5",
+      "expanded": false,
+      "artwork": "week08-assets/slide-04.svg",
+      "thumb": "week08-assets/slide-04-thumb.png"
+    },
+    {
+      "id": "week08-proportion",
+      "aliases": [
+        "slide-05"
+      ],
+      "number": 5,
+      "title": "Calculate a normal-approximation proportion interval",
+      "alt": "A horizontal classical Wald interval with dot at .600 and bounds .504 and .696.",
+      "explanation": "Read the artwork: How far do the endpoints lie from the observed proportion?\n\nConstructed x=60 successes out of 100 trials. Use p̂=0.60 and estimated SE √[p̂(1−p̂)/n]=0.049; 95% Wald interval uses z=1.96 with .025 in each standard-normal tail. Check binary coding, independent trials with common probability and sufficiently large success and failure counts. Near a boundary or at small n use a more suitable method such as a Wilson score interval; clipping Wald endpoints does not fix its coverage.",
+      "code": "",
+      "keywords": "W08-Proportion-CI §§2–3 II.2; V.5",
+      "expanded": false,
+      "artwork": "week08-assets/slide-05.svg",
+      "thumb": "week08-assets/slide-05-thumb.png"
+    },
+    {
+      "id": "week08-t",
+      "aliases": [
+        "slide-06"
+      ],
+      "number": 6,
+      "title": "Use a t multiplier for a one-sample mean",
+      "alt": "Constructed mean and one-sample t interval with sample size, SD and degrees of freedom.",
+      "explanation": "Read the artwork: Which multiplier takes the mean one SE into an interval margin?\n\nFor n=16, mean=12, s=4, SE=1 and df=15. The 95% critical t≈2.131 gives [9.869,14.131]. The small-sample t argument assumes independent draws from an approximately normal population and no severe outliers. t has heavier tails than normal at finite df; using s rather than known σ adds uncertainty. This is the one-sample mean method, not the two-group bootstrap.",
+      "code": "x <- 60L\nn <- 100L\nprop <- x/n\nzcrit <- qnorm(.975)\nprop_se <- sqrt(prop*(1-prop)/n)\nwald <- prop + c(-1,1)*zcrit*prop_se\nwilson <- prop.test(x, n, correct = FALSE)$conf.int\navg <- 12\ns <- 4\nmean_n <- 16L\nmean_se <- s/sqrt(mean_n)\ntcrit <- qt(.975, df = mean_n-1)\nt_interval <- avg + c(-1,1)*tcrit*mean_se\nprint(list(Wald = wald, Wilson = wilson,\n           t_interval = t_interval, prop_SE = prop_se, mean_SE = mean_se))\nset.seed(418081, kind = \"Mersenne-Twister\", normal.kind = \"Inversion\",\n         sample.kind = \"Rejection\")\nrepeated_means <- replicate(40, mean(rnorm(25, mean = 0, sd = 1)))\nrep_lower <- repeated_means - zcrit/5\nrep_upper <- repeated_means + zcrit/5\nprint(c(cover_count = sum(rep_lower <= 0 & rep_upper >= 0), intervals = 40))\n",
+      "keywords": "W08-Mean-CI §§2–3 II.2; V.5",
+      "expanded": false,
+      "artwork": "week08-assets/slide-06.svg",
+      "thumb": "week08-assets/slide-06-thumb.png"
+    },
+    {
+      "id": "week08-coverage",
+      "aliases": [
+        "slide-07"
+      ],
+      "number": 7,
+      "title": "The target stays fixed as intervals move",
+      "alt": "Forty repeated intervals cross or miss a fixed population mean. Thirty-five cover it.",
+      "explanation": "Read the artwork: Which intervals miss the parameter?\n\nImagine independent repetitions of one sampling and interval procedure under its model. About 95% of the resulting intervals contain the fixed parameter when the method achieves 95% coverage. Here 35/40 include μ=0. The observed interval either covers or misses; the 95% is assigned to the procedure, not a posterior probability for this fixed parameter.",
+      "code": "",
+      "keywords": "W08-Coverage §3 V.5",
+      "expanded": false,
+      "artwork": "week08-assets/slide-07.svg",
+      "thumb": "week08-assets/slide-07-thumb.png"
+    },
+    {
+      "id": "week08-bootstrap",
+      "aliases": [
+        "slide-08"
+      ],
+      "number": 8,
+      "title": "Resample within each context to approximate precision",
+      "alt": "Resample within each context to approximate precision. Keep the two contexts separate. Redraw 15 Oztoyahualco and 50 Moon Pyramid values with replacement. Save one difference per repeat; read the 2.5% and 97.5% quantiles.",
+      "explanation": "Draw 15 observations with replacement within Oztoyahualco and 50 within Moon Pyramid. Recompute Oztoyahualco minus Moon Pyramid for each of 10,000 repeats. Each histogram entry is one contrast, not a specimen. Percentile CI uses the empirical .025 and .975 quantiles. Bootstrap approximates the estimator’s sampling variation under assumptions; no universal 95% coverage is guaranteed.",
+      "code": "",
+      "keywords": " §4 III.3; IV.4; XV.15",
+      "expanded": false,
+      "artwork": "week08-assets/slide-08.svg",
+      "thumb": "week08-assets/slide-08-thumb.png"
+    },
+    {
+      "id": "week08-bootstrap-units",
+      "aliases": [
+        "slide-09"
+      ],
+      "number": 9,
+      "title": "Resample the unit the design supports",
+      "alt": "Resample the unit the design supports. Name the observation and the defensible resampling unit. Repeated bones, features or households can create dependence. More replicates refine the simulation without adding information.",
+      "explanation": "Duplicate bones from one animal, shared features and household clusters can break observation-level independence. A defensible unit or cluster bootstrap, when available, must follow the design. More resamples reduce Monte Carlo noise; they do not add animals, repair selection or turn clustered specimens into independent ones.",
+      "code": "",
+      "keywords": " §§4,16–17 IV.4; XV.15; XXII.22",
+      "expanded": false,
+      "artwork": "week08-assets/slide-09.svg",
+      "thumb": "week08-assets/slide-09-thumb.png"
+    },
+    {
+      "id": "week08-estimate-test",
+      "aliases": [
+        "slide-10"
+      ],
+      "number": 10,
+      "title": "Estimation and testing ask different questions",
+      "alt": "Estimation and testing ask different questions. Estimation · how large is the effect, and how uncertain is it? Testing · how unusual is the statistic under a specified null? Read magnitude and uncertainty before a decision threshold.",
+      "explanation": "Report direction, size and uncertainty first. A test asks whether a statistic is unusual under a specified reference model. Interval width and p-value describe different things. A result compatible with zero may also be compatible with archaeologically important effects.",
+      "code": "",
+      "keywords": " §5; Key distinctions VI.6; IX.9",
+      "expanded": false,
+      "artwork": "week08-assets/slide-10.svg",
+      "thumb": "week08-assets/slide-10-thumb.png"
+    },
+    {
+      "id": "week08-hypotheses",
+      "aliases": [
+        "slide-11"
+      ],
+      "number": 11,
+      "title": "Write the statistical contrast before seeing results",
+      "alt": "Write the statistical contrast before seeing results. Δ = μ(Oztoyahualco) − μ(Moon Pyramid). H₀: Δ = 0.   Two-sided Hₐ: Δ ≠ 0. Choose the alternative before seeing the results. The statistical contrast does not identify provisioning.",
+      "explanation": "Define Δ=μOzto−μMoon. A mean-equality null is Δ=0 and a two-sided alternative is Δ≠0. Choose a directional alternative before inspection if appropriate. Statistical hypotheses concern observables and their models, whereas human management is a causal interpretation requiring independent evidence.",
+      "code": "",
+      "keywords": " §6 VI.6; XVI.16",
+      "expanded": false,
+      "artwork": "week08-assets/slide-11.svg",
+      "thumb": "week08-assets/slide-11-thumb.png"
+    },
+    {
+      "id": "week08-two-distributions",
+      "aliases": [
+        "slide-12"
+      ],
+      "number": 12,
+      "title": "Same statistic, different resampling schemes",
+      "alt": "Common bin edges and axes compare within-context bootstrap and permutation of the same contrast. Amber on the left marks the interval and on the right only qualifying replicate counts.",
+      "explanation": "Read the artwork: Why are the two distributions centered differently even on the same scale?\n\nKeep ‰ VPDB, common bin edges and identical x and y scales. Bootstrap resamples within fixed contexts for precision; permutation treats the measured values as fixed and reallocates labels under the exchangeable null, preserving 15 and 50. Bootstrap shows the interval; only qualifying permutation replicates are colored as tail counts.",
+      "code": "",
+      "keywords": "W08-Two-Distributions §7; §17 VII.7; IX.9; XVII.17",
+      "expanded": false,
+      "artwork": "week08-assets/slide-12.svg",
+      "thumb": "week08-assets/slide-12-thumb.png"
+    },
+    {
+      "id": "week08-exchangeability",
+      "aliases": [
+        "slide-13"
+      ],
+      "number": 13,
+      "title": "Equal means alone do not make labels exchangeable",
+      "alt": "Two constructed groups start at equal means and different spreads; one swap changes the support for each label.",
+      "explanation": "Read the artwork: Does an unrestricted swap preserve the pattern of each group's spread?\n\nTwo groups can have equal means but different variances or shapes. Swapping high-spread observations into the narrow group changes the joint distribution, especially with unequal sizes. Unrestricted label shuffling requires distributional exchangeability or a justified randomization design under a sharp null. For unequal variability or dependence, a justified design-aware or studentized method is a separate analysis, not a license to shuffle these labels.",
+      "code": "",
+      "keywords": "W08-Exchangeability §§7,17 VII.7; XVI.16",
+      "expanded": false,
+      "artwork": "week08-assets/slide-13.svg",
+      "thumb": "week08-assets/slide-13-thumb.png"
+    },
+    {
+      "id": "week08-tail-rule",
+      "aliases": [
+        "slide-14"
+      ],
+      "number": 14,
+      "title": "Count both tails including ties",
+      "alt": "Null histogram with cutoffs −|Tobs| and +|Tobs|, highlighted qualifying counts and amber dots at qualifying x values, and empirical and plus-one formulas.",
+      "explanation": "Read the artwork: Which simulated results enter the two-sided numerator?\n\nDefine extreme as |T*|≥|Tobs| before looking. Cutoffs are −|Tobs| and +|Tobs|; ties count. The plotted Python run has 3 lower and 2 upper exceedances. Use the figure’s per-tail counts for that run. Workbook's empirical estimate b/B and the randomized Monte Carlo plus-one (b+1)/(B+1) differ. A tail ratio is conditional on the null and design, not a probability about truth, chance causation, magnitude, or provisioning.\n\nPlot run: NumPy PCG64 seed 41808, bootstrap then permutation in one stream. Out of 10,000 null replicates 3 were in the lower tail, 2 in the upper tail and none at the thresholds within arithmetic tolerance. Workbook-style empirical 5/10,000 = .0005; plus-one 6/10,001 ≈ .000600. In R 4.6.1 (seed 418 reset per procedure), lower 0, upper 1, ties 0; 1/10,000 = .0001, and 2/10,001 ≈ .000200. These finite-run estimates are noisy when only a few simulations reach the tail.",
+      "code": "",
+      "keywords": "W08-Tails §§8,14 VIII.8; XVIII.18; XIX.19",
+      "expanded": false,
+      "artwork": "week08-assets/slide-14.svg",
+      "thumb": "week08-assets/slide-14-thumb.png"
+    },
+    {
+      "id": "week08-decisions",
+      "aliases": [
+        "slide-15"
+      ],
+      "number": 15,
+      "title": "Map decisions to errors and power",
+      "alt": "A two-by-two table crosses rejection or non-rejection with the null or a specific alternative being true.",
+      "explanation": "Read the artwork: Which cells define Type I error, Type II error and power?\n\nFisherian p-values describe compatibility of data with a reference; Neyman–Pearson decision planning specifies thresholds and error control. α is the planned Type I error rate or bound under the null. β and 1−β apply to a specified alternative under a design. Failing to reject does not establish equality. At fixed design, lowering α commonly reduces power; sample size, noise and effect magnitude affect power.",
+      "code": "",
+      "keywords": "W08-Decision-Errors §§6,8–9 VI.6; VIII.8; XXII.22",
+      "expanded": false,
+      "artwork": "week08-assets/slide-15.svg",
+      "thumb": "week08-assets/slide-15-thumb.png"
+    },
+    {
+      "id": "week08-threshold",
+      "aliases": [
+        "slide-16"
+      ],
+      "number": 16,
+      "title": "Nearly equal p-values support nearly equal readings",
+      "alt": "Constructed two-sided z tests produce p=.051 and p=.049, with common scale, nearly equal estimates and opposing formal decisions.",
+      "explanation": "Read the artwork: Does crossing .05 greatly shift the supported magnitudes?\n\nCompare constructed symmetric results with nearly identical magnitudes and 95% intervals. A prespecified .05 decision can differ across .049 and .051, while substantive interpretation depends on effect, uncertainty, model and context. Repeated analyses and selective reporting undermine a nominal error rate. Distinguish statistical detectability from archaeological importance.",
+      "code": "",
+      "keywords": "W08-Threshold §§9–10 X.10; XXI.21",
+      "expanded": false,
+      "artwork": "week08-assets/slide-16.svg",
+      "thumb": "week08-assets/slide-16-thumb.png"
+    },
+    {
+      "id": "week08-site",
+      "aliases": [
+        "slide-17"
+      ],
+      "number": 17,
+      "title": "What evidence motivated the Oztoyahualco prediction?",
+      "alt": "What evidence motivated the Oztoyahualco prediction?. Oztoyahualco 15B · abundant leporid remains. Phosphate-rich floors and processing evidence. Small enclosure · one candidate for a pen. Why predict a contextual isotope difference?",
+      "explanation": "Oztoyahualco 15B has abundant leporids (48% of identified fauna by MNI in the cited assemblage), phosphate-rich floors, obsidian and faunal processing evidence, a rabbit sculpture and a small enclosure interpreted as a possible pen. These support hypotheses about processing and possible keeping; high phosphate can have more than one source. Motivate a comparison before asking for a p-value.",
+      "code": "",
+      "keywords": " §§11–12 XI.11; XII.12; XX.20",
+      "expanded": false,
+      "artwork": "week08-assets/slide-17.svg",
+      "thumb": "week08-assets/slide-17-thumb.png"
+    },
+    {
+      "id": "week08-source-audit",
+      "aliases": [
+        "slide-18"
+      ],
+      "number": 18,
+      "title": "Follow the source’s exclusions before selecting groups",
+      "alt": "Four-row audit tracks supporting workbook specimens, measured carbon, source validity and the two-context course subset.",
+      "explanation": "Read the artwork: Which exclusion moves the nonmissing 127 to 115?\n\nThe supporting workbook had 134 archaeological specimens; 127 have nonmissing δ¹³C. Exclude the 12 source-flagged carbon measurements (possible diagenesis or analytical error), leaving 115. The article reports 114 for its overall archaeological carbon analysis. No extra exclusion is invented; valid pertains to d13c, not to d18o. Select 15 Ozto and 50 Moon only after filtering.",
+      "code": "",
+      "keywords": "W08-Source-Audit §§13,16 XI–XIII",
+      "expanded": false,
+      "artwork": "week08-assets/slide-18.svg",
+      "thumb": "week08-assets/slide-18-thumb.png"
+    },
+    {
+      "id": "week08-observed",
+      "aliases": [
+        "slide-19"
+      ],
+      "number": 19,
+      "title": "Compare the readings before the means",
+      "alt": "Horizontal jittered strip plot of 50 Moon Pyramid and 15 Ozto observations with means marked by squares.",
+      "explanation": "Read the artwork: Which group's mean is higher, and do the measured values overlap?\n\nThe course specimens overlap. Mean values are −5.9207‰ at Ozto and −8.5735‰ at Moon. Subtraction in the stated order gives +2.6528‰ VPDB; higher δ¹³C means less negative here. Squares mark means and jitter separates observations vertically without changing measured values.",
+      "code": "",
+      "keywords": "W08-Observed-Contrast §13 XIII.13; XIV.14",
+      "expanded": false,
+      "artwork": "week08-assets/slide-19.svg",
+      "thumb": "week08-assets/slide-19-thumb.png"
+    },
+    {
+      "id": "week08-effect",
+      "aliases": [
+        "slide-20"
+      ],
+      "number": 20,
+      "title": "Report magnitude and the 95% bootstrap interval",
+      "alt": "Point estimate and percentile-interval segment on one VPDB scale with zero reference.",
+      "explanation": "Read the artwork: Which effect magnitudes appear between the two limits?\n\nRead estimate and interval in the original units. In the plotted Python run the percentile interval is roughly [+1.39,+3.80]‰. Discuss magnitudes that remain compatible and acknowledge the design and selection limits of this particular two-context contrast.\n\nNumPy percentile endpoints: [1.394383, 3.797662]‰. R percentile type 7 with the independent R seed yields [1.401308, 3.837902]‰. Differences at this precision reflect the different Monte Carlo streams. The displayed point estimate is 2.652790‰ in both.",
+      "code": "",
+      "keywords": "W08-Effect-Interval §§3–4,13 IV.4; XV.15; XIX.19",
+      "expanded": false,
+      "artwork": "week08-assets/slide-20.svg",
+      "thumb": "week08-assets/slide-20-thumb.png"
+    },
+    {
+      "id": "week08-teaching-test",
+      "aliases": [
+        "slide-21"
+      ],
+      "number": 21,
+      "title": "Read the simulated null in the teaching comparison",
+      "alt": "Read the simulated null in the teaching comparison. The observed mean difference is +2.6528‰ VPDB. Under the label-shuffle model, compare |T*| with |Tobs|. Report replicate count, both tails and the Monte Carlo rule. Ask whether chronology and clusters permit those shuffles.",
+      "explanation": "Reuse the plotted null rather than inventing a new test. Under the exchangeable-label model a contrast this far from zero is uncommon in the run. Report B, lower/upper counts, rule for exact threshold ties and Monte Carlo resolution. The null model is a teaching assumption; archaeological chronology or clustering can make label exchangeability implausible.",
+      "code": "",
+      "keywords": " §§7–8,14,17 XVI–XIX",
+      "expanded": false,
+      "artwork": "week08-assets/slide-21.svg",
+      "thumb": "week08-assets/slide-21-thumb.png"
+    },
+    {
+      "id": "week08-published-apatite",
+      "aliases": [
+        "slide-22"
+      ],
+      "number": 22,
+      "title": "The 2016 published comparator pools four contexts",
+      "alt": "Table distinguishes course mean difference, 2016 bone apatite and 2017 bone collagen and reports their scope and results.",
+      "explanation": "Read the artwork: Which published test uses five contexts and which compares Ozto to a pooled set?\n\nThe 2016 bone-apatite study compares Ozto with Moon Pyramid, Teopancazco, Puerta 5 and Cuevas pooled. The discussion reports approximate means −5.9‰ and −8.3‰ and a mixing-model estimate around 74% C4/CAM for Ozto. Carbon Mann–Whitney U=329, p=.001; oxygen U=636, p=.434 for the pooled comparison. The rank test evaluates distributions; the means give descriptive magnitude. A large oxygen p-value does not establish equality or rule out environmental differences.",
+      "code": "",
+      "keywords": "W08-Comparisons §§13–15,18 XIX–XXI",
+      "expanded": false,
+      "artwork": "week08-assets/slide-22.svg",
+      "thumb": "week08-assets/slide-22-thumb.png"
+    },
+    {
+      "id": "week08-published-collagen",
+      "aliases": [
+        "slide-23"
+      ],
+      "number": 23,
+      "title": "The 2017 collagen paper asks two different questions",
+      "alt": "The 2017 collagen paper asks two different questions. 2017 paper · bone collagen δ¹³C, reflecting dietary protein. Five-context ANOVA: p = .063. Oztoyahualco vs pooled other contexts: U = 502, p = .010. Different comparison questions and substantial overlap.",
+      "explanation": "Carbon in collagen primarily informs dietary protein sources, distinct from apatite's whole-diet signal. The overall five-context ANOVA reports p=.063; a targeted Ozto-versus-other-contexts-pooled Mann–Whitney reports U=502, p=.010. The tests use different contrasts and statistics. Overlap and heterogeneous values remain compatible with mixed procurement.",
+      "code": "",
+      "keywords": " §§15,18 XX–XXI",
+      "expanded": false,
+      "artwork": "week08-assets/slide-23.svg",
+      "thumb": "week08-assets/slide-23-thumb.png"
+    },
+    {
+      "id": "week08-evidence-chain",
+      "aliases": [
+        "slide-24"
+      ],
+      "number": 24,
+      "title": "Connect isotope values to diet before inferring provisioning",
+      "alt": "Sequence from carbon isotope observation to diet, access and possible provisioning with alternative explanations keyed to each step.",
+      "explanation": "Read the artwork: Where does contextual archaeology enter the inference?\n\nLink carbon measurements to relative C4/CAM consumption through isotope ecology, tissue routing and baseline assumptions. Consider access to cultivars and then human provisioning as one possible route. Add independent archaeological evidence from the compound. Crop raiding, garden hunting, habitat or taxa differences, movement, chronology and mixed wild/managed procurement remain plausible. Neither tissue directly records feeding or captive breeding.",
+      "code": "",
+      "keywords": "W08-Evidence-Chain §§10–12,15 XX.20; XXI.21",
+      "expanded": false,
+      "artwork": "week08-assets/slide-24.svg",
+      "thumb": "week08-assets/slide-24-thumb.png"
+    },
+    {
+      "id": "week08-limits",
+      "aliases": [
+        "slide-25"
+      ],
+      "number": 25,
+      "title": "Identify what the data cannot establish",
+      "alt": "Identify what the data cannot establish. Check the target, provenance and unit of independence. Ask whether labels are exchangeable under the proposed model. A small p-value alone cannot identify feeding or captive breeding.",
+      "explanation": "A small p or narrow CI cannot establish random sampling, independence, causal attribution or applicability to all Teotihuacan animals. Nearby contemporaneous contexts might be better comparisons than the largest group. Distinguish specimen, animal, context and target; clustered or repeated specimens can exaggerate precision.",
+      "code": "",
+      "keywords": " §§16–18 XX–XXII",
+      "expanded": false,
+      "artwork": "week08-assets/slide-25.svg",
+      "thumb": "week08-assets/slide-25-thumb.png"
+    },
+    {
+      "id": "week08-workflow",
+      "aliases": [
+        "slide-26"
+      ],
+      "number": 26,
+      "title": "Inspect, estimate, bootstrap, permute and interpret",
+      "alt": "Inspect, estimate, bootstrap, permute and interpret. Inspect flags, group sizes and measured units. Estimate Oztoyahualco − Moon Pyramid and report uncertainty. Simulate a justified null; report both tails and the rule. Bring the estimate back to archaeological evidence.",
+      "explanation": "Record path, source exclusions, units, contrast direction, sizes, seeds, percentile method, B, shuffle assumption and tail rule. Compare results by effect, uncertainty and archaeological meaning. Copyable base R code audits the data and runs both resampling procedures from the repository root.",
+      "code": "path <- \"assignments/assignment05_teotihuacan_inference/data/teotihuacan_leporids.csv\"\nraw <- read.csv(path, na.strings = c(\"\", \"NA\"))\nrequired <- c(\"source_row_id\", \"context\", \"species\", \"d13c\", \"d18o\", \"valid\")\nstopifnot(all(required %in% names(raw)), is.numeric(raw$d13c),\n          is.logical(raw$valid), !anyNA(raw$valid))\nkeep <- subset(raw, valid & !is.na(d13c))\npair <- subset(keep, context %in% c(\"Oztoyahualco\", \"Moon Pyramid\"))\nozto <- pair$d13c[pair$context == \"Oztoyahualco\"]\nmoon <- pair$d13c[pair$context == \"Moon Pyramid\"]\nTobs <- mean(ozto) - mean(moon)\nprint(table(keep$context))\nprint(c(nonmissing = sum(!is.na(raw$d13c)), source_valid = nrow(keep),\n        source_excluded = sum(!raw$valid & !is.na(raw$d13c))))\nprint(rbind(Oztoyahualco = c(n = length(ozto), mean = mean(ozto), SD = sd(ozto)),\n            Moon_Pyramid = c(n = length(moon), mean = mean(moon), SD = sd(moon))))\nprint(c(ozto_minus_moon = Tobs))\n\nB <- 10000L\nset.seed(418, kind = \"Mersenne-Twister\", normal.kind = \"Inversion\",\n         sample.kind = \"Rejection\")\nboot <- replicate(B, mean(sample(ozto, length(ozto), replace = TRUE)) -\n                     mean(sample(moon, length(moon), replace = TRUE)))\nci <- quantile(boot, c(.025,.975), type = 7)\nset.seed(418, kind = \"Mersenne-Twister\", normal.kind = \"Inversion\",\n         sample.kind = \"Rejection\")\nidx <- seq_along(ozto)\nnull <- replicate(B, {\n  ordered <- sample(pair$d13c, replace = FALSE)\n  mean(ordered[idx]) - mean(ordered[-idx])\n})\ntol <- 1e-12\nties <- abs(abs(null) - abs(Tobs)) <= tol\nleft <- null <= -abs(Tobs) | (ties & null < 0)\nright <- null >= abs(Tobs) | (ties & null > 0)\nextreme <- left | right\nb <- sum(extreme)\nprint(ci)\nprint(c(B = B, lower_tail = sum(left), upper_tail = sum(right),\n        boundary_ties = sum(ties), b = b))\nprint(c(workbook_literal_tail_ratio = mean(abs(null) >= abs(Tobs)),\n        empirical_tie_aware = b/B, plus_one = (b+1)/(B+1)))\n\nbreaks <- seq(-4,6,by=.2)\nstopifnot(all(c(boot,null) >= min(breaks)), all(c(boot,null) <= max(breaks)))\nbin_counts <- function(values) {\n  tabulate(findInterval(values, breaks, rightmost.closed = TRUE),\n           nbins = length(breaks)-1)\n}\nbc <- bin_counts(boot)\nmiddle <- bin_counts(null[!extreme])\ntail <- bin_counts(null[extreme])\nymax <- 1.15 * max(bc, middle + tail)\nop <- par(mfrow = c(1,2), mar = c(5,4,3,1))\ndraw_axes <- function(title) {\n  plot(NA_real_, NA_real_, xlim = range(breaks), ylim = c(0,ymax),\n       xlab = \"Ozto - Moon (per mille VPDB)\", ylab = \"Replicates\", main = title)\n}\ndraw_axes(\"Within-context bootstrap\")\nrect(head(breaks,-1), 0, breaks[-1], bc, col = \"#087777\", border = NA)\nabline(v = Tobs, lty = 2)\nsegments(ci[1], .85*ymax, ci[2], .85*ymax, lwd = 3, col = \"#a35024\")\ndraw_axes(\"Permutation null\")\nrect(head(breaks,-1), 0, breaks[-1], middle, col = \"#087777\", border = NA)\nrect(head(breaks,-1), middle, breaks[-1], middle+tail, col = \"#a35024\", border = NA)\nabline(v = c(-abs(Tobs),abs(Tobs)), lty = 2)\nlegend(\"topright\", legend = sprintf(\"Left %d / right %d\", sum(left), sum(right)),\n       fill = \"#a35024\", bty = \"n\")\npar(op)\n",
+      "keywords": " R Workflow 1–6 XI–XIX; XXIII.23",
+      "expanded": false,
+      "artwork": "week08-assets/slide-26.svg",
+      "thumb": "week08-assets/slide-26-thumb.png"
+    },
+    {
+      "id": "week08-practice",
+      "aliases": [
+        "slide-27"
+      ],
+      "number": 27,
+      "title": "Commit to an answer before the reveal",
+      "alt": "Commit to an answer before the reveal. A. Estimate the signed contrast and define the target. B. Explain repeated coverage and interval width. C. Calculate a Wald interval and a one-sample t interval. D. Compare bootstrap and permutation assumptions. E. Count two tails and compare Monte Carlo rules. F. Compare decisions and evidence near .05. G. Separate the classroom and published comparisons.",
+      "explanation": "Display all A–G prompts here with values, group sizes and assumptions. Effects and p-values in constructed examples are illustrative; the specimen exercise uses the frozen course CSV summaries. Ask students to cite the statistic or design condition supporting each answer.\n\nA. A source-valid teaching sample has mean δ¹³C −5.9207‰ VPDB for 15 Oztoyahualco specimens and −8.5735‰ for 50 Moon Pyramid specimens. Define the contrast as Oztoyahualco minus Moon Pyramid and compute it. The plotted 95% bootstrap interval is [1.394, 3.798]‰. Describe magnitude and uncertainty, name a plausible target and explain why excavation and recovery affect whether the sample represents it.\n\nB. Consider 40 independent samples drawn from a normal population with fixed μ=0 and known SD=1, with 25 observations per sample. Build each 95% interval as mean ±1.96/5; the plotted batch covers μ in 35 cases. What does 95% describe? Compare interval width if the confidence level is increased with SE held fixed and if SE decreases at fixed confidence. Would the answer in a single interval be a probability for μ?\n\nC. A constructed independent survey has 60 successes out of 100 binary observations. Give a 95% Wald interval using z=1.96, plus one safeguard when the observed success count is very low. A separate constructed independent sample has n=16, mean 12, s=4 and no severe skew or outliers. Use t₀.₉₇₅,₁₅=2.131 to compute its 95% interval. Identify the SE and assumptions for each method.\n\nD. Use the same two-group statistic for bootstrap and permutation. The original groups contain 15 and 50 observations. Explain which values are redrawn or reassigned in each method, what group sizes are retained, and which output answers a precision question. Suppose the two population means are equal but one distribution is substantially wider. Does that justify an unrestricted label reassignment? Name a clustering problem that could also invalidate it.\n\nE. Under a justified permutation model the observed statistic is +2.652790‰. In a 10,000-draw worked run, 3 simulated differences are at or below −|Tobs| and 2 are at or above +|Tobs|. Exact ties belong to the tail. Compute b/B and (b+1)/(B+1); state what a p-value conditions on and name at least four things it does not measure.\n\nF. At prespecified two-sided α=.05, two comparable constructed studies give p=.049 and p=.051 with identical SE=1. Decide under that rule, then compare their archaeological evidential meaning. Complete four cells of a truth-by-decision table, labelling Type I error, Type II error and the event whose probability is power under a specified alternative.\n\nG. Compare three analyses: the course contrast of Oztoyahualco and Moon Pyramid, the published 2016 comparison against pooled other sites, and the 2017 study's five-context ANOVA and targeted pooled Mann–Whitney. For each identify tissue, scope and inferential limit. Explain how δ¹³C, diet and possible provisioning connect. Use two independent observations from Oztoyahualco and give two alternative mechanisms. Does difference between two p-values alone establish which behavioral explanation is correct?",
+      "code": "",
+      "keywords": " Study Questions XXII.22; XXIII.23",
+      "expanded": true,
+      "artwork": "week08-assets/slide-27.svg",
+      "thumb": "week08-assets/slide-27-thumb.png"
+    },
+    {
+      "id": "week08-reveal",
+      "aliases": [
+        "slide-28"
+      ],
+      "number": 28,
+      "title": "Explain the numbers and their archaeological limits",
+      "alt": "Explain the numbers and their archaeological limits. A. +2.6528‰ VPDB; the target remains conditional. B. 95% is long-run coverage of the procedure. C. Wald [0.504, 0.696]; t [9.869, 14.131]. D. Bootstrap redraws within groups; permutation reallocates labels. E. 5/10,000 = .0005; plus-one ≈ .000600. F. The decision changes; effect and interval are nearly identical. G. Tissue, group and test differ across the three comparisons.",
+      "explanation": "Reveal only after predictions. Include the difference between b/B and (b+1)/(B+1), descriptive versus archaeological interpretations and the limits of a numeric decision. Ask students to identify a possible missing assumption in their own explanation.\n\nA. The estimated contrast is +2.6528‰ VPDB, meaning Ozto is higher (less negative). The plotted interval includes modest and larger positive differences under the teaching bootstrap assumptions. One plausible target is comparable leporid specimens from the named contexts under the same archaeological conditions. The observed material is filtered by deposition, preservation and recovery; the interval alone cannot broaden its scope.\n\nB. 95% describes long-run repeat coverage under the stated model. The fixed parameter either lies within each realized interval or does not. 35/40 is one observed count; higher confidence widens a symmetric interval at fixed SE, and smaller SE narrows it at fixed confidence.\n\nC. Wald SE≈0.049, yielding approximately [0.504,0.696]. It uses independent binary trials with a common probability and sufficient successes and failures. With very few successes use a better-covered method such as an appropriate score or exact interval. For the one-sample mean, SE=1 and df=15, yielding [9.869,14.131]. Independence and approximately normal small-sample observations support the t reference; inspect for severe outliers.\n\nD. Bootstrap resamples within each context with replacement and preserves 15 and 50 to estimate contrast uncertainty. Permutation uses the same measured values, reallocates labels with the same sizes under an exchangeable null, and estimates a null distribution. Equal means can coexist with different distribution shapes or spreads. Several bones from one animal or feature can also violate free shuffling and require justified units or restrictions.\n\nE. b=5, empirical b/B=.0005 and plus-one 6/10,001≈.000600. This is tail extremeness under the specified null, statistic and sampling/randomization assumptions. It does not quantify the probability of the null, power, the false-positive probability of this result, chance causation, effect magnitude or probability of provisioning.\n\nF. The rule rejects at .049 and does not reject at .051. Nearly identical effects and 95% intervals support very similar evidential interpretations. Under H₀, rejection is Type I and non-rejection is correct. Under a specified alternative, non-rejection is Type II and rejection is correct detection; its probability is power 1−β. Set the design and thresholds in advance.\n\nG. The class compares bone apatite for Ozto minus Moon only, using a mean difference. The 2016 apatite analysis pools four other sites and tests ranks (U=329, p=.001 for carbon). The 2017 collagen paper uses an omnibus test across five contexts (p=.063) and a pooled rank comparison (U=502, p=.010). Apatite and collagen have different dietary routing. Higher carbon values can support greater C4/CAM intake under the isotope model. The assemblage and possible pen or processing tools add contextual evidence. Crop raiding and garden hunting, or ecological and taxonomic differences, remain alternatives. Statistical outcomes do not identify a feeding behavior.",
+      "code": "",
+      "keywords": " Study Questions; Key distinctions XXIII.23; XXIV",
+      "expanded": true,
+      "artwork": "week08-assets/slide-28.svg",
+      "thumb": "week08-assets/slide-28-thumb.png"
+    },
+    {
+      "id": "week08-exit",
+      "aliases": [
+        "slide-29"
+      ],
+      "number": 29,
+      "title": "Return to the archaeological question",
+      "alt": "Return to the archaeological question. Give the effect and its uncertainty in original units. Explain what your null model simulates. Name an independent line of evidence and one alternative.",
+      "explanation": "Exit check: state effect in original units with uncertainty, explain what the null simulates, and name one line of independent archaeological evidence plus one alternative explanation. Keep effect, uncertainty, testing and interpretation separate in the final argument.",
+      "code": "",
+      "keywords": " Take-Home; Key distinctions XXIV; Final challenge",
+      "expanded": false,
+      "artwork": "week08-assets/slide-29.svg",
+      "thumb": "week08-assets/slide-29-thumb.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Estimate and quantify uncertainty",
+      "start": 1
+    },
+    {
+      "title": "Test a reference model",
+      "start": 10
+    },
+    {
+      "title": "Teotihuacan evidence",
+      "start": 17
+    },
+    {
+      "title": "Workflow and practice",
+      "start": 26
+    }
+  ],
+  "pdf": "week08-assets/week08-visual-master.pdf",
+  "pdfFilename": "ANTH418_Week08.pdf"
+}
