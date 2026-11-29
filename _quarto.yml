@@ -18,6 +18,7 @@ project:
     - lecture-presentations/week08.qmd
     - lecture-presentations/week09.qmd
     - lecture-presentations/week11.qmd
+    - lecture-presentations/week12.qmd
     - weeks/week02.qmd
     - weeks/week03.qmd
     - weeks/week04.qmd
@@ -65,6 +66,7 @@ project:
     - lecture-presentations/week08-assets/**
     - lecture-presentations/week09-assets/**
     - lecture-presentations/week11-assets/**
+    - lecture-presentations/week12-assets/**
     - downloads/assignments/ANTH418_assignment08_iron_anova.zip
     - downloads/assignments/ANTH418_assignment09_kukui_correlation.zip
     - downloads/assignments/ANTH418_assignment10_flake_regression.zip

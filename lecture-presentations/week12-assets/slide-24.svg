@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="921.6" height="518.4" viewBox="0 0 921.6 518.4">
+<rect width="921.6" height="518.4" fill="#fbf9f3"/>
+<text x="50" y="36" font-size="12" font-weight="700" font-family="Arial,sans-serif" fill="#007b77">ANTH418  /  WEEK 12</text>
+<text x="50" y="77" font-size="29" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Feedback · compare your reasoning</text>
+<rect x="50" y="101" width="822" height="1" fill="#a6b6b5"/>
+<rect x="48" y="131" width="398" height="104" fill="#e0f1eb"/>
+<text x="55" y="153" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">A. C mean minus grand mean is +2.333 mm; that is a</text>
+<text x="55" y="167" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">group deviation. The A residual is −3 mm.</text>
+<rect x="48" y="241" width="398" height="104" fill="#e0f1eb"/>
+<text x="55" y="263" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">B. MS = 34.667 and 4.071 mm²; F=8.51 and use the</text>
+<text x="55" y="277" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">upper tail.</text>
+<rect x="48" y="351" width="398" height="104" fill="#e0f1eb"/>
+<text x="55" y="373" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">C. B−A has a positive point estimate with zero inside</text>
+<text x="55" y="387" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">its interval. C−B has a positive estimate and the</text>
+<text x="55" y="401" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">interval lies above zero.</text>
+<rect x="462" y="131" width="398" height="104" fill="#e0f1eb"/>
+<text x="469" y="153" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">D. Inspect raw observations, sample sizes, group</text>
+<text x="469" y="167" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">spreads and residual plots. Welch tests equality of</text>
+<text x="469" y="181" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">means allowing unequal variances.</text>
+<rect x="462" y="241" width="398" height="104" fill="#e0f1eb"/>
+<text x="469" y="263" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">E. Row B has the larger reference (4.00 vs. 2.83) and</text>
+<text x="469" y="277" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">its CLR-Si is lower (.693 vs. 1.040).</text>
+<rect x="462" y="351" width="398" height="104" fill="#e0f1eb"/>
+<text x="469" y="373" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">F. Shared locality may produce dependence. The</text>
+<text x="469" y="387" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">omnibus result does not identify pairs. CLR-Si is</text>
+<text x="469" y="401" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">relative to the four-component reference and cannot</text>
+<text x="469" y="415" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">establish ore source by itself. Seek among other</text>
+<text x="469" y="429" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">evidence material-specific comparisons, chronology</text>
+<text x="469" y="443" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">and direct artefact measurements.</text>
+</svg>

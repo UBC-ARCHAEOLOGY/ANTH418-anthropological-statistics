@@ -104,6 +104,15 @@ export function mount(root, lecture) {
     for (const paragraph of slide.explanation.split("\n\n")) {
       details.append(make("p", {textContent: paragraph}));
     }
+    if (slide.plates?.length) {
+      const links = make("ul", {className: "lv-plate-links", "aria-label": "Full-size reference plates"});
+      for (const plate of slide.plates) {
+        const link = make("a", {href: plate.artwork, target: "_blank", rel: "noopener",
+          textContent: `Open full-size plate: ${plate.title}`});
+        links.append(make("li", {}, link));
+      }
+      details.append(links);
+    }
     if (slide.code) details.append(make("pre", {}, make("code", {textContent: slide.code})));
     for (const formula of slide.math || []) {
       const math = new DOMParser().parseFromString(formula, "application/xml").documentElement;

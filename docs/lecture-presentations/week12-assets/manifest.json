@@ -1,0 +1,429 @@
+{
+  "number": 12,
+  "title": "Analysis of Variance",
+  "slideCount": 24,
+  "sections": [
+    {
+      "title": "Design, variation and F",
+      "start": 1
+    },
+    {
+      "title": "Read the model and diagnostics",
+      "start": 9
+    },
+    {
+      "title": "Comparisons and iron geochemistry",
+      "start": 14
+    },
+    {
+      "title": "R workflow and practice",
+      "start": 21
+    }
+  ],
+  "pdf": "week12-assets/week12-visual-master.pdf",
+  "pdfFilename": "ANTH418_Week12.pdf",
+  "slides": [
+    {
+      "id": "week12-s01",
+      "aliases": [
+        "slide-01"
+      ],
+      "number": 1,
+      "title": "Analysis of Variance",
+      "alt": "Analysis of Variance. Define the observational unit, response and factor. Compare variation between group means with scatter within groups. Use vessel thickness to build the model and legacy iron chemistry to test interpretation.",
+      "explanation": "Thickness in millimetres is the response, archaeological context is the factor, and A, B and C are its levels. One constructed measurement per vessel represents one observational unit here. If several sherds come from the same vessel, a vessel-level summary or a model reflecting repeated measurements may be needed. Independence comes from sampling and measurement records. Inspect the raw points, sample sizes, centres and spreads before testing. With two independent groups and a common population variance, classical one-way F equals the pooled two-sample t squared and gives the same p-value as the two-sided test. With three contexts, the omnibus null is equality of all three population means. The alternative requires at least one differing pair.",
+      "code": "",
+      "keywords": "Overview, objectives, §1 / 1–2, 17",
+      "expanded": false,
+      "artwork": "week12-assets/slide-01.svg",
+      "thumb": "week12-assets/slide-01-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s02",
+      "aliases": [
+        "slide-02"
+      ],
+      "number": 2,
+      "title": "Several sherds can come from one vessel",
+      "alt": "Three vessels are shown in both panels. Three sherd readings branch from each vessel in the left panel. One vessel-level measurement appears beneath each vessel on the right.",
+      "explanation": "Thickness in millimetres is the response, archaeological context is the factor, and A, B and C are its levels. One constructed measurement per vessel represents one observational unit here. If several sherds come from the same vessel, a vessel-level summary or a model reflecting repeated measurements may be needed. Independence comes from sampling and measurement records. Inspect the raw points, sample sizes, centres and spreads before testing. With two independent groups and a common population variance, classical one-way F equals the pooled two-sample t squared and gives the same p-value as the two-sided test. With three contexts, the omnibus null is equality of all three population means. The alternative requires at least one differing pair.\n\nV12-08 · Which links tell you that nine readings come from only three vessels? Three vessels are shown in both panels. Three sherd readings branch from each vessel in the left panel. One vessel-level measurement appears beneath each vessel on the right.",
+      "code": "",
+      "keywords": "V12-08 Overview, objectives, §1 / 1–2, 17",
+      "expanded": false,
+      "artwork": "week12-assets/slide-02.svg",
+      "thumb": "week12-assets/slide-02-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s03",
+      "aliases": [
+        "slide-03"
+      ],
+      "number": 3,
+      "title": "From two means to several",
+      "alt": "From two means to several. H₀: μA = μB = μC. The alternative requires at least one differing pair. With two independent groups and common variance, F = pooled t². An omnibus test assesses overall evidence; pairwise comparisons come later.",
+      "explanation": "Thickness in millimetres is the response, archaeological context is the factor, and A, B and C are its levels. One constructed measurement per vessel represents one observational unit here. If several sherds come from the same vessel, a vessel-level summary or a model reflecting repeated measurements may be needed. Independence comes from sampling and measurement records. Inspect the raw points, sample sizes, centres and spreads before testing. With two independent groups and a common population variance, classical one-way F equals the pooled two-sample t squared and gives the same p-value as the two-sided test. With three contexts, the omnibus null is equality of all three population means. The alternative requires at least one differing pair.",
+      "code": "",
+      "keywords": "§1 / 3",
+      "expanded": false,
+      "artwork": "week12-assets/slide-03.svg",
+      "thumb": "week12-assets/slide-03-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s04",
+      "aliases": [
+        "slide-04"
+      ],
+      "number": 4,
+      "title": "Look at the vessels before fitting",
+      "alt": "All 24 points appear in three rows on one thickness scale. The red mean marker for C is farthest right. The sample SD is the same for the three groups, 2.02 mm to two decimal places.",
+      "explanation": "Thickness in millimetres is the response, archaeological context is the factor, and A, B and C are its levels. One constructed measurement per vessel represents one observational unit here. If several sherds come from the same vessel, a vessel-level summary or a model reflecting repeated measurements may be needed. Independence comes from sampling and measurement records. Inspect the raw points, sample sizes, centres and spreads before testing. With two independent groups and a common population variance, classical one-way F equals the pooled two-sample t squared and gives the same p-value as the two-sided test. With three contexts, the omnibus null is equality of all three population means. The alternative requires at least one differing pair.\n\nV12-09 · Which group is farthest to the right, and how do the group spreads compare? All 24 points appear in three rows on one thickness scale. The red mean marker for C is farthest right. The sample SD is the same for the three groups, 2.02 mm to two decimal places.",
+      "code": "",
+      "keywords": "V12-09 §§1–2 / 4–5",
+      "expanded": false,
+      "artwork": "week12-assets/slide-04.svg",
+      "thumb": "week12-assets/slide-04-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s05",
+      "aliases": [
+        "slide-05"
+      ],
+      "number": 5,
+      "title": "Two distances, two sources of variation",
+      "alt": "The left arrow spans the C mean and grand mean. The right arrow spans the first A observation and the A mean.",
+      "explanation": "The grand mean weights each context mean by its n. The between-group sum of squares adds n times each squared group-to-grand-mean deviation. Within each group, subtract the fitted group mean from each measurement and square those residuals. The two sums of squares partition the total. For N observations and k groups, divide the between and within sums by k−1 and N−k, respectively. Both mean squares estimate the same error variance under the classical null model. Their ratio is compared with the right-skewed F reference distribution. The p-value is the area at or above the observed F under the null and model assumptions. Eta-squared describes the share of observed total variation associated with the grouping. Interpret the size and the precision of contrasts in light of pottery manufacture and sampling.\n\nV12-01 · Which distance changes when the group mean moves? The left arrow spans the C mean and grand mean. The right arrow spans the first A observation and the A mean.",
+      "code": "",
+      "keywords": "V12-01 §2 / 6–9",
+      "expanded": false,
+      "artwork": "week12-assets/slide-05.svg",
+      "thumb": "week12-assets/slide-05-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s06",
+      "aliases": [
+        "slide-06"
+      ],
+      "number": 6,
+      "title": "Partition total variation",
+      "alt": "Partition total variation. Grand mean = 21.667 mm. Weight each group mean by its sample size. Between SS = Σ nᵢ × (group mean − grand mean)² = 69.333 mm². Within SS = Σ (observation − group mean)² = 85.500 mm². Total SS = 69.333 + 85.500 = 154.833 mm².",
+      "explanation": "The grand mean weights each context mean by its n. The between-group sum of squares adds n times each squared group-to-grand-mean deviation. Within each group, subtract the fitted group mean from each measurement and square those residuals. The two sums of squares partition the total. For N observations and k groups, divide the between and within sums by k−1 and N−k, respectively. Both mean squares estimate the same error variance under the classical null model. Their ratio is compared with the right-skewed F reference distribution. The p-value is the area at or above the observed F under the null and model assumptions. Eta-squared describes the share of observed total variation associated with the grouping. Interpret the size and the precision of contrasts in light of pottery manufacture and sampling.",
+      "code": "",
+      "keywords": "§2 / 6–9",
+      "expanded": false,
+      "artwork": "week12-assets/slide-06.svg",
+      "thumb": "week12-assets/slide-06-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s07",
+      "aliases": [
+        "slide-07"
+      ],
+      "number": 7,
+      "title": "From sums of squares to F",
+      "alt": "The two highlighted mean squares divide to give 8.51. The first two rows add to the total in SS and df.",
+      "explanation": "The grand mean weights each context mean by its n. The between-group sum of squares adds n times each squared group-to-grand-mean deviation. Within each group, subtract the fitted group mean from each measurement and square those residuals. The two sums of squares partition the total. For N observations and k groups, divide the between and within sums by k−1 and N−k, respectively. Both mean squares estimate the same error variance under the classical null model. Their ratio is compared with the right-skewed F reference distribution. The p-value is the area at or above the observed F under the null and model assumptions. Eta-squared describes the share of observed total variation associated with the grouping. Interpret the size and the precision of contrasts in light of pottery manufacture and sampling.\n\nV12-02 · Which two cells are divided to get F? The two highlighted mean squares divide to give 8.51. The first two rows add to the total in SS and df.",
+      "code": "",
+      "keywords": "V12-02 §§2–4 / 10–12,14–15",
+      "expanded": false,
+      "artwork": "week12-assets/slide-07.svg",
+      "thumb": "week12-assets/slide-07-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s08",
+      "aliases": [
+        "slide-08"
+      ],
+      "number": 8,
+      "title": "Read the fitted model",
+      "alt": "Read the fitted model. Factor row: df = 2 and MS = 34.667 mm². Residual row: df = 21 and MS = 4.071 mm². Under the classical null, both mean squares estimate the same error variance. Compare their ratio with the reference distribution.",
+      "explanation": "The grand mean weights each context mean by its n. The between-group sum of squares adds n times each squared group-to-grand-mean deviation. Within each group, subtract the fitted group mean from each measurement and square those residuals. The two sums of squares partition the total. For N observations and k groups, divide the between and within sums by k−1 and N−k, respectively. Both mean squares estimate the same error variance under the classical null model. Their ratio is compared with the right-skewed F reference distribution. The p-value is the area at or above the observed F under the null and model assumptions. Eta-squared describes the share of observed total variation associated with the grouping. Interpret the size and the precision of contrasts in light of pottery manufacture and sampling.",
+      "code": "",
+      "keywords": "§§2–4 / 10–12,14–15",
+      "expanded": false,
+      "artwork": "week12-assets/slide-08.svg",
+      "thumb": "week12-assets/slide-08-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s09",
+      "aliases": [
+        "slide-09"
+      ],
+      "number": 9,
+      "title": "The omnibus p-value is the upper-tail area",
+      "alt": "The main curve marks the observed F of 8.51. The inset shades the reference density to its right.",
+      "explanation": "The grand mean weights each context mean by its n. The between-group sum of squares adds n times each squared group-to-grand-mean deviation. Within each group, subtract the fitted group mean from each measurement and square those residuals. The two sums of squares partition the total. For N observations and k groups, divide the between and within sums by k−1 and N−k, respectively. Both mean squares estimate the same error variance under the classical null model. Their ratio is compared with the right-skewed F reference distribution. The p-value is the area at or above the observed F under the null and model assumptions. Eta-squared describes the share of observed total variation associated with the grouping. Interpret the size and the precision of contrasts in light of pottery manufacture and sampling.\n\nV12-03 · Under the null, what outcomes make up the shaded probability? The main curve marks the observed F of 8.51. The inset shades the reference density to its right.",
+      "code": "",
+      "keywords": "V12-03 §§3–4 / 13,15",
+      "expanded": false,
+      "artwork": "week12-assets/slide-09.svg",
+      "thumb": "week12-assets/slide-09-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s10",
+      "aliases": [
+        "slide-10"
+      ],
+      "number": 10,
+      "title": "How much observed variation is between groups?",
+      "alt": "The teal segment covers 44.8% of the bar. The lighter segment covers the remaining 55.2%. The bar describes observed sample sums of squares.",
+      "explanation": "The grand mean weights each context mean by its n. The between-group sum of squares adds n times each squared group-to-grand-mean deviation. Within each group, subtract the fitted group mean from each measurement and square those residuals. The two sums of squares partition the total. For N observations and k groups, divide the between and within sums by k−1 and N−k, respectively. Both mean squares estimate the same error variance under the classical null model. Their ratio is compared with the right-skewed F reference distribution. The p-value is the area at or above the observed F under the null and model assumptions. Eta-squared describes the share of observed total variation associated with the grouping. Interpret the size and the precision of contrasts in light of pottery manufacture and sampling.\n\nV12-10 · Does context account for more or less than half of the observed total SS? The teal segment covers 44.8% of the bar. The lighter segment covers the remaining 55.2%. The bar describes observed sample sums of squares.",
+      "code": "",
+      "keywords": "V12-10 §§4,6 / 16,24",
+      "expanded": false,
+      "artwork": "week12-assets/slide-10.svg",
+      "thumb": "week12-assets/slide-10-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s11",
+      "aliases": [
+        "slide-11"
+      ],
+      "number": 11,
+      "title": "Two views of unusual residuals",
+      "alt": "The left plate compares residuals after a change from 27 to 33 mm. The right plate follows the separate Workbook 27 to 38 mm scenario in a normal Q–Q view. Each plate compares its own original and refitted model. The changed C value has the largest positive residual; other C residuals also shift because the mean was refitted. Both panels use the same axes. In the right panel the highest ordered residual is far above its dashed quartile line. This Workbook example uses 38 mm; V12-04 uses the draft’s 33 mm illustration.",
+      "explanation": "Check dependence from the collection design and inspect group distributions, residuals and their Q–Q plots. Use Shapiro–Wilk by group and the mean-centered Levene check alongside the plots. A large diagnostic p-value provides limited evidence when samples are small. Bartlett’s check is optional and sensitive to non-normality. Investigate extreme values before any exclusion. V12-04 preserves the draft’s 27→33 mm residual example. V12-11 uses the Workbook’s 27→38 mm example for Q–Q comparison and keeps both axes fixed. The separate unequal-size scenario preserves the C mean at 24 mm, uses four C observations (18, 20, 28, 30), and changes C’s SD from 2.02 to 5.89 mm. In that scenario Levene gives p ≈ .00010, the classical test gives p ≈ .133 and Welch p ≈ .393. Practice D supplies a separate hypothetical diagnostic result. Both test equality of means; Welch allows unequal variances and uses an approximate reference distribution. Kruskal–Wallis compares pooled ranks; similar distribution shapes and spreads support a location interpretation. A new test does not repair dependence.\n\nV12-04 · Why do several C residuals move when only one value changes? The changed C value has the largest positive residual; other C residuals also shift because the mean was refitted.\n\nV12-11 · Which point departs farthest from its normal reference line? Both panels use the same axes. In the right panel the highest ordered residual is far above its dashed quartile line. This Workbook example uses 38 mm; V12-04 uses the draft’s 33 mm illustration.",
+      "code": "",
+      "keywords": "V12-04 V12-11 §5 / 17–19",
+      "expanded": false,
+      "artwork": "week12-assets/slide-11.svg",
+      "thumb": "week12-assets/slide-11-thumb.png",
+      "plates": [
+        {
+          "artwork": "week12-assets/V12-04.svg",
+          "title": "Residuals and an extreme value"
+        },
+        {
+          "artwork": "week12-assets/V12-11.svg",
+          "title": "Matched normal Q–Q plots"
+        }
+      ]
+    },
+    {
+      "id": "week12-s12",
+      "aliases": [
+        "slide-12"
+      ],
+      "number": 12,
+      "title": "A smaller C group can also be much wider",
+      "alt": "The right-hand C group has four points, 18, 20, 28 and 30 mm. Its mean is unchanged and the SD increases while A and B remain fixed.",
+      "explanation": "Check dependence from the collection design and inspect group distributions, residuals and their Q–Q plots. Use Shapiro–Wilk by group and the mean-centered Levene check alongside the plots. A large diagnostic p-value provides limited evidence when samples are small. Bartlett’s check is optional and sensitive to non-normality. Investigate extreme values before any exclusion. V12-04 preserves the draft’s 27→33 mm residual example. V12-11 uses the Workbook’s 27→38 mm example for Q–Q comparison and keeps both axes fixed. The separate unequal-size scenario preserves the C mean at 24 mm, uses four C observations (18, 20, 28, 30), and changes C’s SD from 2.02 to 5.89 mm. In that scenario Levene gives p ≈ .00010, the classical test gives p ≈ .133 and Welch p ≈ .393. Practice D supplies a separate hypothetical diagnostic result. Both test equality of means; Welch allows unequal variances and uses an approximate reference distribution. Kruskal–Wallis compares pooled ranks; similar distribution shapes and spreads support a location interpretation. A new test does not repair dependence.\n\nV12-12 · Which group changes in both sample size and spread while its mean stays fixed? The right-hand C group has four points, 18, 20, 28 and 30 mm. Its mean is unchanged and the SD increases while A and B remain fixed.",
+      "code": "",
+      "keywords": "V12-12 §5 / 17–19",
+      "expanded": false,
+      "artwork": "week12-assets/slide-12.svg",
+      "thumb": "week12-assets/slide-12-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s13",
+      "aliases": [
+        "slide-13"
+      ],
+      "number": 13,
+      "title": "Choose the procedure by the scientific question",
+      "alt": "Classical and Welch ANOVA both compare means. The first pools the error variance; the second allows unequal variances. Kruskal–Wallis instead compares pooled ranks.",
+      "explanation": "Check dependence from the collection design and inspect group distributions, residuals and their Q–Q plots. Use Shapiro–Wilk by group and the mean-centered Levene check alongside the plots. A large diagnostic p-value provides limited evidence when samples are small. Bartlett’s check is optional and sensitive to non-normality. Investigate extreme values before any exclusion. V12-04 preserves the draft’s 27→33 mm residual example. V12-11 uses the Workbook’s 27→38 mm example for Q–Q comparison and keeps both axes fixed. The separate unequal-size scenario preserves the C mean at 24 mm, uses four C observations (18, 20, 28, 30), and changes C’s SD from 2.02 to 5.89 mm. In that scenario Levene gives p ≈ .00010, the classical test gives p ≈ .133 and Welch p ≈ .393. Practice D supplies a separate hypothetical diagnostic result. Both test equality of means; Welch allows unequal variances and uses an approximate reference distribution. Kruskal–Wallis compares pooled ranks; similar distribution shapes and spreads support a location interpretation. A new test does not repair dependence.\n\nV12-13 · Which route retains a mean question when group variances differ? Classical and Welch ANOVA both compare means. The first pools the error variance; the second allows unequal variances. Kruskal–Wallis instead compares pooled ranks.",
+      "code": "",
+      "keywords": "V12-13 §6 / 20–21",
+      "expanded": false,
+      "artwork": "week12-assets/slide-13.svg",
+      "thumb": "week12-assets/slide-13-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s14",
+      "aliases": [
+        "slide-14"
+      ],
+      "number": 14,
+      "title": "One added group creates three more comparisons",
+      "alt": "The triangle contains A–B, A–C and B–C. The four-group panel retains these three solid connections and adds dashed links A–D, B–D and C–D.",
+      "explanation": "The number of unordered pairs grows as k(k−1)/2. Three groups give three pairs; four give six. Running each pair as an isolated unadjusted test creates several opportunities for a false positive. Tukey’s pooled-model procedure controls family-wise error for all pairwise comparisons under its assumptions. Read the first group minus the second in millimetres on a common zero line. Adjusted p-values for B−A, C−A and C−B are .59034, .00196 and .01903. An interval that includes zero is compatible with zero; its range and direction still matter.\n\nV12-14 · Which three comparisons enter the family when group D is added? The triangle contains A–B, A–C and B–C. The four-group panel retains these three solid connections and adds dashed links A–D, B–D and C–D.",
+      "code": "",
+      "keywords": "V12-14 §7 / 22–24",
+      "expanded": false,
+      "artwork": "week12-assets/slide-14.svg",
+      "thumb": "week12-assets/slide-14-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s15",
+      "aliases": [
+        "slide-15"
+      ],
+      "number": 15,
+      "title": "Read a signed Tukey difference against zero",
+      "alt": "B minus A crosses zero. C minus A and C minus B lie entirely above zero.",
+      "explanation": "The number of unordered pairs grows as k(k−1)/2. Three groups give three pairs; four give six. Running each pair as an isolated unadjusted test creates several opportunities for a false positive. Tukey’s pooled-model procedure controls family-wise error for all pairwise comparisons under its assumptions. Read the first group minus the second in millimetres on a common zero line. Adjusted p-values for B−A, C−A and C−B are .59034, .00196 and .01903. An interval that includes zero is compatible with zero; its range and direction still matter.\n\nV12-05 · Which interval includes zero, and what is its estimated direction? B minus A crosses zero. C minus A and C minus B lie entirely above zero.",
+      "code": "",
+      "keywords": "V12-05 §7 / 22–24",
+      "expanded": false,
+      "artwork": "week12-assets/slide-15.svg",
+      "thumb": "week12-assets/slide-15-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s16",
+      "aliases": [
+        "slide-16"
+      ],
+      "number": 16,
+      "title": "Three ironmaking regions and a comparator",
+      "alt": "MAS lies north of HCM. SIL lies to the southwest and the Jura comparator is between SIL and HCM approximately. The right panel identifies JUR’s late-medieval slag and modern ore. Markers label regions and do not locate sites.",
+      "explanation": "The three principal regions are Masovia, Holy Cross Mountains and Silesia. Jura is a comparator whose late-medieval slag and present-day ore differ in chronology from the Roman-period material. The legacy compilation pools slag and ore and can include several measurements from one locality. The teaching file preserves region and row ID but omits locality, material and chronology fields. A descriptive count of chemical analyses therefore cannot establish the number of independent sites. The paper addressed questions using multiple elemental measures and analyses. The course exercise works with one preprocessed coordinate. Regional-minimum replacement affected 43 element entries (Si 3, Ca 3, Al 26, Mn 11). Each row’s CLR-Si is log(Si / g), where g is the geometric mean of the four positive processed components. Changing or replacing another component can change g while Si stays fixed. A contrast describes relative chemistry in the sampled material. Compare slag with comparable slag, document analytical methods and chronology, and link to direct artefact and material-source evidence before drawing a provenance conclusion.\n\nV12-15 · Which group has a different comparator role and chronology? MAS lies north of HCM. SIL lies to the southwest and the Jura comparator is between SIL and HCM approximately. The right panel identifies JUR’s late-medieval slag and modern ore. Markers label regions and do not locate sites.",
+      "code": "",
+      "keywords": "V12-15 §8 / 17,25",
+      "expanded": false,
+      "artwork": "week12-assets/slide-16.svg",
+      "thumb": "week12-assets/slide-16-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s17",
+      "aliases": [
+        "slide-17"
+      ],
+      "number": 17,
+      "title": "One locality can contribute several analytical rows",
+      "alt": "The first card denotes one locality. The next denotes several potentially related chemical analyses. The last shows that a unique teaching-row ID does not identify a separate site.",
+      "explanation": "The three principal regions are Masovia, Holy Cross Mountains and Silesia. Jura is a comparator whose late-medieval slag and present-day ore differ in chronology from the Roman-period material. The legacy compilation pools slag and ore and can include several measurements from one locality. The teaching file preserves region and row ID but omits locality, material and chronology fields. A descriptive count of chemical analyses therefore cannot establish the number of independent sites. The paper addressed questions using multiple elemental measures and analyses. The course exercise works with one preprocessed coordinate. Regional-minimum replacement affected 43 element entries (Si 3, Ca 3, Al 26, Mn 11). Each row’s CLR-Si is log(Si / g), where g is the geometric mean of the four positive processed components. Changing or replacing another component can change g while Si stays fixed. A contrast describes relative chemistry in the sampled material. Compare slag with comparable slag, document analytical methods and chronology, and link to direct artefact and material-source evidence before drawing a provenance conclusion.\n\nV12-16 · Where can multiple CSV rows trace back to the same source of dependence? The first card denotes one locality. The next denotes several potentially related chemical analyses. The last shows that a unique teaching-row ID does not identify a separate site.",
+      "code": "",
+      "keywords": "V12-16 §8 / 17,25",
+      "expanded": false,
+      "artwork": "week12-assets/slide-17.svg",
+      "thumb": "week12-assets/slide-17-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s18",
+      "aliases": [
+        "slide-18"
+      ],
+      "number": 18,
+      "title": "From four components to CLR-Si",
+      "alt": "Follow missing-value replacement on the left. On the right, the constructed positive compositions isolate how changing Ca can move the reference even with Si fixed. The middle panel replaces missing values in the four selected components with their corresponding regional minima. There were 43 replacements: Si 3, Ca 3, Al 26 and Mn 11. Replacing any component can change the geometric mean used for CLR-Si. Si stays at 8. Ca increases from 2 to 8, moving the geometric mean from 2.83 to 4.00 and lowering CLR-Si.",
+      "explanation": "The three principal regions are Masovia, Holy Cross Mountains and Silesia. Jura is a comparator whose late-medieval slag and present-day ore differ in chronology from the Roman-period material. The legacy compilation pools slag and ore and can include several measurements from one locality. The teaching file preserves region and row ID but omits locality, material and chronology fields. A descriptive count of chemical analyses therefore cannot establish the number of independent sites. The paper addressed questions using multiple elemental measures and analyses. The course exercise works with one preprocessed coordinate. Regional-minimum replacement affected 43 element entries (Si 3, Ca 3, Al 26, Mn 11). Each row’s CLR-Si is log(Si / g), where g is the geometric mean of the four positive processed components. Changing or replacing another component can change g while Si stays fixed. A contrast describes relative chemistry in the sampled material. Compare slag with comparable slag, document analytical methods and chronology, and link to direct artefact and material-source evidence before drawing a provenance conclusion.\n\nIn the paper, missing values in the four selected components were replaced with their corresponding regional minima: Si 3, Ca 3, Al 26, Mn 11.\n\nV12-17 · At which step can replacement of Mn change the Si coordinate? The middle panel replaces missing values in the four selected components with their corresponding regional minima. There were 43 replacements: Si 3, Ca 3, Al 26 and Mn 11. Replacing any component can change the geometric mean used for CLR-Si.\n\nV12-06 · Which part of the ratio changes when Ca increases? Si stays at 8. Ca increases from 2 to 8, moving the geometric mean from 2.83 to 4.00 and lowering CLR-Si.",
+      "code": "",
+      "keywords": "V12-17 V12-06 §8 / 25–26",
+      "expanded": false,
+      "artwork": "week12-assets/slide-18.svg",
+      "thumb": "week12-assets/slide-18-thumb.png",
+      "plates": [
+        {
+          "artwork": "week12-assets/V12-17.svg",
+          "title": "Preprocessing and relative composition"
+        },
+        {
+          "artwork": "week12-assets/V12-06.svg",
+          "title": "A changing CLR denominator"
+        }
+      ]
+    },
+    {
+      "id": "week12-s19",
+      "aliases": [
+        "slide-19"
+      ],
+      "number": 19,
+      "title": "Audit the regional teaching file",
+      "alt": "Horizontal bars give the count of chemical analyses for HCM, MAS, SIL and JUR. JUR is the comparator.",
+      "explanation": "The three principal regions are Masovia, Holy Cross Mountains and Silesia. Jura is a comparator whose late-medieval slag and present-day ore differ in chronology from the Roman-period material. The legacy compilation pools slag and ore and can include several measurements from one locality. The teaching file preserves region and row ID but omits locality, material and chronology fields. A descriptive count of chemical analyses therefore cannot establish the number of independent sites. The paper addressed questions using multiple elemental measures and analyses. The course exercise works with one preprocessed coordinate. Regional-minimum replacement affected 43 element entries (Si 3, Ca 3, Al 26, Mn 11). Each row’s CLR-Si is log(Si / g), where g is the geometric mean of the four positive processed components. Changing or replacing another component can change g while Si stays fixed. A contrast describes relative chemistry in the sampled material. Compare slag with comparable slag, document analytical methods and chronology, and link to direct artefact and material-source evidence before drawing a provenance conclusion.\n\nV12-07 · What can these row counts establish about the number of independent sites? Horizontal bars give the count of chemical analyses for HCM, MAS, SIL and JUR. JUR is the comparator.",
+      "code": "",
+      "keywords": "V12-07 §8 / 25–26",
+      "expanded": false,
+      "artwork": "week12-assets/slide-19.svg",
+      "thumb": "week12-assets/slide-19-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s20",
+      "aliases": [
+        "slide-20"
+      ],
+      "number": 20,
+      "title": "What can a regional contrast support?",
+      "alt": "What can a regional contrast support?. The paper draws on several elements and multiple analytical methods. The teaching file compares one CLR-Si coordinate across recorded regions. Check material, chronology, locality and analytical comparability. Direct artefact and ore evidence matters for a provenance claim.",
+      "explanation": "The three principal regions are Masovia, Holy Cross Mountains and Silesia. Jura is a comparator whose late-medieval slag and present-day ore differ in chronology from the Roman-period material. The legacy compilation pools slag and ore and can include several measurements from one locality. The teaching file preserves region and row ID but omits locality, material and chronology fields. A descriptive count of chemical analyses therefore cannot establish the number of independent sites. The paper addressed questions using multiple elemental measures and analyses. The course exercise works with one preprocessed coordinate. Regional-minimum replacement affected 43 element entries (Si 3, Ca 3, Al 26, Mn 11). Each row’s CLR-Si is log(Si / g), where g is the geometric mean of the four positive processed components. Changing or replacing another component can change g while Si stays fixed. A contrast describes relative chemistry in the sampled material. Compare slag with comparable slag, document analytical methods and chronology, and link to direct artefact and material-source evidence before drawing a provenance conclusion.",
+      "code": "",
+      "keywords": "§8 / 27",
+      "expanded": false,
+      "artwork": "week12-assets/slide-20.svg",
+      "thumb": "week12-assets/slide-20-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s21",
+      "aliases": [
+        "slide-21"
+      ],
+      "number": 21,
+      "title": "Run the fictional vessel analysis",
+      "alt": "Run the fictional vessel analysis. Run from the course repository root. Start with the fictional vessels. Check summaries and fitted residuals; report F, η² and Tukey intervals. Compare classical, Welch and rank-based results in their own terms. The companion provides the complete copyable R code.",
+      "explanation": "Run the student script from the course repository root. For the constructed vessels, audit size and spread, fit the model, inspect diagnostics, compare sensitivity methods, and report effect magnitude and a signed Tukey estimate with interval. For the iron file, audit rows and missingness and define what a row means before fitting. Use the Assignment 8 QMD for the regional analysis, preserve its provided data paths, and render from a clean session after documenting your model, assumptions and interpretation.",
+      "code": "vessels <- data.frame(\n  context = factor(rep(c(\"A\", \"B\", \"C\"), each = 8)),\n  thickness = c(\n    17, 18, 19, 19.5, 20.5, 21, 22, 23,\n    18, 19, 20, 20.5, 21.5, 22, 23, 24,\n    21, 22, 23, 23.5, 24.5, 25, 26, 27\n  )\n)\ngroups <- split(vessels$thickness, vessels$context)\nprint(vapply(groups, function(x) c(n = length(x), mean = mean(x),\n                                    median = median(x), sd = sd(x)), numeric(4)))\ngrand <- mean(vessels$thickness)\nwithin_means <- with(vessels, ave(thickness, context))\nss_between <- sum((within_means - grand)^2)\nss_within <- sum((vessels$thickness - within_means)^2)\nss_total <- sum((vessels$thickness - grand)^2)\nstopifnot(isTRUE(all.equal(ss_between + ss_within, ss_total)))\nfit <- aov(thickness ~ context, data = vessels)\nprint(summary(fit))\nprint(c(grand = grand, ss_between = ss_between, ss_within = ss_within,\n        ss_total = ss_total, eta_sq = ss_between / ss_total))\nprint(TukeyHSD(fit, \"context\"))\nprint(lapply(groups, shapiro.test))\nvessels$abs_deviation <- abs(vessels$thickness - within_means)\nprint(anova(aov(abs_deviation ~ context, data = vessels)))\nprint(oneway.test(thickness ~ context, data = vessels, var.equal = FALSE))\nprint(kruskal.test(thickness ~ context, data = vessels))\n# To save the diagnostic plots in a batch run, set ANTH418_PLOT_PDF.\nplot_path <- Sys.getenv(\"ANTH418_PLOT_PDF\")\nif (nzchar(plot_path)) pdf(plot_path, width = 10, height = 5)\nif (interactive() || nzchar(plot_path)) {\n  stripchart(thickness ~ context, data = vessels, vertical = TRUE)\n  plot(fitted(fit), residuals(fit))\n  abline(h = 0)\n  qqnorm(residuals(fit))\n  qqline(residuals(fit))\n}\nextreme <- vessels\nextreme$thickness[24] <- 38\nextreme_fit <- aov(thickness ~ context, data = extreme)\nstopifnot(abs(max(residuals(extreme_fit)) - 12.625) < 1e-10)\nif (interactive() || nzchar(plot_path)) {\n  previous <- par(mfrow = c(1, 2))\n  for (model in list(fit, extreme_fit)) {\n    qqnorm(residuals(model), xlim = c(-2.25, 2.25), ylim = c(-6, 14),\n           main = if (identical(model, fit)) \"Original\" else \"Workbook extreme\")\n    qqline(residuals(model), lty = 2)\n  }\n  par(previous)\n}\nif (nzchar(plot_path)) invisible(dev.off())\n\n# Workbook §§6, 19–20: keep C's mean, decrease its n, then double its deviations.\nfewer_c <- vessels[c(1:16, 17, 18, 23, 24), ]\nis_c <- fewer_c$context == \"C\"\nfewer_c$thickness[is_c] <- 24 + 2 * (fewer_c$thickness[is_c] - 24)\nstopifnot(identical(fewer_c$thickness[is_c], c(18, 20, 28, 30)))\nprint(with(fewer_c, tapply(thickness, context, sd)))\nprint(with(fewer_c, tapply(thickness, context, function(x) shapiro.test(x)$p.value)))\nfewer_c$distance <- with(fewer_c, abs(thickness - ave(thickness, context)))\nprint(anova(aov(distance ~ context, data = fewer_c)))\nprint(anova(aov(thickness ~ context, data = fewer_c)))\nprint(oneway.test(thickness ~ context, data = fewer_c, var.equal = FALSE))\nprint(with(vessels, tapply(rank(thickness), context, mean)))\n\nclr_si <- function(x) log(x[1]) - mean(log(x))\nprint(c(A = clr_si(c(8, 2, 2, 2)), B = clr_si(c(8, 8, 2, 2))))\niron <- read.csv(\"assignments/assignment08_iron_anova/data/iron_anova.csv\")\nstr(iron)\nprint(table(iron$region))\nprint(colSums(is.na(iron)))\nstopifnot(nrow(iron) == 240, !anyDuplicated(iron$source_row_id),\n          identical(unique(iron$element), \"Si_CLR\"))\n\nstopifnot(all(colSums(is.na(iron)) == 0L),\n          identical(as.integer(table(iron$region)[c(\"HCM\", \"MAS\", \"SIL\", \"JUR\")]),\n                    c(80L, 64L, 84L, 12L)))\nfit_table <- anova(fit)\nstopifnot(abs(fit_table[1, \"F value\"] - 8.51462) < 1e-5,\n          abs(fit_table[1, \"Pr(>F)\"] - 0.0019601) < 1e-6,\n          abs(ss_between / ss_total - 0.4477933) < 1e-5)\nprint(sessionInfo())\n",
+      "keywords": "R Workflow, key distinctions / 4–24,25, checklist, clean render",
+      "expanded": false,
+      "artwork": "week12-assets/slide-21.svg",
+      "thumb": "week12-assets/slide-21-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-s22",
+      "aliases": [
+        "slide-22"
+      ],
+      "number": 22,
+      "title": "Prepare Assignment 8",
+      "alt": "Prepare Assignment 8. Audit the frozen iron CSV. Define what an analytical row represents. In the Assignment 8 QMD, fit the required model and inspect diagnostics. Report magnitude and uncertainty; keep the archaeological interpretation bounded. Render the assignment from a clean session.",
+      "explanation": "Run the student script from the course repository root. For the constructed vessels, audit size and spread, fit the model, inspect diagnostics, compare sensitivity methods, and report effect magnitude and a signed Tukey estimate with interval. For the iron file, audit rows and missingness and define what a row means before fitting. Use the Assignment 8 QMD for the regional analysis, preserve its provided data paths, and render from a clean session after documenting your model, assumptions and interpretation.",
+      "code": "",
+      "keywords": "R Workflow, key distinctions / 4–24,25, checklist, clean render",
+      "expanded": false,
+      "artwork": "week12-assets/slide-22.svg",
+      "thumb": "week12-assets/slide-22-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-practice",
+      "aliases": [
+        "slide-23"
+      ],
+      "number": 23,
+      "title": "Practice · work through A–F",
+      "alt": "Practice · work through A–F. A. For context C, compare its mean of 24 mm with the grand mean of 21.667 mm. For the first A vessel, compare 17 mm with its group mean of 20 mm. Which distance is between-group, and which is a residual? B. Divide the between and within SS (69.333 and 85.500 mm²) by their respective df (2 and 21). Use the results to compute F and identify the correct tail. C. B−A = +1.00 mm with a simultaneous 95% interval [−1.54, 3.54]. C−B = +3.00 mm with [0.46, 5.54]. Interpret both comparisons. D. A small group is much wider than the others. The mean-centered Levene test has a large p-value. Which plots or summaries would you inspect, and what does Welch test? E. Compare fictional rows (Si, Ca, Al, Mn) of (8,2,2,2) and (8,8,2,2). Which has larger geometric mean? In which is CLR-Si higher? F. A draft claims that unique row IDs prove independence, a significant omnibus result proves every pair differs, and higher CLR-Si proves a different ore source. Identify all three errors and name two lines of evidence needed for a stronger archaeological claim.",
+      "explanation": "A. For context C, compare its mean of 24 mm with the grand mean of 21.667 mm. For the first A vessel, compare 17 mm with its group mean of 20 mm. Which distance is between-group, and which is a residual?\n\nB. Divide the between and within SS (69.333 and 85.500 mm²) by their respective df (2 and 21). Use the results to compute F and identify the correct tail.\n\nC. B−A = +1.00 mm with a simultaneous 95% interval [−1.54, 3.54]. C−B = +3.00 mm with [0.46, 5.54]. Interpret both comparisons.\n\nD. A small group is much wider than the others. The mean-centered Levene test has a large p-value. Which plots or summaries would you inspect, and what does Welch test?\n\nE. Compare fictional rows (Si, Ca, Al, Mn) of (8,2,2,2) and (8,8,2,2). Which has larger geometric mean? In which is CLR-Si higher?\n\nF. A draft claims that unique row IDs prove independence, a significant omnibus result proves every pair differs, and higher CLR-Si proves a different ore source. Identify all three errors and name two lines of evidence needed for a stronger archaeological claim.",
+      "code": "",
+      "keywords": "§9, take-home, references / 27, final challenge",
+      "expanded": true,
+      "artwork": "week12-assets/slide-23.svg",
+      "thumb": "week12-assets/slide-23-thumb.png",
+      "plates": []
+    },
+    {
+      "id": "week12-reveal",
+      "aliases": [
+        "slide-24"
+      ],
+      "number": 24,
+      "title": "Feedback · compare your reasoning",
+      "alt": "Feedback · compare your reasoning. A. C mean minus grand mean is +2.333 mm; that is a group deviation. The A residual is −3 mm. B. MS = 34.667 and 4.071 mm²; F=8.51 and use the upper tail. C. B−A has a positive point estimate with zero inside its interval. C−B has a positive estimate and the interval lies above zero. D. Inspect raw observations, sample sizes, group spreads and residual plots. Welch tests equality of means allowing unequal variances. E. Row B has the larger reference (4.00 vs. 2.83) and its CLR-Si is lower (.693 vs. 1.040). F. Shared locality may produce dependence. The omnibus result does not identify pairs. CLR-Si is relative to the four-component reference and cannot establish ore source by itself. Seek among other evidence material-specific comparisons, chronology and direct artefact measurements.",
+      "explanation": "A. C mean minus grand mean is +2.333 mm; that is a group deviation. The A residual is −3 mm.\n\nB. MS = 34.667 and 4.071 mm²; F=8.51 and use the upper tail.\n\nC. B−A has a positive point estimate with zero inside its interval. C−B has a positive estimate and the interval lies above zero.\n\nD. Inspect raw observations, sample sizes, group spreads and residual plots. Welch tests equality of means allowing unequal variances.\n\nE. Row B has the larger reference (4.00 vs. 2.83) and its CLR-Si is lower (.693 vs. 1.040).\n\nF. Shared locality may produce dependence. The omnibus result does not identify pairs. CLR-Si is relative to the four-component reference and cannot establish ore source by itself. Seek among other evidence material-specific comparisons, chronology and direct artefact measurements.",
+      "code": "",
+      "keywords": "§9, take-home, references / 27, final challenge",
+      "expanded": true,
+      "artwork": "week12-assets/slide-24.svg",
+      "thumb": "week12-assets/slide-24-thumb.png",
+      "plates": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="921.6" height="518.4" viewBox="0 0 921.6 518.4">
+<rect width="921.6" height="518.4" fill="#fbf9f3"/>
+<text x="50" y="36" font-size="12" font-weight="700" font-family="Arial,sans-serif" fill="#007b77">ANTH418  /  WEEK 12</text>
+<text x="50" y="77" font-size="29" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Practice · work through A–F</text>
+<rect x="50" y="101" width="822" height="1" fill="#a6b6b5"/>
+<rect x="48" y="131" width="398" height="104" fill="#e0f1eb"/>
+<text x="55" y="153" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">A. For context C, compare its mean of 24 mm with the</text>
+<text x="55" y="167" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">grand mean of 21.667 mm. For the first A vessel,</text>
+<text x="55" y="181" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">compare 17 mm with its group mean of 20 mm. Which</text>
+<text x="55" y="195" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">distance is between-group, and which is a residual?</text>
+<rect x="48" y="241" width="398" height="104" fill="#e0f1eb"/>
+<text x="55" y="263" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">B. Divide the between and within SS (69.333 and</text>
+<text x="55" y="277" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">85.500 mm²) by their respective df (2 and 21). Use</text>
+<text x="55" y="291" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">the results to compute F and identify the correct</text>
+<text x="55" y="305" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">tail.</text>
+<rect x="48" y="351" width="398" height="104" fill="#e0f1eb"/>
+<text x="55" y="373" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">C. B−A = +1.00 mm with a simultaneous 95% interval</text>
+<text x="55" y="387" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">[−1.54, 3.54]. C−B = +3.00 mm with [0.46, 5.54].</text>
+<text x="55" y="401" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">Interpret both comparisons.</text>
+<rect x="462" y="131" width="398" height="104" fill="#e0f1eb"/>
+<text x="469" y="153" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">D. A small group is much wider than the others. The</text>
+<text x="469" y="167" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">mean-centered Levene test has a large p-value. Which</text>
+<text x="469" y="181" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">plots or summaries would you inspect, and what does</text>
+<text x="469" y="195" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">Welch test?</text>
+<rect x="462" y="241" width="398" height="104" fill="#e0f1eb"/>
+<text x="469" y="263" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">E. Compare fictional rows (Si, Ca, Al, Mn) of</text>
+<text x="469" y="277" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">(8,2,2,2) and (8,8,2,2). Which has larger geometric</text>
+<text x="469" y="291" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">mean? In which is CLR-Si higher?</text>
+<rect x="462" y="351" width="398" height="104" fill="#e0f1eb"/>
+<text x="469" y="373" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">F. A draft claims that unique row IDs prove</text>
+<text x="469" y="387" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">independence, a significant omnibus result proves</text>
+<text x="469" y="401" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">every pair differs, and higher CLR-Si proves a</text>
+<text x="469" y="415" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">different ore source. Identify all three errors and</text>
+<text x="469" y="429" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">name two lines of evidence needed for a stronger</text>
+<text x="469" y="443" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">archaeological claim.</text>
+</svg>
