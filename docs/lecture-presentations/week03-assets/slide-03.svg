@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc"><title id="title">Turn a concept into an observable value</title><desc id="desc">Record wall thickness on one vessel, then repeat the measurement on comparable vessels. Summarize within-group variation, for example with SD. Thickness variation is one indicator of production standardization.</desc>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f2" stroke="none"/>
+<text x="54" y="51" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">ANTH418   /   WEEK 03   /   V03-01</text>
+<text x="54" y="111" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">Turn a concept into an observable value</text>
+<line x1="54.00" y1="140.00" x2="1146.00" y2="140.00" stroke="#97aab0" stroke-width="1"/>
+<rect x="65.0" y="219" width="226.25" height="211" rx="13" fill="#e4f2ec" stroke="none"/>
+<text x="84.0" y="253" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">Concept</text>
+<text x="84.0" y="291" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">Production</text>
+<text x="84.0" y="321" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">standardization</text>
+<line x1="299.25" y1="324.50" x2="327.25" y2="324.50" stroke="#172c40" stroke-width="2"/>
+<polygon points="338.25,324.5 325.25,330.50 325.25,318.50" fill="#172c40"/>
+<rect x="346.25" y="219" width="226.25" height="211" rx="13" fill="#e5eefb" stroke="none"/>
+<text x="365.25" y="253" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#245aa0" text-anchor="start">Record</text>
+<text x="365.25" y="291" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">One vessel:</text>
+<text x="365.25" y="321" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">wall thickness (mm)</text>
+<line x1="580.50" y1="324.50" x2="608.50" y2="324.50" stroke="#172c40" stroke-width="2"/>
+<polygon points="619.5,324.5 606.50,330.50 606.50,318.50" fill="#172c40"/>
+<rect x="627.5" y="219" width="226.25" height="211" rx="13" fill="#f9edd4" stroke="none"/>
+<text x="646.5" y="253" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#854600" text-anchor="start">Compare</text>
+<text x="646.5" y="291" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">Measure several</text>
+<text x="646.5" y="321" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">comparable vessels</text>
+<line x1="861.75" y1="324.50" x2="889.75" y2="324.50" stroke="#172c40" stroke-width="2"/>
+<polygon points="900.75,324.5 887.75,330.50 887.75,318.50" fill="#172c40"/>
+<rect x="908.75" y="219" width="226.25" height="211" rx="13" fill="#e4f2ec" stroke="none"/>
+<text x="927.75" y="253" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">Summarize</text>
+<text x="927.75" y="291" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">Within-group</text>
+<text x="927.75" y="321" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">variation, e.g. SD</text>
+<line x1="54.00" y1="580.00" x2="1146.00" y2="580.00" stroke="#97aab0" stroke-width="1"/>
+<text x="54" y="618" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" xml:space="preserve" fill="#506476" text-anchor="start">Within-group variation in thickness is one indicator of production standardization. Compare like vessel parts</text>
+<text x="54" y="644" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" xml:space="preserve" fill="#506476" text-anchor="start">and contexts.</text>
+</svg>

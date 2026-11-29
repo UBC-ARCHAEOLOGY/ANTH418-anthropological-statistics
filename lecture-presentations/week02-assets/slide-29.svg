@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc"><title id="title">Inline R keeps the sentence tied to the data</title><desc id="desc">The code cell creates knipper, inline R evaluates nrow(knipper), and the HTML sentence reports the computed count.</desc>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f2" stroke="none"/>
+<text x="54" y="51" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">ANTH418   /   WEEK 02   /   V02-09</text>
+<text x="54" y="111" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">Inline R keeps the sentence tied to the data</text>
+<line x1="54.00" y1="140.00" x2="1146.00" y2="140.00" stroke="#97aab0" stroke-width="1"/>
+<rect x="65" y="215" width="510" height="218" rx="13" fill="#e4f2ec" stroke="none"/>
+<text x="84" y="249" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">Source QMD</text>
+<text x="86" y="288" font-family="monospace" font-size="21" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">The file has `r nrow(knipper)`</text>
+<text x="86" y="324" font-family="monospace" font-size="21" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">observations.</text>
+<text x="86" y="383" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">knipper is defined in an earlier chunk.</text>
+<line x1="582.00" y1="324.00" x2="643.00" y2="324.00" stroke="#172c40" stroke-width="2"/>
+<polygon points="654,324 641.00,330.00 641.00,318.00" fill="#172c40"/>
+<rect x="662" y="215" width="473" height="218" rx="13" fill="#e5eefb" stroke="none"/>
+<text x="681" y="249" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#245aa0" text-anchor="start">Rendered HTML</text>
+<text x="681" y="287" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">The file has 69 observations.</text>
+<line x1="54.00" y1="580.00" x2="1146.00" y2="580.00" stroke="#97aab0" stroke-width="1"/>
+<text x="54" y="618" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" xml:space="preserve" fill="#506476" text-anchor="start">Render again when the input changes so that the printed value comes from the current data.</text>
+</svg>

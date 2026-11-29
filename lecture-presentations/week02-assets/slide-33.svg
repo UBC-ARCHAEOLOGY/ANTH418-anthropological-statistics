@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc"><title id="title">A clean render exposes missing dependencies</title><desc id="desc">Compare the interactive session, which already has x, with a fresh render, which needs a definition before its first use.</desc>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f2" stroke="none"/>
+<text x="54" y="51" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">ANTH418   /   WEEK 02   /   V02-10</text>
+<text x="54" y="111" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">A clean render exposes missing dependencies</text>
+<line x1="54.00" y1="140.00" x2="1146.00" y2="140.00" stroke="#97aab0" stroke-width="1"/>
+<rect x="65" y="202" width="512" height="179" rx="13" fill="#e4f2ec" stroke="none"/>
+<text x="84" y="236" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">Interactive Console</text>
+<text x="84" y="274" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">x already exists in memory.</text>
+<text x="84" y="305" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">mean(x) returns a value.</text>
+<rect x="623" y="202" width="512" height="179" rx="13" fill="#f9edd4" stroke="none"/>
+<text x="642" y="236" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#854600" text-anchor="start">Fresh render</text>
+<text x="642" y="274" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">The QMD has no definition for x.</text>
+<text x="642" y="305" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">mean(x) stops with “object not found”.</text>
+<line x1="881.00" y1="389.00" x2="881.00" y2="425.00" stroke="#172c40" stroke-width="2"/>
+<polygon points="881,436 875.00,423.00 887.00,423.00" fill="#172c40"/>
+<rect x="623" y="443" width="512" height="101" rx="13" fill="#e5eefb" stroke="none"/>
+<text x="642" y="477" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#245aa0" text-anchor="start">Repair in the QMD</text>
+<text x="642" y="515" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">Define x before the first use.</text>
+<line x1="54.00" y1="580.00" x2="1146.00" y2="580.00" stroke="#97aab0" stroke-width="1"/>
+<text x="54" y="618" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" xml:space="preserve" fill="#506476" text-anchor="start">The test is whether a fresh session can run the document using its stated inputs.</text>
+</svg>

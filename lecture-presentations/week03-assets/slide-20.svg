@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc"><title id="title">A causal claim needs more than association</title><desc id="desc">A common cause Z could influence both X and Y. The X-to-Y link is a hypothesis; check covariation, alternatives, time order and mechanism.</desc>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f2" stroke="none"/>
+<text x="54" y="51" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">ANTH418   /   WEEK 03   /   V03-06</text>
+<text x="54" y="111" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">A causal claim needs more than association</text>
+<line x1="54.00" y1="140.00" x2="1146.00" y2="140.00" stroke="#97aab0" stroke-width="1"/>
+<rect x="430" y="183" width="340" height="101" rx="13" fill="#f9edd4" stroke="none"/>
+<text x="449" y="217" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#854600" text-anchor="start">Z · prior condition</text>
+<text x="449" y="255" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">Possible common cause</text>
+<rect x="95" y="397" width="380" height="131" rx="13" fill="#e4f2ec" stroke="none"/>
+<text x="114" y="431" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">X · proposed predictor</text>
+<text x="114" y="469" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">Observed association with Y</text>
+<rect x="730" y="397" width="380" height="131" rx="13" fill="#e5eefb" stroke="none"/>
+<text x="749" y="431" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#245aa0" text-anchor="start">Y · outcome</text>
+<text x="749" y="469" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">Measured outcome</text>
+<line x1="492.00" y1="290.00" x2="299.86" y2="385.12" stroke="#172c40" stroke-width="2"/>
+<polygon points="290,390 298.99,378.86 304.31,389.61" fill="#172c40"/>
+<line x1="707.00" y1="290.00" x2="910.04" y2="385.33" stroke="#172c40" stroke-width="2"/>
+<polygon points="920,390 905.68,389.91 910.78,379.04" fill="#172c40"/>
+<line x1="488.00" y1="465.00" x2="495.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="502.00" y1="465.00" x2="509.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="516.00" y1="465.00" x2="523.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="530.00" y1="465.00" x2="537.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="544.00" y1="465.00" x2="551.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="558.00" y1="465.00" x2="565.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="572.00" y1="465.00" x2="579.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="586.00" y1="465.00" x2="593.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="600.00" y1="465.00" x2="607.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="614.00" y1="465.00" x2="621.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="628.00" y1="465.00" x2="635.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="642.00" y1="465.00" x2="649.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="656.00" y1="465.00" x2="663.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="670.00" y1="465.00" x2="677.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="684.00" y1="465.00" x2="691.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<line x1="698.00" y1="465.00" x2="705.00" y2="465.00" stroke="#172c40" stroke-width="2"/>
+<polygon points="719,465 706.00,471.00 706.00,459.00" fill="#172c40"/>
+<text x="600" y="438" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="middle">Proposed effect</text>
+<line x1="54.00" y1="580.00" x2="1146.00" y2="580.00" stroke="#97aab0" stroke-width="1"/>
+<text x="54" y="618" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" xml:space="preserve" fill="#506476" text-anchor="start">Check covariation, alternative explanations, time ordering and a plausible mechanism.</text>
+</svg>

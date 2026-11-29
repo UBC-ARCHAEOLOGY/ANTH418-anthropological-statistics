@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc"><title id="title">Count people before plotting values</title><desc id="desc">48 La Bastida plus 21 Gatas equals 69 retained rows. In this file all 69 have carbon measurements. The pooled plot uses 69.</desc>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f2" stroke="none"/>
+<text x="54" y="51" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">ANTH418   /   WEEK 02   /   V02-07</text>
+<text x="54" y="111" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">Count people before plotting values</text>
+<line x1="54.00" y1="140.00" x2="1146.00" y2="140.00" stroke="#97aab0" stroke-width="1"/>
+<rect x="65.0" y="230" width="320.0" height="190" rx="13" fill="#e4f2ec" stroke="none"/>
+<text x="84.0" y="264" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">Retained people</text>
+<text x="84.0" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">La Bastida  48</text>
+<text x="84.0" y="332" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">Gatas  21</text>
+<line x1="393.00" y1="325.00" x2="421.00" y2="325.00" stroke="#172c40" stroke-width="2"/>
+<polygon points="432.0,325.0 419.00,331.00 419.00,319.00" fill="#172c40"/>
+<rect x="440.0" y="230" width="320.0" height="190" rx="13" fill="#e5eefb" stroke="none"/>
+<text x="459.0" y="264" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#245aa0" text-anchor="start">Check the denominator</text>
+<text x="459.0" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">69 retained rows</text>
+<text x="459.0" y="332" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">0 missing δ¹³C</text>
+<line x1="768.00" y1="325.00" x2="796.00" y2="325.00" stroke="#172c40" stroke-width="2"/>
+<polygon points="807.0,325.0 794.00,331.00 794.00,319.00" fill="#172c40"/>
+<rect x="815.0" y="230" width="320.0" height="190" rx="13" fill="#f9edd4" stroke="none"/>
+<text x="834.0" y="264" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#854600" text-anchor="start">Pooled carbon plot</text>
+<text x="834.0" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">69 usable values</text>
+<text x="834.0" y="332" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">One value per person</text>
+<line x1="54.00" y1="580.00" x2="1146.00" y2="580.00" stroke="#97aab0" stroke-width="1"/>
+<text x="54" y="618" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" xml:space="preserve" fill="#506476" text-anchor="start">The denominator describes the teaching sample. The pooled plot practices the workflow.</text>
+</svg>

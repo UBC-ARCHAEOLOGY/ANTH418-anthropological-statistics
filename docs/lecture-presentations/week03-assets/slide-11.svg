@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc"><title id="title">Close together can still be far from the reference</title><desc id="desc">On a common mm axis, three constructed repeats cluster near 22 mm. Their mean is 2 mm above the 20 mm reference; validity of a separate proxy still needs evidence.</desc>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f2" stroke="none"/>
+<text x="54" y="51" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">ANTH418   /   WEEK 03   /   V03-03</text>
+<text x="54" y="111" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">Close together can still be far from the reference</text>
+<line x1="54.00" y1="140.00" x2="1146.00" y2="140.00" stroke="#97aab0" stroke-width="1"/>
+<line x1="125.00" y1="435.00" x2="1075.00" y2="435.00" stroke="#172c40" stroke-width="2"/>
+<line x1="125.00" y1="426.00" x2="125.00" y2="444.00" stroke="#172c40" stroke-width="2"/>
+<text x="125.0" y="475" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="middle">19.5</text>
+<line x1="283.33" y1="426.00" x2="283.33" y2="444.00" stroke="#172c40" stroke-width="2"/>
+<text x="283.33333333333337" y="475" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="middle">20.0</text>
+<line x1="441.67" y1="426.00" x2="441.67" y2="444.00" stroke="#172c40" stroke-width="2"/>
+<text x="441.6666666666667" y="475" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="middle">20.5</text>
+<line x1="600.00" y1="426.00" x2="600.00" y2="444.00" stroke="#172c40" stroke-width="2"/>
+<text x="600.0" y="475" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="middle">21.0</text>
+<line x1="758.33" y1="426.00" x2="758.33" y2="444.00" stroke="#172c40" stroke-width="2"/>
+<text x="758.3333333333334" y="475" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="middle">21.5</text>
+<line x1="916.67" y1="426.00" x2="916.67" y2="444.00" stroke="#172c40" stroke-width="2"/>
+<text x="916.6666666666666" y="475" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="middle">22.0</text>
+<line x1="1075.00" y1="426.00" x2="1075.00" y2="444.00" stroke="#172c40" stroke-width="2"/>
+<text x="1075.0" y="475" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="middle">22.5</text>
+<line x1="283.33" y1="255.00" x2="283.33" y2="262.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="269.00" x2="283.33" y2="276.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="283.00" x2="283.33" y2="290.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="297.00" x2="283.33" y2="304.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="311.00" x2="283.33" y2="318.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="325.00" x2="283.33" y2="332.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="339.00" x2="283.33" y2="346.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="353.00" x2="283.33" y2="360.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="367.00" x2="283.33" y2="374.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="381.00" x2="283.33" y2="388.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="395.00" x2="283.33" y2="402.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="409.00" x2="283.33" y2="416.00" stroke="#854600" stroke-width="3"/>
+<line x1="283.33" y1="423.00" x2="283.33" y2="430.00" stroke="#854600" stroke-width="3"/>
+<text x="283.33333333333337" y="235" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#854600" text-anchor="middle">20.0 mm reference</text>
+<circle cx="884.9999999999995" cy="336" r="12" fill="#006a66" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="916.6666666666666" cy="336" r="12" fill="#006a66" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="948.3333333333338" cy="336" r="12" fill="#006a66" stroke="#faf8f2" stroke-width="2"/>
+<text x="916.6666666666666" y="300" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="middle">21.9, 22.0, 22.1 mm</text>
+<text x="600" y="526" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="middle">Thickness reading (mm)</text>
+<line x1="54.00" y1="580.00" x2="1146.00" y2="580.00" stroke="#97aab0" stroke-width="1"/>
+<text x="54" y="618" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" xml:space="preserve" fill="#506476" text-anchor="start">Constructed calibration example. The readings are tightly grouped; their mean is 2.0 mm high.</text>
+</svg>

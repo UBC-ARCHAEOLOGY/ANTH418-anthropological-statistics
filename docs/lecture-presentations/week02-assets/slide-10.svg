@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc"><title id="title">A relative path starts at a specific root</title><desc id="desc">The workbook contains week02-practice.qmd and uses data/knipper2020_humans.csv. From the repository root use assignments/assignment01_knipper_descriptive/data/knipper2020_humans.csv.</desc>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f2" stroke="none"/>
+<text x="54" y="51" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">ANTH418   /   WEEK 02   /   V02-03</text>
+<text x="54" y="111" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">A relative path starts at a specific root</text>
+<line x1="54.00" y1="140.00" x2="1146.00" y2="140.00" stroke="#97aab0" stroke-width="1"/>
+<rect x="65" y="188" width="370" height="350" rx="13" fill="#e4f2ec" stroke="none"/>
+<text x="84" y="222" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#006a66" text-anchor="start">Extracted workbook root</text>
+<text x="89" y="267" font-family="monospace" font-size="16" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">ANTH418_Week02_Practice/</text>
+<text x="89" y="302" font-family="monospace" font-size="16" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">  week02-practice.qmd</text>
+<text x="89" y="337" font-family="monospace" font-size="16" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">  data/knipper2020_humans.csv</text>
+<line x1="89.00" y1="403.00" x2="411.00" y2="403.00" stroke="#97aab0" stroke-width="1"/>
+<text x="89" y="437" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">Complete CSV path from this root</text>
+<text x="89" y="470" font-family="monospace" font-size="14" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">data/knipper2020_humans.csv</text>
+<rect x="458" y="188" width="677" height="350" rx="13" fill="#e5eefb" stroke="none"/>
+<text x="477" y="222" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" xml:space="preserve" fill="#245aa0" text-anchor="start">ANTH418 repository root</text>
+<text x="482" y="267" font-family="monospace" font-size="16" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">ANTH418-anthropological-statistics/</text>
+<text x="482" y="302" font-family="monospace" font-size="16" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">  _quarto.yml</text>
+<text x="482" y="337" font-family="monospace" font-size="16" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">  assignments/assignment01_knipper_descriptive/</text>
+<text x="482" y="372" font-family="monospace" font-size="16" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">    data/knipper2020_humans.csv</text>
+<line x1="482.00" y1="403.00" x2="1111.00" y2="403.00" stroke="#97aab0" stroke-width="1"/>
+<text x="482" y="437" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" xml:space="preserve" fill="#172c40" text-anchor="start">Complete CSV path from this root</text>
+<text x="482" y="470" font-family="monospace" font-size="14" font-weight="400" xml:space="preserve" fill="#172c40" text-anchor="start">assignments/assignment01_knipper_descriptive/data/knipper2020_humans.csv</text>
+<line x1="54.00" y1="580.00" x2="1146.00" y2="580.00" stroke="#97aab0" stroke-width="1"/>
+<text x="54" y="618" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" xml:space="preserve" fill="#506476" text-anchor="start">Run the path from the root named above it, and preserve the folder names and slashes.</text>
+</svg>

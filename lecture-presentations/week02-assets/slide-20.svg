@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2"/>
+<text x="60" y="60" font-size="18" font-family="Arial" font-weight="700" fill="#006a66" xml:space="preserve">WORK WITH AN ARCHAEOLOGICAL CSV</text>
+<text x="60" y="119" font-size="38" font-family="Arial" font-weight="700" fill="#172c40" xml:space="preserve">Import and inspect before computing</text>
+<line x1="60" y1="177" x2="1140" y2="177" stroke="#97aab0"/>
+<text x="76" y="228" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve"># Run from the ANTH418 repository root.</text>
+<text x="76" y="259" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">csv &lt;- file.path(</text>
+<text x="76" y="290" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">  &quot;assignments&quot;, &quot;assignment01_knipper_descriptive&quot;,</text>
+<text x="76" y="321" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">  &quot;data&quot;, &quot;knipper2020_humans.csv&quot;</text>
+<text x="76" y="352" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">)</text>
+<text x="76" y="383" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">stopifnot(file.exists(csv))</text>
+<text x="76" y="414" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">knipper &lt;- read.csv(csv)</text>
+<text x="76" y="445" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">dim(knipper)</text>
+<text x="76" y="476" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">names(knipper)</text>
+<text x="76" y="507" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">str(knipper)</text>
+<text x="76" y="538" font-size="20" font-family="Menlo" font-weight="400" fill="#172c40" xml:space="preserve">stopifnot(!anyDuplicated(knipper$source_row_id))</text>
+<text x="60" y="638" font-size="17" font-family="Arial" font-weight="700" fill="#006a66" xml:space="preserve">ANTH418  /  WEEK 2  /  20</text>
+</svg>
