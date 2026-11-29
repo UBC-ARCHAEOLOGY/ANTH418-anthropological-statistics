@@ -1,0 +1,23 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">Precision is not representativeness</title><desc id="d">A four-sector area contains two observed west sectors and two unsampled east sectors. Finer measurements still come from the west.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-16</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Precision is not representativeness</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<text x="70" y="206" font-family="Arial" font-size="24" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Target area</text>
+<rect x="70" y="237" width="128" height="73" fill="#e4f2ec" stroke="#95aab2"/>
+<text x="134" y="281" font-family="Arial" font-size="20" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">Observed</text>
+<rect x="220" y="237" width="128" height="73" fill="#fffdf6" stroke="#95aab2"/>
+<text x="284" y="281" font-family="Arial" font-size="20" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">Unsampled</text>
+<rect x="70" y="329" width="128" height="73" fill="#e4f2ec" stroke="#95aab2"/>
+<text x="134" y="373" font-family="Arial" font-size="20" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">Observed</text>
+<rect x="220" y="329" width="128" height="73" fill="#fffdf6" stroke="#95aab2"/>
+<text x="284" y="373" font-family="Arial" font-size="20" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">Unsampled</text>
+<rect x="498" y="238" width="630" height="166" fill="#e5eefb" stroke="none"/>
+<text x="515" y="273" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Higher measurement resolution</text>
+<text x="515" y="314" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">More detail about the same observed items.</text>
+<text x="515" y="347" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">The east sector is still absent.</text>
+<line x1="377" y1="320" x2="471.0" y2="320.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="482,320 469.00,326.00 469.00,314.00" fill="#172c40"/>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Constructed scenario. Instrument precision and coverage solve different problems.</text>
+</svg>

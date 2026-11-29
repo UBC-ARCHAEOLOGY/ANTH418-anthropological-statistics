@@ -1,0 +1,26 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">Research project: from source to submission</title><desc id="d">The final submission card lists the QMD, data, codebook and files needed to rerun.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-07</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Research project: from source to submission</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="220" width="325.3333333333333" height="172" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="255" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Source</text>
+<text x="87.0" y="296" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Published study</text>
+<text x="87.0" y="329" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Accessible dataset</text>
+<line x1="400.3333333333333" y1="306.0" x2="420.3333333333333" y2="306.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.3333333333333,306.0 418.33,312.00 418.33,300.00" fill="#172c40"/>
+<rect x="437.3333333333333" y="220" width="325.3333333333333" height="172" fill="#e5eefb" stroke="none"/>
+<text x="454.3333333333333" y="255" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Analyze</text>
+<text x="454.3333333333333" y="296" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Document choices</text>
+<text x="454.3333333333333" y="329" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Code and visualize</text>
+<line x1="767.6666666666666" y1="306.0" x2="787.6666666666666" y2="306.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="798.6666666666666,306.0 785.67,312.00 785.67,300.00" fill="#172c40"/>
+<rect x="804.6666666666666" y="220" width="325.3333333333333" height="172" fill="#f9edd4" stroke="none"/>
+<text x="821.6666666666666" y="255" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Submit</text>
+<text x="821.6666666666666" y="296" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">PDF + QMD + data</text>
+<text x="821.6666666666666" y="329" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Codebook and files</text>
+<text x="72" y="496" font-family="Arial" font-size="22" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">9 Nov: project outline</text>
+<text x="810" y="496" font-family="Arial" font-size="22" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">11 Dec: final ZIP</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">The course-level project uses the original dataset and reports a defensible, reproducible analysis.</text>
+</svg>

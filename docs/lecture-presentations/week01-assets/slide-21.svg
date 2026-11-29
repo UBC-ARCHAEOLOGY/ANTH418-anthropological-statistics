@@ -1,0 +1,22 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">A useful prediction is not a historical explanation</title><desc id="d">The held-out test checks identification. The separate explanation card requires evidence about formation and context.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-21</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">A useful prediction is not a historical explanation</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70" y="283" width="305" height="140" fill="#e4f2ec" stroke="none"/>
+<text x="87" y="318" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Model predicts</text>
+<text x="87" y="359" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Candidate artifacts</text>
+<text x="87" y="392" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">in an image</text>
+<line x1="382" y1="320" x2="469.9928134664799" y2="258.31431633277697" stroke="#172c40" stroke-width="3"/>
+<polygon points="479,252 471.80,264.38 464.91,254.55" fill="#172c40"/>
+<line x1="382" y1="356" x2="470.38450861085767" y2="426.1608985880004" stroke="#172c40" stroke-width="3"/>
+<polygon points="479,433 465.09,429.62 472.55,420.22" fill="#172c40"/>
+<rect x="492" y="192" width="635" height="127" fill="#e5eefb" stroke="none"/>
+<text x="509" y="227" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Prediction check</text>
+<text x="509" y="268" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Compare with held-out labels; inspect errors</text>
+<rect x="492" y="373" width="635" height="140" fill="#f9edd4" stroke="none"/>
+<text x="509" y="408" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Explanation needs more</text>
+<text x="509" y="449" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Check recovery, context and alternative formation processes</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Constructed example. Prediction quality is evidence about the task, not a causal history.</text>
+</svg>

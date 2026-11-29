@@ -1,0 +1,29 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">From field observation to an interpretable result</title><desc id="d">The lower feedback arrow returns from interpreting a pattern to revise the question or coding.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-13</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">From field observation to an interpretable result</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="193" width="325.3333333333333" height="164" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="228" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Observe</text>
+<text x="87.0" y="269" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Describe context</text>
+<text x="87.0" y="302" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">and collection</text>
+<line x1="400.3333333333333" y1="275.0" x2="420.3333333333333" y2="275.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.3333333333333,275.0 418.33,281.00 418.33,269.00" fill="#172c40"/>
+<rect x="437.3333333333333" y="193" width="325.3333333333333" height="164" fill="#e5eefb" stroke="none"/>
+<text x="454.3333333333333" y="228" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Represent</text>
+<text x="454.3333333333333" y="269" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Choose a unit</text>
+<text x="454.3333333333333" y="302" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">and coding rule</text>
+<line x1="767.6666666666666" y1="275.0" x2="787.6666666666666" y2="275.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="798.6666666666666,275.0 785.67,281.00 785.67,269.00" fill="#172c40"/>
+<rect x="804.6666666666666" y="193" width="325.3333333333333" height="164" fill="#f9edd4" stroke="none"/>
+<text x="821.6666666666666" y="228" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Interpret</text>
+<text x="821.6666666666666" y="269" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Check the pattern</text>
+<text x="821.6666666666666" y="302" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">against field notes</text>
+<line x1="958" y1="365" x2="958" y2="476" stroke="#245aa0" stroke-width="3"/>
+<line x1="958" y1="476" x2="236" y2="476" stroke="#245aa0" stroke-width="3"/>
+<line x1="236" y1="476" x2="236.0" y2="376.0" stroke="#245aa0" stroke-width="3"/>
+<polygon points="236,365 242.00,378.00 230.00,378.00" fill="#245aa0"/>
+<text x="595" y="517" font-family="Arial" font-size="21" fill="#245aa0" text-anchor="middle" font-weight="700" xml:space="preserve">New questions or revised categories</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Computational analysis and ethnographic knowledge can inform each other.</text>
+</svg>

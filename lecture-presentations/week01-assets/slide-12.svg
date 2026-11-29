@@ -1,0 +1,26 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">The larger count can have the smaller share</title><desc id="d">Two horizontal bars share a percentage scale starting at zero. Group A is four of ten, 40%. Group B is six of twenty, 30%.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-12</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">The larger count can have the smaller share</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<line x1="270.0" y1="202" x2="270.0" y2="451" stroke="#95aab2" stroke-width="1"/>
+<text x="270.0" y="484" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">0%</text>
+<line x1="430.0" y1="202" x2="430.0" y2="451" stroke="#95aab2" stroke-width="1"/>
+<text x="430.0" y="484" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">10%</text>
+<line x1="590.0" y1="202" x2="590.0" y2="451" stroke="#95aab2" stroke-width="1"/>
+<text x="590.0" y="484" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">20%</text>
+<line x1="750.0" y1="202" x2="750.0" y2="451" stroke="#95aab2" stroke-width="1"/>
+<text x="750.0" y="484" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">30%</text>
+<line x1="910.0" y1="202" x2="910.0" y2="451" stroke="#95aab2" stroke-width="1"/>
+<text x="910.0" y="484" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">40%</text>
+<line x1="1070.0" y1="202" x2="1070.0" y2="451" stroke="#95aab2" stroke-width="1"/>
+<text x="1070.0" y="484" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">50%</text>
+<text x="70" y="278" font-family="Arial" font-size="23" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">A: 4 of 10</text>
+<rect x="270" y="244" width="640.0" height="49" fill="#006a66" stroke="none"/>
+<text x="924.0" y="277" font-family="Arial" font-size="24" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">40%</text>
+<text x="70" y="384" font-family="Arial" font-size="23" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">B: 6 of 20</text>
+<rect x="270" y="350" width="480.0" height="49" fill="#245aa0" stroke="none"/>
+<text x="764.0" y="383" font-family="Arial" font-size="24" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">30%</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Constructed example. Compare like denominators before making a claim about the inspected sample.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">Rerun or collect new evidence?</title><desc id="d">Only the lower workflow starts with new observations.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-18</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Rerun or collect new evidence?</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="184" width="325.3333333333333" height="136" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="219" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Same data</text>
+<text x="87.0" y="260" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Same documented</text>
+<text x="87.0" y="293" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">code and settings</text>
+<line x1="400.3333333333333" y1="252.0" x2="420.3333333333333" y2="252.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.3333333333333,252.0 418.33,258.00 418.33,246.00" fill="#172c40"/>
+<rect x="437.3333333333333" y="184" width="325.3333333333333" height="136" fill="#e5eefb" stroke="none"/>
+<text x="454.3333333333333" y="219" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Rerun</text>
+<text x="454.3333333333333" y="260" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Check computed</text>
+<text x="454.3333333333333" y="293" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">outputs</text>
+<line x1="767.6666666666666" y1="252.0" x2="787.6666666666666" y2="252.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="798.6666666666666,252.0 785.67,258.00 785.67,246.00" fill="#172c40"/>
+<rect x="804.6666666666666" y="184" width="325.3333333333333" height="136" fill="#f9edd4" stroke="none"/>
+<text x="821.6666666666666" y="219" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Reproduce</text>
+<text x="821.6666666666666" y="260" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Test the computation</text>
+<rect x="70.0" y="367" width="325.3333333333333" height="136" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="402" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">New evidence</text>
+<text x="87.0" y="443" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Collect or use</text>
+<text x="87.0" y="476" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">new observations</text>
+<line x1="400.3333333333333" y1="435.0" x2="420.3333333333333" y2="435.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.3333333333333,435.0 418.33,441.00 418.33,429.00" fill="#172c40"/>
+<rect x="437.3333333333333" y="367" width="325.3333333333333" height="136" fill="#e5eefb" stroke="none"/>
+<text x="454.3333333333333" y="402" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Compare</text>
+<text x="454.3333333333333" y="443" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Ask the same</text>
+<text x="454.3333333333333" y="476" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">research question</text>
+<line x1="767.6666666666666" y1="435.0" x2="787.6666666666666" y2="435.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="798.6666666666666,435.0 785.67,441.00 785.67,429.00" fill="#172c40"/>
+<rect x="804.6666666666666" y="367" width="325.3333333333333" height="136" fill="#f9edd4" stroke="none"/>
+<text x="821.6666666666666" y="402" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Replicate</text>
+<text x="821.6666666666666" y="443" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Evaluate consistency</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">A computational rerun and a new empirical test address different questions.</text>
+</svg>

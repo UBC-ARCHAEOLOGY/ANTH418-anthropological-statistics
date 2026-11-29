@@ -2,7 +2,7 @@
 title: Lecture Presentations
 ---
 
-- Week 1 — Introduction: Why Quantitative Anthropology? · Pending review
+- [Week 1 — Introduction: Why Quantitative Anthropology?](week01.qmd)
 - [Week 2 — Using R, RStudio, and Quarto](week02.qmd)
 - [Week 3 — Measurement and Research Design](week03.qmd)
 - [Week 4 — Measures of Central Tendency and Dispersion](week04.qmd)

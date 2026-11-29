@@ -1,0 +1,42 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">Follow the analysis from data to interpretation</title><desc id="d">Six boxes form a serpentine path. Inspect and prepare, describe, and visualize are on the top row. Analyze, visualize the result, and interpret follow along the bottom row.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-03</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Follow the analysis from data to interpretation</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70" y="192" width="329" height="135" fill="#e4f2ec" stroke="none"/>
+<text x="87" y="227" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">1 Inspect &amp; prepare</text>
+<text x="87" y="268" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">What is a row?</text>
+<text x="87" y="301" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">What is missing?</text>
+<line x1="403" y1="260" x2="420.0" y2="260.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="431,260 418.00,266.00 418.00,254.00" fill="#172c40"/>
+<rect x="435" y="192" width="329" height="135" fill="#e5eefb" stroke="none"/>
+<text x="452" y="227" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">2 Describe</text>
+<text x="452" y="268" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Count and summarize</text>
+<text x="452" y="301" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">observations</text>
+<line x1="768" y1="260" x2="785.0" y2="260.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="796,260 783.00,266.00 783.00,254.00" fill="#172c40"/>
+<rect x="800" y="192" width="329" height="135" fill="#f9edd4" stroke="none"/>
+<text x="817" y="227" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">3 Visualize</text>
+<text x="817" y="268" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">See the distribution</text>
+<text x="817" y="301" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">and relationships</text>
+<line x1="964.5" y1="332" x2="964.5" y2="359.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="964.5,370 958.50,357.00 970.50,357.00" fill="#172c40"/>
+<rect x="800" y="377" width="329" height="135" fill="#e4f2ec" stroke="none"/>
+<text x="817" y="412" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">4 Analyze</text>
+<text x="817" y="453" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Compare or estimate</text>
+<text x="817" y="486" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">with a stated method</text>
+<line x1="796" y1="445" x2="781.0" y2="445.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="770,445 783.00,439.00 783.00,451.00" fill="#172c40"/>
+<rect x="435" y="377" width="329" height="135" fill="#e5eefb" stroke="none"/>
+<text x="452" y="412" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">5 Visualize result</text>
+<text x="452" y="453" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Display the estimate</text>
+<text x="452" y="486" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">with uncertainty</text>
+<line x1="431" y1="445" x2="416.0" y2="445.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="405,445 418.00,439.00 418.00,451.00" fill="#172c40"/>
+<rect x="70" y="377" width="329" height="135" fill="#f9edd4" stroke="none"/>
+<text x="87" y="412" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">6 Interpret</text>
+<text x="87" y="453" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">State what evidence</text>
+<text x="87" y="486" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">can support</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Follow the arrows: explore the data before analysis, then visualize the resulting estimate.</text>
+</svg>

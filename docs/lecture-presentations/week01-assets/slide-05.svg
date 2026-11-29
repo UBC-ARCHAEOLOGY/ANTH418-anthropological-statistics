@@ -1,0 +1,24 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">How the class works</title><desc id="d">The middle Practice step sits between the class explanation and the reproducible assignment.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-05</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">How the class works</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="220" width="325.3333333333333" height="172" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="255" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Class</text>
+<text x="87.0" y="296" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Introduce the question</text>
+<text x="87.0" y="329" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">and statistical idea</text>
+<line x1="400.3333333333333" y1="306.0" x2="420.3333333333333" y2="306.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.3333333333333,306.0 418.33,312.00 418.33,300.00" fill="#172c40"/>
+<rect x="437.3333333333333" y="220" width="325.3333333333333" height="172" fill="#e5eefb" stroke="none"/>
+<text x="454.3333333333333" y="255" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Practice</text>
+<text x="454.3333333333333" y="296" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Try code or a method</text>
+<text x="454.3333333333333" y="329" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">and compare results</text>
+<line x1="767.6666666666666" y1="306.0" x2="787.6666666666666" y2="306.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="798.6666666666666,306.0 785.67,312.00 785.67,300.00" fill="#172c40"/>
+<rect x="804.6666666666666" y="220" width="325.3333333333333" height="172" fill="#f9edd4" stroke="none"/>
+<text x="821.6666666666666" y="255" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Submit</text>
+<text x="821.6666666666666" y="296" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Explain what the</text>
+<text x="821.6666666666666" y="329" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">output means</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">R computes · RStudio organizes the project · Quarto renders code, figures and prose.</text>
+</svg>

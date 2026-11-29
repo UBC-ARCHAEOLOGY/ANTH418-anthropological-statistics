@@ -1,0 +1,60 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">Read a simple forest plot</title><desc id="d">A forest plot with two constructed study estimates at 0.4 and 1.2 cm. A blue diamond at 0.8 cm is the common-effect estimate with an interval from about 0.11 to 1.49 cm. The line for Study A spans zero; the combined interval does not.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-17</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Read a simple forest plot</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="196" x2="520" y2="203" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="209" x2="520" y2="216" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="222" x2="520" y2="229" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="235" x2="520" y2="242" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="248" x2="520" y2="255" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="261" x2="520" y2="268" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="274" x2="520" y2="281" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="287" x2="520" y2="294" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="300" x2="520" y2="307" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="313" x2="520" y2="320" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="326" x2="520" y2="333" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="339" x2="520" y2="346" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="352" x2="520" y2="359" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="365" x2="520" y2="372" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="378" x2="520" y2="385" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="391" x2="520" y2="398" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="404" x2="520" y2="411" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="417" x2="520" y2="424" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="430" x2="520" y2="437" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="443" x2="520" y2="450" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="456" x2="520" y2="463" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="469" x2="520" y2="476" stroke="#95aab2" stroke-width="2"/>
+<line x1="520" y1="482" x2="520" y2="489" stroke="#95aab2" stroke-width="2"/>
+<text x="520" y="184" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">Zero difference</text>
+<text x="70" y="259" font-family="Arial" font-size="22" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Study A</text>
+<line x1="398.2" y1="252" x2="809.8" y2="252" stroke="#245aa0" stroke-width="4"/>
+<line x1="398.2" y1="244" x2="398.2" y2="260" stroke="#245aa0" stroke-width="2"/>
+<line x1="809.8" y1="244" x2="809.8" y2="260" stroke="#245aa0" stroke-width="2"/>
+<circle cx="604.0" cy="252" r="10" fill="#006a66" stroke="#faf8f2" stroke-width="2"/>
+<text x="1035" y="258" font-family="Arial" font-size="21" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">0.40</text>
+<text x="70" y="351" font-family="Arial" font-size="22" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Study B</text>
+<line x1="566.2" y1="344" x2="977.8" y2="344" stroke="#245aa0" stroke-width="4"/>
+<line x1="566.2" y1="336" x2="566.2" y2="352" stroke="#245aa0" stroke-width="2"/>
+<line x1="977.8" y1="336" x2="977.8" y2="352" stroke="#245aa0" stroke-width="2"/>
+<circle cx="772.0" cy="344" r="10" fill="#006a66" stroke="#faf8f2" stroke-width="2"/>
+<text x="1035" y="350" font-family="Arial" font-size="21" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">1.20</text>
+<text x="70" y="443" font-family="Arial" font-size="22" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Combined</text>
+<line x1="542.4774244318086" y1="436" x2="833.5225755681914" y2="436" stroke="#245aa0" stroke-width="4"/>
+<line x1="542.4774244318086" y1="428" x2="542.4774244318086" y2="444" stroke="#245aa0" stroke-width="2"/>
+<line x1="833.5225755681914" y1="428" x2="833.5225755681914" y2="444" stroke="#245aa0" stroke-width="2"/>
+<polygon points="674.0,436 688.0,423 702.0,436 688.0,449" fill="#245aa0"/>
+<text x="1035" y="442" font-family="Arial" font-size="21" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">0.80</text>
+<line x1="310" y1="487" x2="1045.0" y2="487" stroke="#172c40" stroke-width="2"/>
+<line x1="310" y1="487" x2="310" y2="496" stroke="#172c40" stroke-width="2"/>
+<text x="310" y="522" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">-1</text>
+<line x1="520" y1="487" x2="520" y2="496" stroke="#172c40" stroke-width="2"/>
+<text x="520" y="522" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">0</text>
+<line x1="730" y1="487" x2="730" y2="496" stroke="#172c40" stroke-width="2"/>
+<text x="730" y="522" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">1</text>
+<line x1="940" y1="487" x2="940" y2="496" stroke="#172c40" stroke-width="2"/>
+<text x="940" y="522" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">2</text>
+<text x="690" y="550" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">Difference (cm)</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Constructed common-effect illustration · lines = 95% intervals · independent comparable contrasts.</text>
+</svg>

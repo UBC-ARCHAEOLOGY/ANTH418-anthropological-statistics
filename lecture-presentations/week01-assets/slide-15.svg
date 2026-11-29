@@ -1,0 +1,21 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">Distinguish spread from precision of the mean</title><desc id="d">Both groups have a sample SD of 2 cm. With independent observations, the SE for n = 4 is 1 cm and the SE for n = 16 is 0.5 cm. The second bar is half as long.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-15</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Distinguish spread from precision of the mean</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<text x="72" y="264" font-family="Arial" font-size="24" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">n = 4 · SD = 2 cm</text>
+<rect x="386" y="234" width="570.0" height="48" fill="#006a66" stroke="none"/>
+<text x="975.0" y="266" font-family="Arial" font-size="23" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">SE 1.0 cm</text>
+<text x="72" y="383" font-family="Arial" font-size="24" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">n = 16 · SD = 2 cm</text>
+<rect x="386" y="353" width="285.0" height="48" fill="#245aa0" stroke="none"/>
+<text x="690.0" y="385" font-family="Arial" font-size="23" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">SE 0.5 cm</text>
+<line x1="386" y1="459" x2="956" y2="459" stroke="#95aab2" stroke-width="2"/>
+<line x1="386" y1="459" x2="386" y2="470" stroke="#172c40" stroke-width="2"/>
+<text x="386" y="499" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">0.0</text>
+<line x1="671.0" y1="459" x2="671.0" y2="470" stroke="#172c40" stroke-width="2"/>
+<text x="671.0" y="499" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">0.5</text>
+<line x1="956" y1="459" x2="956" y2="470" stroke="#172c40" stroke-width="2"/>
+<text x="956" y="499" font-family="Arial" font-size="18" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">1.0</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Constructed inputs · Same sample SD · Independent observations assumed · SE = s / √n.</text>
+</svg>

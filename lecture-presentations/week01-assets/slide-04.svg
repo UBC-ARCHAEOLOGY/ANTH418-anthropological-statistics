@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2"/>
+<text x="60" y="52" font-family="Arial" font-size="18" font-weight="700" fill="#006a66">ANTH418 / WEEK 01</text>
+<text x="60" y="120" font-family="Arial" font-size="38" font-weight="700" fill="#172c40">What you will be able to do</text>
+<line x1="60" y1="149" x2="1140" y2="149" stroke="#97aab0"/>
+<text x="75" y="236" font-family="Arial" font-size="28" fill="#172c40">Identify a unit of analysis and choose variables.</text>
+<text x="75" y="295" font-family="Arial" font-size="28" fill="#172c40">Use R, RStudio and Quarto to explain your workflow.</text>
+<text x="75" y="354" font-family="Arial" font-size="28" fill="#172c40">Evaluate evidence, uncertainty and limits.</text>
+</svg>

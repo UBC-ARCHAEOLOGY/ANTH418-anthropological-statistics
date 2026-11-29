@@ -1,0 +1,22 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">Where the course grade comes from</title><desc id="d">Three contiguous segments of one bar show attendance and participation 20%, weekly assignments 50%, and research project 30%. The assignment segment is longest.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-06</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Where the course grade comes from</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70" y="220" width="212.0" height="106" fill="#006a66" stroke="none"/>
+<text x="176.0" y="287" font-family="Arial" font-size="37" fill="#ffffff" text-anchor="middle" font-weight="700" xml:space="preserve">20%</text>
+<line x1="176.0" y1="330" x2="176.0" y2="356" stroke="#006a66" stroke-width="2"/>
+<text x="176.0" y="386" font-family="Arial" font-size="21" fill="#006a66" text-anchor="middle" font-weight="700" xml:space="preserve">Attendance &amp;</text>
+<text x="176.0" y="414" font-family="Arial" font-size="21" fill="#006a66" text-anchor="middle" font-weight="700" xml:space="preserve">participation</text>
+<rect x="282.0" y="220" width="530.0" height="106" fill="#245aa0" stroke="none"/>
+<text x="547.0" y="287" font-family="Arial" font-size="37" fill="#ffffff" text-anchor="middle" font-weight="700" xml:space="preserve">50%</text>
+<line x1="547.0" y1="330" x2="547.0" y2="356" stroke="#245aa0" stroke-width="2"/>
+<text x="547.0" y="386" font-family="Arial" font-size="21" fill="#245aa0" text-anchor="middle" font-weight="700" xml:space="preserve">Weekly assignments</text>
+<text x="547.0" y="426" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="middle" font-weight="400" xml:space="preserve">10 assignments × 5%</text>
+<rect x="812.0" y="220" width="318.0" height="106" fill="#854600" stroke="none"/>
+<text x="971.0" y="287" font-family="Arial" font-size="37" fill="#ffffff" text-anchor="middle" font-weight="700" xml:space="preserve">30%</text>
+<line x1="971.0" y1="330" x2="971.0" y2="356" stroke="#854600" stroke-width="2"/>
+<text x="971.0" y="386" font-family="Arial" font-size="21" fill="#854600" text-anchor="middle" font-weight="700" xml:space="preserve">Research project</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">The current syllabus and Canvas give assignment deadlines and submission details.</text>
+</svg>

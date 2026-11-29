@@ -1,0 +1,21 @@
+<svg role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><title id="t">Seven successful papers: three denominators</title><desc id="d">Three horizontal bars share one count scale. Each begins with a teal block of seven passes. The bars end at 11, 25 and 97: reviewed and published, reviewed manuscripts, and all JAS articles published in the window.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 01   /   V01-19</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Seven successful papers: three denominators</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<text x="68" y="240" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Reviewed, published</text>
+<rect x="369" y="211" width="74.8" height="39" fill="#e5eefb" stroke="none"/>
+<rect x="369" y="211" width="47.6" height="39" fill="#006a66" stroke="none"/>
+<text x="455.8" y="238" font-family="Arial" font-size="18" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">7 / 11 · 63.6%</text>
+<text x="68" y="348" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Reviewed manuscripts</text>
+<rect x="369" y="319" width="170.0" height="39" fill="#e5eefb" stroke="none"/>
+<rect x="369" y="319" width="47.6" height="39" fill="#006a66" stroke="none"/>
+<text x="551.0" y="346" font-family="Arial" font-size="18" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">7 / 25 · 28.0%</text>
+<text x="68" y="456" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">All published in window</text>
+<rect x="369" y="427" width="659.6" height="39" fill="#e5eefb" stroke="none"/>
+<rect x="369" y="427" width="47.6" height="39" fill="#006a66" stroke="none"/>
+<text x="1040.6" y="454" font-family="Arial" font-size="18" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">7 / 97 · 7.2%</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">JAS snapshot, May 2024–Jan 2025. Teal = seven passes in every row.</text>
+<text x="60" y="628" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">The broader published set was not all reviewed. The denominator changes the statement.</text>
+</svg>

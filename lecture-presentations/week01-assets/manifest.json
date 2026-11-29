@@ -1,0 +1,268 @@
+{
+  "number": 1,
+  "title": "Introduction: Why Quantitative Anthropology?",
+  "slides": [
+    {
+      "id": "slide-01",
+      "number": 1,
+      "title": "Land acknowledgement",
+      "alt": "Acknowledge the traditional, ancestral and unceded territory of the xʷməθkʷəy̓əm (Musqueam) people where the class meets.",
+      "explanation": "At UBC Vancouver’s Point Grey campus we acknowledge the traditional, ancestral and unceded territory of the xʷməθkʷəy̓əm (Musqueam) people. Where evidence comes from, who can describe it and who has authority over its use are questions that return throughout the course.",
+      "keywords": "Course orientation",
+      "artwork": "week01-assets/slide-01.svg",
+      "thumb": "week01-assets/slide-01-thumb.png"
+    },
+    {
+      "id": "slide-02",
+      "number": 2,
+      "title": "Introduction: Why Quantitative Anthropology?",
+      "alt": "Ask what numbers can reveal about a substantive question and what context the numbers need.",
+      "explanation": "A count can reveal a pattern that would be hard to see case by case. Its meaning depends on what was counted, how observations entered the sample and which comparison the research question requires. For an archaeological comparison, ask what the process of collecting the material lets you say about the people or places you care about.",
+      "keywords": "Course orientation",
+      "artwork": "week01-assets/slide-02.svg",
+      "thumb": "week01-assets/slide-02-thumb.png"
+    },
+    {
+      "id": "slide-03",
+      "number": 3,
+      "title": "Follow the analysis from data to interpretation",
+      "alt": "Six boxes form a serpentine path. Inspect and prepare, describe, and visualize are on the top row. Analyze, visualize the result, and interpret follow along the bottom row.",
+      "explanation": "Follow the arrows from inspecting and preparing the observations to describing and plotting them. Analyze only after those checks. The second plot shows the result or estimate, often with its uncertainty. Interpretation is the last step: make a claim that the evidence and its limitations can support.",
+      "keywords": "V01-03",
+      "artwork": "week01-assets/slide-03.svg",
+      "thumb": "week01-assets/slide-03-thumb.png"
+    },
+    {
+      "id": "slide-04",
+      "number": 4,
+      "title": "What you will be able to do",
+      "alt": "Identify a unit, assess bias and uncertainty, explain R code and separate a result from a cause.",
+      "explanation": "In this course you will translate a research question into a unit of analysis and variables, explain what your R code does, check how the data were produced and distinguish an observed result from a causal explanation. You will learn introductory tools for describing, comparing and making inferences. No prior statistics or programming course is required. See the syllabus for course prerequisites.",
+      "keywords": "Course orientation",
+      "artwork": "week01-assets/slide-04.svg",
+      "thumb": "week01-assets/slide-04-thumb.png"
+    },
+    {
+      "id": "slide-05",
+      "number": 5,
+      "title": "How the class works",
+      "alt": "The middle Practice step sits between the class explanation and the reproducible assignment.",
+      "explanation": "Use class to learn the idea, practice the technique and check whether you can explain the output. R performs the computation, RStudio helps organize work and Quarto joins executable code, output and prose. A submitted analysis should be understandable and rerunnable by another reader.",
+      "keywords": "V01-05",
+      "artwork": "week01-assets/slide-05.svg",
+      "thumb": "week01-assets/slide-05-thumb.png"
+    },
+    {
+      "id": "slide-06",
+      "number": 6,
+      "title": "Where the course grade comes from",
+      "alt": "Three contiguous segments of one bar show attendance and participation 20%, weekly assignments 50%, and research project 30%. The assignment segment is longest.",
+      "explanation": "The largest segment is the weekly assignments: ten assignments, each worth 5%, total 50%. Attendance and participation contribute 20%, and the research project contributes 30%. Use the syllabus and Canvas for individual deadlines, accommodation procedures and submission instructions.",
+      "keywords": "V01-06",
+      "artwork": "week01-assets/slide-06.svg",
+      "thumb": "week01-assets/slide-06-thumb.png"
+    },
+    {
+      "id": "slide-07",
+      "number": 7,
+      "title": "Research project: from source to submission",
+      "alt": "The final submission card lists the QMD, data, codebook and files needed to rerun.",
+      "explanation": "Start with an accessible published case and its original data. Document where the data came from, what each row represents and why you chose the analysis. The project asks you to compare your course-level result with the published interpretation where appropriate.\n\nThe current syllabus lists a November 9 outline and a December 11 final ZIP. Include the rendered PDF, QMD, data and codebook, plus any files needed to rerun.",
+      "keywords": "V01-07",
+      "artwork": "week01-assets/slide-07.svg",
+      "thumb": "week01-assets/slide-07-thumb.png"
+    },
+    {
+      "id": "slide-08",
+      "number": 8,
+      "title": "Responsible GenAI use",
+      "alt": "One path moves from permission to verification and disclosure. A downward branch at the input check diverts restricted or sensitive material away from the tool.",
+      "explanation": "Check permission before sharing inputs. Keep restricted, confidential or culturally sensitive material out of commercial AI systems. When the activity permits AI support, try the task first and use suggestions only if you can check and explain them.\n\nVerify claims, sources and code. Disclose material use in accordance with the syllabus. You remain responsible for the analysis and interpretation.",
+      "keywords": "V01-08",
+      "artwork": "week01-assets/slide-08.svg",
+      "thumb": "week01-assets/slide-08-thumb.png"
+    },
+    {
+      "id": "slide-09",
+      "number": 9,
+      "title": "Integrity, access and feedback",
+      "alt": "Use course channels for accommodations, academic concessions, feedback and collaboration boundaries.",
+      "explanation": "Use the course channels for questions about integrity, academic concessions or accommodations. Follow the instructions for each activity and seek clarification before collaborating if the boundary is unclear. Give feedback about pace, examples or access through the appropriate course channel.",
+      "keywords": "Course orientation",
+      "artwork": "week01-assets/slide-09.svg",
+      "thumb": "week01-assets/slide-09-thumb.png"
+    },
+    {
+      "id": "slide-10",
+      "number": 10,
+      "title": "A roadmap for the term",
+      "alt": "Week 10 sits alone between Weeks 5–9 and Weeks 11–14.",
+      "explanation": "The opening weeks move from questions to R, research design and initial summaries. The middle sequence adds exploration, uncertainty and comparison. Week 10 is the midterm break. Later weeks apply introductory methods to categorical data, differences across groups and association. The current syllabus and Canvas give exact readings and deadlines.",
+      "keywords": "V01-10",
+      "artwork": "week01-assets/slide-10.svg",
+      "thumb": "week01-assets/slide-10-thumb.png"
+    },
+    {
+      "id": "slide-11",
+      "number": 11,
+      "title": "What changes when the denominator changes?",
+      "alt": "Two sets of sherd symbols labelled A and B. Filled squares mark decorated sherds; outlined squares mark the remaining inspected sherds.",
+      "explanation": "Work on this constructed example before opening slide 12. For each group, count the filled marks and count all inspected marks in that group. Which group has the larger decorated count? Which has the larger decorated share? Explain why those two answers could differ.",
+      "keywords": "V01-11",
+      "artwork": "week01-assets/slide-11.svg",
+      "thumb": "week01-assets/slide-11-thumb.png"
+    },
+    {
+      "id": "slide-12",
+      "number": 12,
+      "title": "The larger count can have the smaller share",
+      "alt": "Two horizontal bars share a percentage scale starting at zero. Group A is four of ten, 40%. Group B is six of twenty, 30%.",
+      "explanation": "Now compare your answer. B has the larger count (6 versus 4). A has the larger share: 4/10 = 40%, compared with 6/20 = 30% for B. The two bars start at zero and use the same percent scale. These constructed observations describe only the inspected sherds.",
+      "keywords": "V01-12",
+      "artwork": "week01-assets/slide-12.svg",
+      "thumb": "week01-assets/slide-12-thumb.png",
+      "code": "sherds <- data.frame(group = c(\"A\", \"B\"),\n                     inspected = c(10, 20), decorated = c(4, 6))\ntransform(sherds, percent = 100 * decorated / inspected)"
+    },
+    {
+      "id": "slide-13",
+      "number": 13,
+      "title": "From field observation to an interpretable result",
+      "alt": "The lower feedback arrow returns from interpreting a pattern to revise the question or coding.",
+      "explanation": "The arrows follow observation, representation and interpretation. A pattern may send you back to the field context or prompt a change to coding. For example, a category that groups dissimilar items may obscure variation. Document changes and rerun the analysis so that other readers can follow the reasoning.",
+      "keywords": "V01-13",
+      "artwork": "week01-assets/slide-13.svg",
+      "thumb": "week01-assets/slide-13-thumb.png"
+    },
+    {
+      "id": "slide-14",
+      "number": 14,
+      "title": "What the result describes and what it can support",
+      "alt": "Only the inference branch passes through a sampling design or model to an explicit target.",
+      "explanation": "The upper branch summarizes what was measured. The lower branch needs a sampling design or model and a stated target beyond those cases. Standard deviation describes variation in observed values. Standard error quantifies the estimated variability of an estimator such as a mean under its assumptions.",
+      "keywords": "V01-14",
+      "artwork": "week01-assets/slide-14.svg",
+      "thumb": "week01-assets/slide-14-thumb.png"
+    },
+    {
+      "id": "slide-15",
+      "number": 15,
+      "title": "Distinguish spread from precision of the mean",
+      "alt": "Both groups have a sample SD of 2 cm. With independent observations, the SE for n = 4 is 1 cm and the SE for n = 16 is 0.5 cm. The second bar is half as long.",
+      "explanation": "These are constructed inputs. Both samples use an SD of 2 cm. For independent observations and the ordinary sample mean, the estimated SE is s divided by the square root of n: 1.0 cm for n = 4 and 0.5 cm for n = 16. The shorter bar shows greater estimated precision of the mean under the stated assumptions.",
+      "keywords": "V01-15",
+      "artwork": "week01-assets/slide-15.svg",
+      "thumb": "week01-assets/slide-15-thumb.png"
+    },
+    {
+      "id": "slide-16",
+      "number": 16,
+      "title": "Precision is not representativeness",
+      "alt": "A four-sector area contains two observed west sectors and two unsampled east sectors. Finer measurements still come from the west.",
+      "explanation": "Both measurements come from the sampled west sector in this constructed diagram. Finer readings can improve resolution for the measured items but tell you nothing directly about the missing east sector. Before making a site-wide claim, ask which parts could have entered the sample.",
+      "keywords": "V01-16",
+      "artwork": "week01-assets/slide-16.svg",
+      "thumb": "week01-assets/slide-16-thumb.png"
+    },
+    {
+      "id": "slide-17",
+      "number": 17,
+      "title": "Read a simple forest plot",
+      "alt": "A forest plot with two constructed study estimates at 0.4 and 1.2 cm. A blue diamond at 0.8 cm is the common-effect estimate with an interval from about 0.11 to 1.49 cm. The line for Study A spans zero; the combined interval does not.",
+      "explanation": "Each dot represents one constructed study estimate. Horizontal lines show 95% intervals on the same zero-referenced scale. The diamond combines the two estimates and is at 0.80 cm, with a 95% interval of about 0.11 to 1.49 cm.\n\nThis example assumes independent, comparable contrasts, equal standard errors, and a common effect. The interval uses a normal approximation. Check the comparability of the contrasts and assumptions before pooling real studies.",
+      "keywords": "V01-17",
+      "artwork": "week01-assets/slide-17.svg",
+      "thumb": "week01-assets/slide-17-thumb.png"
+    },
+    {
+      "id": "slide-18",
+      "number": 18,
+      "title": "Rerun or collect new evidence?",
+      "alt": "Only the lower workflow starts with new observations.",
+      "explanation": "The upper workflow tests computational reproducibility: use the same data, code and documented settings to check the computed result. The lower workflow asks about replication: use new evidence to evaluate the same research question. Compatible results under a new study need not be identical.",
+      "keywords": "V01-18",
+      "artwork": "week01-assets/slide-18.svg",
+      "thumb": "week01-assets/slide-18-thumb.png"
+    },
+    {
+      "id": "slide-19",
+      "number": 19,
+      "title": "Seven successful papers: three denominators",
+      "alt": "Three horizontal bars share one count scale. Each begins with a teal block of seven passes. The bars end at 11, 25 and 97: reviewed and published, reviewed manuscripts, and all JAS articles published in the window.",
+      "explanation": "In Marwick’s JAS snapshot, all three bars count the same seven fully successful reproductions. The denominators differ: 11 reviewed manuscripts that had been published, 25 manuscripts reviewed for reproducibility, and 97 research articles published in the wider May 2024–January 2025 window.\n\nThe displayed percentages recompute those ratios from the counts. The 97 articles were not all reviewed. The smallest ratio is a broader journal accounting comparison, not an estimate of an archaeology-wide rate.",
+      "keywords": "V01-19",
+      "artwork": "week01-assets/slide-19.svg",
+      "thumb": "week01-assets/slide-19-thumb.png"
+    },
+    {
+      "id": "slide-20",
+      "number": 20,
+      "title": "Where a reproducibility check can fail",
+      "alt": "Three cards list authorized data, code/environment, and archived output plus metadata.",
+      "explanation": "Check the authorized inputs and how rows were defined. Then check scripts, package versions and settings. Keep output with documentation and an appropriate archive or stable identifier when available. Controlled access can still be necessary for sensitive materials.",
+      "keywords": "V01-20",
+      "artwork": "week01-assets/slide-20.svg",
+      "thumb": "week01-assets/slide-20-thumb.png"
+    },
+    {
+      "id": "slide-21",
+      "number": 21,
+      "title": "A useful prediction is not a historical explanation",
+      "alt": "The held-out test checks identification. The separate explanation card requires evidence about formation and context.",
+      "explanation": "In this constructed example, a model proposes possible artifacts in images. Checking against held-out labels tests how well it predicts those labels in that setting. Consider recovery, context and alternative processes before using the result to explain how an archaeological pattern developed.",
+      "keywords": "V01-21",
+      "artwork": "week01-assets/slide-21.svg",
+      "thumb": "week01-assets/slide-21-thumb.png"
+    },
+    {
+      "id": "slide-22",
+      "number": 22,
+      "title": "AI outputs come from a chain of human choices",
+      "alt": "The check step compares generated output to original sources, and the left cards locate human decisions.",
+      "explanation": "People choose sources, categories and labels. Those choices can affect the output of a model, which may present a plausible claim even when evidence is weak. Compare claims against original sources and relevant context, and ask whose evidence or account might have been left out.",
+      "keywords": "V01-22",
+      "artwork": "week01-assets/slide-22.svg",
+      "thumb": "week01-assets/slide-22-thumb.png"
+    },
+    {
+      "id": "slide-23",
+      "number": 23,
+      "title": "Who decides how speech is represented?",
+      "alt": "A loop links an authorized speech sample, transcript inspection and community review, then returns to the collection or use decision.",
+      "explanation": "In this constructed example, speakers and communities may challenge how speech is collected, categorized or transcribed. Changes may be needed to collection permission, labels or how the record can be used. No real recordings are used in the exercise.",
+      "keywords": "V01-23",
+      "artwork": "week01-assets/slide-23.svg",
+      "thumb": "week01-assets/slide-23-thumb.png"
+    },
+    {
+      "id": "slide-24",
+      "number": 24,
+      "title": "Anthropological judgment connects past and future",
+      "alt": "Ask which observation, model choice or interpretation the student would challenge first.",
+      "explanation": "Choose one claim from this lecture and name an observation or source that would help you evaluate it. For Week 2, install R, RStudio and Quarto and use the course reading and setup links. Bring one question about how a quantitative result can support an anthropological claim.",
+      "keywords": "Reproducibility and judgment",
+      "artwork": "week01-assets/slide-24.svg",
+      "thumb": "week01-assets/slide-24-thumb.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Course orientation",
+      "start": 1
+    },
+    {
+      "title": "Counts and interpretation",
+      "start": 11
+    },
+    {
+      "title": "Evidence and uncertainty",
+      "start": 13
+    },
+    {
+      "title": "Reproducibility and judgment",
+      "start": 18
+    }
+  ],
+  "slideCount": 24,
+  "version": "Week 1 final review",
+  "pdf": "week01-assets/week01-visual-master.pdf"
+}
