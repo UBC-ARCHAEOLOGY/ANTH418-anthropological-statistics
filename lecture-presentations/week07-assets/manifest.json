@@ -1,0 +1,421 @@
+{
+  "number": 7,
+  "title": "Probability, Sampling, and Sampling Distributions",
+  "slideCount": 26,
+  "slides": [
+    {
+      "id": "week07-inference",
+      "aliases": [
+        "slide-01"
+      ],
+      "number": 1,
+      "title": "What can these observations represent?",
+      "alt": "What can these observations represent?. What can these observations represent? Name the target, who enters the frame, and who can be selected. Distinguish random variation from systematic distortion.",
+      "explanation": "Start with an archaeological question whose whole target cannot be observed. Ask what frame could support the question and which cases could never enter the sample. Random variation and systematic distortion both matter.",
+      "code": "",
+      "keywords": " Opening; Objectives II–III",
+      "expanded": false,
+      "artwork": "week07-assets/slide-01.svg",
+      "thumb": "week07-assets/slide-01-thumb.png"
+    },
+    {
+      "id": "week07-frequency",
+      "aliases": [
+        "slide-02"
+      ],
+      "number": 2,
+      "title": "Long runs stabilize relative frequency",
+      "alt": "Running proportion of heads for 500 constructed tosses, with 0.5 fixed as the model reference.",
+      "explanation": "Read the artwork: Does a model probability of 0.5 force each short run to be balanced?\n\nRead one fair-coin sequence against the fixed model probability 0.5. A finite run can overshoot or undershoot; a larger number of independent trials tends to reduce fluctuation of the proportion. Randomness does not force exactly five heads in ten flips. This is long-run stabilization of a proportion, distinct from the CLT's distributional result.",
+      "code": "",
+      "keywords": "W07-Relative-Frequency §1 I.1; Practice 1",
+      "expanded": false,
+      "artwork": "week07-assets/slide-02.svg",
+      "thumb": "week07-assets/slide-02-thumb.png"
+    },
+    {
+      "id": "week07-parameter",
+      "aliases": [
+        "slide-03"
+      ],
+      "number": 3,
+      "title": "A fixed parameter and a varying statistic",
+      "alt": "Count dot plots align eight frame observations above a subset of three, each with its own dashed mean.",
+      "explanation": "Read the artwork: Which measurements determine the sample statistic?\n\nIn this constructed frame of eight counts the frame mean is 9. A sample mean is calculated on the chosen subset and varies across samples. Distinguish N and n, μ and x̄, σ and s, and population and sample proportions P and p. A parameter is fixed for its defined target even when it is unknown.",
+      "code": "",
+      "keywords": "W07-Parameter §2 II.2; Practice 2",
+      "expanded": false,
+      "artwork": "week07-assets/slide-03.svg",
+      "thumb": "week07-assets/slide-03-thumb.png"
+    },
+    {
+      "id": "week07-frame",
+      "aliases": [
+        "slide-04"
+      ],
+      "number": 4,
+      "title": "Draw the boundary before drawing a sample",
+      "alt": "A three-stage selection diagram reduces a 12-unit target to an eight-unit frame and then three selected units.",
+      "explanation": "Read the artwork: Where do the four open symbols go?\n\nTarget is the group named by the question; frame is the operational list, registry, collection or grid. Units outside the frame have no selection probability under a design on that frame. Check omissions, duplicates, eligibility and measurement before treating an accessible list as a target.",
+      "code": "",
+      "keywords": "W07-Frame §3 III.3; XII.13",
+      "expanded": false,
+      "artwork": "week07-assets/slide-04.svg",
+      "thumb": "week07-assets/slide-04-thumb.png"
+    },
+    {
+      "id": "week07-probability-designs",
+      "aliases": [
+        "slide-05"
+      ],
+      "number": 5,
+      "title": "Four designs select different units",
+      "alt": "Four panels show possible selections from the same 16 ordered units, with systematic, simple random, stratified and cluster patterns.",
+      "explanation": "Read the artwork: Which design chooses an entire group and which chooses from every group?\n\nSRS samples units with equal inclusion probabilities; systematic sampling starts at random then takes every kth ordered unit and can be sensitive to periodicity; stratified sampling takes some units within each stratum; cluster sampling selects groups and then observes all or some units in chosen groups. PPS selects with probability proportional to a specified size measure, not always equal to final unit probabilities. Track stages and use design weights and variance methods as appropriate.",
+      "code": "",
+      "keywords": "W07-Designs §4 Probability III.3; IV.4; Practice 3",
+      "expanded": false,
+      "artwork": "week07-assets/slide-05.svg",
+      "thumb": "week07-assets/slide-05-thumb.png"
+    },
+    {
+      "id": "week07-nonprobability",
+      "aliases": [
+        "slide-06"
+      ],
+      "number": 6,
+      "title": "Choose recruitment to match the research aim",
+      "alt": "Choose recruitment to match the research aim. Purposive recruitment · depth or expert knowledge. Quota or theoretical sampling · deliberately selected cases. Convenience · pilots; snowball or RDS · recruited through networks. What does the recruitment design let us claim about the target?",
+      "explanation": "Convenience can support a pilot, purposive interviews can recruit expertise, quotas set group targets without guaranteeing random recruitment within them, and theoretical sampling can follow emerging concepts. Snowball recruits through networks; RDS adds specialized assumptions and weighting. Without known design-based inclusion probabilities, ordinary SRS error formulas do not establish population precision.",
+      "code": "",
+      "keywords": " §4 Nonprobability IV.4; Practice 3",
+      "expanded": false,
+      "artwork": "week07-assets/slide-06.svg",
+      "thumb": "week07-assets/slide-06-thumb.png"
+    },
+    {
+      "id": "week07-replacement",
+      "aliases": [
+        "slide-07"
+      ],
+      "number": 7,
+      "title": "When can a selected record re-enter?",
+      "alt": "Table tracks eligibility through two draws under two replacement rules.",
+      "explanation": "Read the artwork: Can B appear twice in one two-draw sample?\n\nWith replacement a case can appear twice within a draw. Without replacement it cannot. For either design reset the frame between independent repetitions; a case can reappear across samples. Distinguish repeat simulations from asking archaeologists to recover the same item repeatedly.",
+      "code": "",
+      "keywords": "W07-Replacement §5 III.3; VI.7",
+      "expanded": false,
+      "artwork": "week07-assets/slide-07.svg",
+      "thumb": "week07-assets/slide-07-thumb.png"
+    },
+    {
+      "id": "week07-repeat-means",
+      "aliases": [
+        "slide-08"
+      ],
+      "number": 8,
+      "title": "One mean from each draw",
+      "alt": "One frame yields two equally sized draws with means 7.33 and 10.00.",
+      "explanation": "Read the artwork: Why do two replicates with the same n give different means?\n\nDraw two samples of size three from one constructed frame. Get different means because the selected units changed; the frame did not. Plot one mark for each replicate mean, then repeat. An exhaustive sampling distribution weights possible samples by their design probabilities; simulated histograms approximate it.",
+      "code": "",
+      "keywords": "W07-Repeat §§6–7 V.5; VI.7",
+      "expanded": false,
+      "artwork": "week07-assets/slide-08.svg",
+      "thumb": "week07-assets/slide-08-thumb.png"
+    },
+    {
+      "id": "week07-observed-vs-means",
+      "aliases": [
+        "slide-09"
+      ],
+      "number": 9,
+      "title": "Raw age and sample mean are different measurements",
+      "alt": "Two histograms distinguish 984 original conventional lab ages from replicated sample means of 25 ages each.",
+      "explanation": "Read the artwork: Which y-axis counts dates and which counts replicates?\n\nLeft: each count is a recorded conventional BP age. Right: each count is a replicate mean of 25 selected ages. The y-axis units and x-axis estimands are labelled separately. More replicates stabilize our numerical approximation; larger n changes the estimator's precision.",
+      "code": "",
+      "keywords": "W07-Observed-vs-Sampling §7 XIV.15; XIX.20",
+      "expanded": false,
+      "artwork": "week07-assets/slide-09.svg",
+      "thumb": "week07-assets/slide-09-thumb.png"
+    },
+    {
+      "id": "week07-se",
+      "aliases": [
+        "slide-10"
+      ],
+      "number": 10,
+      "title": "SD and SE measure spread at different levels",
+      "alt": "SD and SE measure spread at different levels. SD · spread among individual observations. SE · spread of a statistic across repeated samples. Independent draws: SE of the mean = σ / √n. Four times n halves the independent-draw SE.",
+      "explanation": "Individual SD summarizes measurements. SE is SD of the statistic across repetitions. With independent equal-probability draws, SE of a mean is σ/√n, estimated with s/√n when σ is unknown. Four times n halves that reference SE; doubling multiplies it by 1/√2. A sample estimate of SE has its own uncertainty.",
+      "code": "",
+      "keywords": " §8 VII.8; VIII.9",
+      "expanded": false,
+      "artwork": "week07-assets/slide-10.svg",
+      "thumb": "week07-assets/slide-10-thumb.png"
+    },
+    {
+      "id": "week07-fpc",
+      "aliases": [
+        "slide-11"
+      ],
+      "number": 11,
+      "title": "Why a finite frame changes the standard error",
+      "alt": "Why a finite frame changes the standard error. Without replacement from a fixed frame, use S based on N − 1. SE of the mean = S × √((1 − n/N) / n). At n = N the frame mean has zero sampling SE. A complete frame can still omit part of the intended target.",
+      "explanation": "With S² defined using N−1 in a fixed frame and SRS without replacement, SE is S√((1−n/N)/n). Equivalently use population σ defined with N and multiply σ/√n by √((N−n)/(N−1)). Show that a census has zero sampling SE for its own frame mean. Nonzero selection, coverage and measurement errors can remain.",
+      "code": "",
+      "keywords": " §8 VII.8; VIII.9",
+      "expanded": false,
+      "artwork": "week07-assets/slide-11.svg",
+      "thumb": "week07-assets/slide-11-thumb.png"
+    },
+    {
+      "id": "week07-size",
+      "aliases": [
+        "slide-12"
+      ],
+      "number": 12,
+      "title": "Experiment 1: fixed frame, larger n",
+      "alt": "Two repeated-sampling histograms use common bins and coordinates; n=25 and n=100 have the same eligible frame and 4,000 draws per panel.",
+      "explanation": "Read the artwork: Which n gives the narrower distribution around the same frame mean?\n\n4,000 independent replicates per panel, without replacement within each draw, from the same 984 rows. Compare n=25 and 100 on identical bins and coordinates. The two centers still target 2,316.00 BP; narrower means reflect precision. Explain the finite-frame correction using the checked theoretical and empirical SEs.\n\nFor the plotted Python replicates, empirical SE is 464.96 BP at n=25 and 220.86 BP at n=100. Clean-session R produced 469.79 and 224.02 BP, using a different RNG stream. Theory gives 468.36 and 224.84 BP respectively. Common histogram breaks run 800 to 4,800 BP in steps of 100.",
+      "code": "",
+      "keywords": "W07-Sample-Size §§8,11,15 VIII.9; XV.16",
+      "expanded": false,
+      "artwork": "week07-assets/slide-12.svg",
+      "thumb": "week07-assets/slide-12-thumb.png"
+    },
+    {
+      "id": "week07-clt",
+      "aliases": [
+        "slide-13"
+      ],
+      "number": 13,
+      "title": "The distribution of standardized means changes shape",
+      "alt": "Three fixed-scale density histograms of standardized means for independent exponential draws at n=1, 4 and 25, with a standard-normal reference.",
+      "explanation": "Read the artwork: Which standardized distribution most closely follows the dashed curve?\n\nUse independent exponential draws as a separate constructed experiment. Across n=1,4,25 plot standardized means relative to a common normal curve. For iid draws with finite positive variance, the standardized mean approaches N(0,1). The original distribution remains skewed; convergence rates vary and 30 is no guarantee. Dependence and infinite variance require separate results and assumptions.",
+      "code": "set.seed(418072, kind = \"Mersenne-Twister\", sample.kind = \"Rejection\")\ncoin <- rbinom(500, size = 1, prob = 0.5)\nplot(cumsum(coin)/seq_along(coin), type = \"l\", ylim = c(0,1),\n     xlab = \"Toss number\", ylab = \"Running proportion heads\")\nabline(h = .5, lty = 2)\n\nset.seed(418071, kind = \"Mersenne-Twister\")\nns <- c(1,4,25)\nz <- lapply(ns, function(n)\n  sqrt(n) * (rowMeans(matrix(rexp(6000L*n), nrow = 6000L, byrow = TRUE)) - 1))\nclt_edges <- seq(-4, 12, by = .25)\nstopifnot(all(unlist(z) >= min(clt_edges)), all(unlist(z) <= max(clt_edges)))\nop <- par(mfrow = c(1,3))\nfor (i in seq_along(ns)) {\n  hist(z[[i]], breaks = clt_edges, right = FALSE, freq = FALSE,\n       xlim = c(-4, 12), ylim = c(0, 1.1), col = \"#087777\",\n       xlab = \"Standardized mean\", main = paste(\"n =\", ns[i]))\n  curve(dnorm, add = TRUE, lty = 2, lwd = 2, col = \"#a35024\")\n}\npar(op)\n",
+      "keywords": "W07-CLT §9 IX.10; Practice 7",
+      "expanded": false,
+      "artwork": "week07-assets/slide-13.svg",
+      "thumb": "week07-assets/slide-13-thumb.png"
+    },
+    {
+      "id": "week07-bias",
+      "aliases": [
+        "slide-14"
+      ],
+      "number": 14,
+      "title": "A small SE can surround the wrong target",
+      "alt": "Two illustrative continuous sampling distributions vary around the same dashed reference; the narrower one is systematically shifted.",
+      "explanation": "Read the artwork: Can the tighter distribution still miss the target?\n\nCompare uncertainty about repeated draws and systematic shift relative to the intended target. Undercoverage, selection, nonresponse and measurement mechanisms differ. The Literary Digest case illustrates that a huge achieved sample can still mislead through coverage and response, rather than giving a general ranking of surveys by size alone.",
+      "code": "",
+      "keywords": "W07-Bias §§10–11 V.5–6; X.11",
+      "expanded": false,
+      "artwork": "week07-assets/slide-14.svg",
+      "thumb": "week07-assets/slide-14-thumb.png"
+    },
+    {
+      "id": "week07-west-frame",
+      "aliases": [
+        "slide-15"
+      ],
+      "number": 15,
+      "title": "Experiment 2: fixed n, two eligible frames",
+      "alt": "Matched histograms compare full and western no-replacement samples of 100. The full-frame line is shared; the western frame adds its own center.",
+      "explanation": "Read the artwork: Which frame moves the center when the sample size stays at 100?\n\nCompare 4,000 replicates of n=100 from the full frame and from the 403 rows with longitude below −119°. Use 2,316.00 BP as the common dashed reference and label the western mean 2,810.34 BP separately. Randomness within the western list is compatible with a systematic shift when the target is the full file. The cutoff is an illustration, not an archaeological boundary.\n\nThe western frame has N=403 and mean 2,810.34 BP. Its theoretical SE is 207.79 BP; Python and R empirical SEs are 207.08 and 208.34 BP, respectively. The 494.34 BP difference in frame means is a difference between two lists of observed determinations.",
+      "code": "",
+      "keywords": "W07-Frame-Shift §§10–11,15 X.11; XVI.17",
+      "expanded": false,
+      "artwork": "week07-assets/slide-15.svg",
+      "thumb": "week07-assets/slide-15-thumb.png"
+    },
+    {
+      "id": "week07-date-pipeline",
+      "aliases": [
+        "slide-16"
+      ],
+      "number": 16,
+      "title": "A radiocarbon row has passed through several filters",
+      "alt": "Four labelled stages narrow evidence from traces of an event to eligible database rows.",
+      "explanation": "Read the artwork: At which stages can a past event fail to enter the data?\n\nTrace human activity through datable material, preservation, discovery, selection, laboratory measurement, documentation and data compilation. Taphonomy, access, funding and research history affect each stage. One record is a determination. Repeats, old wood, reservoir effects, material choice and reporting complicate interpretation as a demographic proxy.",
+      "code": "",
+      "keywords": "W07-Date-Pipeline §12 XVIII.19; Practice 15",
+      "expanded": false,
+      "artwork": "week07-assets/slide-16.svg",
+      "thumb": "week07-assets/slide-16-thumb.png"
+    },
+    {
+      "id": "week07-three-distributions",
+      "aliases": [
+        "slide-17"
+      ],
+      "number": 17,
+      "title": "Conventional ages, calibrated time and replicate means differ",
+      "alt": "Conventional ages, calibrated time and replicate means differ. Conventional age · laboratory scale in BP, conventionally before 1950. Calibrated age · calendar-time distribution under a curve and assumptions. Replicate mean · one estimate per draw on the conventional age scale.",
+      "explanation": "A conventional age in BP is a lab-age measure relative to 1950 by convention, reported with measurement error. Calibration relates measurement to a calendar-age distribution using a curve and assumptions. A summed probability distribution aggregates calibrated distributions and has its own sampling and modeling concerns. Neither a raw age histogram nor a calibrated chronology is a histogram of replicate means.",
+      "code": "",
+      "keywords": " §§7,12–13 XVIII–XIX",
+      "expanded": false,
+      "artwork": "week07-assets/slide-17.svg",
+      "thumb": "week07-assets/slide-17-thumb.png"
+    },
+    {
+      "id": "week07-global-audit",
+      "aliases": [
+        "slide-18"
+      ],
+      "number": 18,
+      "title": "Bird’s global compilation is larger than the teaching file",
+      "alt": "Seven horizontal bars summarize reported clean dates by continent from Bird Table 4.",
+      "explanation": "Read the artwork: Which two regions account for most cleaned dates?\n\nAfter automated cleaning, Table 4 reports 180,070 dates and 47,313 dated sites; 142,327 dates are in Europe and North America (79.0%). The counts describe recorded evidence. Show how age, error, material, context, lab ID, coordinates and method enter harmonization and quality screening when fields are available.",
+      "code": "",
+      "keywords": "W07-Global §13 XI–XIII; XVII.18",
+      "expanded": false,
+      "artwork": "week07-assets/slide-18.svg",
+      "thumb": "week07-assets/slide-18-thumb.png"
+    },
+    {
+      "id": "week07-risk-surface",
+      "aliases": [
+        "slide-19"
+      ],
+      "number": 19,
+      "title": "Compare the density of dates to the density of recorded sites",
+      "alt": "Constructed site examples compare an unweighted recorded-site input and a date-weighted input; not a computed kernel density surface.",
+      "explanation": "Read the artwork: Which sites matter more once dates determine the weight?\n\nExplain a conceptual analogue to Bird's regional risk surfaces: compare an unweighted site density to one weighted by dates per site. Same smoothing and normalization support a relative comparison. The site layer is already conditioned on recording. Regions with sparse support require care. The constructed diagram does not reproduce their geographic maps.",
+      "code": "",
+      "keywords": "W07-Risk §13 XVII.18; XVIII.19",
+      "expanded": false,
+      "artwork": "week07-assets/slide-19.svg",
+      "thumb": "week07-assets/slide-19-thumb.png"
+    },
+    {
+      "id": "week07-audit-teaching-frame",
+      "aliases": [
+        "slide-20"
+      ],
+      "number": 20,
+      "title": "Audit the 984 conventional ages before simulating",
+      "alt": "Audit the 984 conventional ages before simulating. 984 determinations from a frozen regional teaching file. Read age and error, coordinates, material, lab ID and site metadata. Rows from the same site are distinct dating records. The file mean describes conventional BP ages in this frame.",
+      "explanation": "The frozen regional case study applies coordinate limits and excludes shell. Inspect age, error, longitude, latitude, material, lab ID, method and site labels. There are no missing ages or coordinates in this frozen file and some method or site metadata are missing. Different rows can come from the same site; row-level sampling is not a model of archaeological independence.",
+      "code": "path <- \"assignments/assignment04_p3k14c_sampling/data/p3k14c_sampling.csv\"\ndates <- read.csv(path, na.strings = c(\"\", \"NA\"))\nneeded <- c(\"lab_id\",\"age\",\"error\",\"material\",\"method\",\"longitude\",\"latitude\",\n            \"site_id\",\"site_name\",\"source\")\nstopifnot(all(needed %in% names(dates)),\n          is.numeric(dates$age), is.numeric(dates$longitude),\n          all(is.finite(dates$age)), all(is.finite(dates$longitude)),\n          all(is.finite(dates$latitude)), all(is.finite(dates$error)))\nprint(colSums(is.na(dates[needed])))\nfull <- dates$age\nwestern_rows <- dates$longitude < -119\nwest <- dates$age[western_rows]\nassignment_east_n <- sum(dates$longitude > -118)\nprint(data.frame(frame = c(\"Full\", \"Western\"),\n                 rows = c(length(full), length(west)),\n                 mean_BP = c(mean(full), mean(west)),\n                 frame_SD_N_minus_1 = c(sd(full), sd(west))))\n",
+      "keywords": " §§13,15 XI.12; XII.13; XIII.14",
+      "expanded": false,
+      "artwork": "week07-assets/slide-20.svg",
+      "thumb": "week07-assets/slide-20-thumb.png"
+    },
+    {
+      "id": "week07-readings",
+      "aliases": [
+        "slide-21"
+      ],
+      "number": 21,
+      "title": "Use the reading that answers the question",
+      "alt": "Use the reading that answers the question. Required · Cumming and Calin-Jageman Ch. 4; Bird et al. (2022). Designs · Bernard 2018 Chs. 5–7; later extracts supplement. Simulation · Thulin Ch. 7.",
+      "explanation": "Use Cumming and Calin-Jageman for repeated means, SE and CLT and Bird for the database and coverage evidence. Bernard 2018 Chs. 5–7 covers design and selection; the later excerpts supplement it. Use Thulin for random-number generation and reproducibility. Readings guide the rationale as well as the code.",
+      "code": "",
+      "keywords": " §14 XX.21",
+      "expanded": false,
+      "artwork": "week07-assets/slide-21.svg",
+      "thumb": "week07-assets/slide-21-thumb.png"
+    },
+    {
+      "id": "week07-assignment",
+      "aliases": [
+        "slide-22"
+      ],
+      "number": 22,
+      "title": "Reproduce the two comparisons and label each design",
+      "alt": "Reproduce the two comparisons and label each design. Save the frame rule, n, replacement mode, replicate count and seed. Lecture: 4,000 repetitions, without replacement; western cutoff < −119°. Assignment 4: 1,000 repetitions, with replacement; eastern cutoff > −118°. Report the two designs separately.",
+      "explanation": "Save frame rule, n, replacement setting, replicate count, seed, estimator and bin edges. The lecture's western/no-replacement design illustrates two controlled comparisons. Assignment 4 uses its own eastern restriction longitude > −118°, replacement and 1,000 replicates; follow that file when submitting. Never treat a classroom regional mean as calendar chronology.",
+      "code": "path <- \"assignments/assignment04_p3k14c_sampling/data/p3k14c_sampling.csv\"\ndates <- read.csv(path, na.strings = c(\"\", \"NA\"))\nneeded <- c(\"lab_id\",\"age\",\"error\",\"material\",\"method\",\"longitude\",\"latitude\",\n            \"site_id\",\"site_name\",\"source\")\nstopifnot(all(needed %in% names(dates)),\n          is.numeric(dates$age), is.numeric(dates$longitude),\n          all(is.finite(dates$age)), all(is.finite(dates$longitude)),\n          all(is.finite(dates$latitude)), all(is.finite(dates$error)))\nprint(colSums(is.na(dates[needed])))\nfull <- dates$age\nwestern_rows <- dates$longitude < -119\nwest <- dates$age[western_rows]\nassignment_east_n <- sum(dates$longitude > -118)\nprint(data.frame(frame = c(\"Full\", \"Western\"),\n                 rows = c(length(full), length(west)),\n                 mean_BP = c(mean(full), mean(west)),\n                 frame_SD_N_minus_1 = c(sd(full), sd(west))))\n\nset.seed(41807, kind = \"Mersenne-Twister\", normal.kind = \"Inversion\",\n         sample.kind = \"Rejection\")\nB <- 4000L\nsimulate_means <- function(values, n, reps = B) {\n  stopifnot(n <= length(values))\n  replicate(reps, mean(values[sample.int(length(values), n, replace = FALSE)]))\n}\nsrs_se <- function(values, n) {\n  sd(values) * sqrt((1 - n / length(values)) / n)\n}\nfull25 <- simulate_means(full, 25)\nfull100 <- simulate_means(full, 100)\nwest100 <- simulate_means(west, 100)\n\nsummarize_run <- function(means, frame, n) {\n  c(N = length(frame), n = n, reps = length(means), frame_mean = mean(frame),\n    mean_of_means = mean(means), individual_SD = sd(frame),\n    empirical_SE = sd(means), theoretical_SE = srs_se(frame, n))\n}\nresults <- rbind(full_25 = summarize_run(full25, full, 25),\n                 full_100 = summarize_run(full100, full, 100),\n                 west_100 = summarize_run(west100, west, 100))\nprint(round(results, 4))\n\nedges <- seq(800, 4800, by = 100)\nstopifnot(all(c(full25, full100, west100) >= min(edges)),\n          all(c(full25, full100, west100) <= max(edges)))\nbin <- function(y) hist(y, breaks = edges, right = FALSE, fuzz = 0, plot = FALSE)\nh25 <- bin(full25)\nh100 <- bin(full100)\nhwest <- bin(west100)\nplot_means <- function(h, ymax, title, western = FALSE) {\n  plot(h, freq = TRUE, ylim = c(0, ymax), xlim = range(edges), col = \"#087777\",\n       border = \"#faf8f2\", xlab = \"Sample mean (conventional BP)\", ylab = \"Replicates\",\n       main = title)\n  abline(v = mean(full), lty = 2, lwd = 2)\n  if (western) abline(v = mean(west), lwd = 2, col = \"#a35024\")\n  legend(\"topright\", bty = \"n\", cex = .72,\n         legend = if (western) c(\"Full: 2316.00 BP\", \"West: 2810.34 BP\") else \"Full: 2316.00 BP\",\n         col = if (western) c(\"black\",\"#a35024\") else \"black\",\n         lty = if (western) c(2,1) else 2)\n}\nop <- par(mfrow = c(1,2))\nlimit1 <- 1.10 * max(h25$counts, h100$counts)\nplot_means(h25, limit1, \"Full frame, n = 25\")\nplot_means(h100, limit1, \"Full frame, n = 100\")\nlimit2 <- 1.10 * max(h100$counts, hwest$counts)\nplot_means(h100, limit2, \"Full frame, n = 100\")\nplot_means(hwest, limit2, \"Western frame, n = 100\", western = TRUE)\npar(op)\n",
+      "keywords": " §15 XX.21; XXI.22",
+      "expanded": false,
+      "artwork": "week07-assets/slide-22.svg",
+      "thumb": "week07-assets/slide-22-thumb.png"
+    },
+    {
+      "id": "week07-debug",
+      "aliases": [
+        "slide-23"
+      ],
+      "number": 23,
+      "title": "Audit the scope of each claim",
+      "alt": "Audit the scope of each claim. Raw ages and repeated means are different plotted units. Size changes precision; a frame mismatch can move the center. Neither n = 30 nor random selection repairs a coverage gap. Date records reflect recovery, dating and reporting processes.",
+      "explanation": "Different samples need not match; a statistic need not equal a parameter; raw age and repeated means have different marks. SD and SE differ. Quadrupling independent n is the half-SE rule. An n of 30 does not normalize raw data or fix a biased frame. Randomness works within the frame; recorded dates do not census prehistoric populations.",
+      "code": "",
+      "keywords": " §16 XXII.23",
+      "expanded": false,
+      "artwork": "week07-assets/slide-23.svg",
+      "thumb": "week07-assets/slide-23-thumb.png"
+    },
+    {
+      "id": "week07-practice",
+      "aliases": [
+        "slide-24"
+      ],
+      "number": 24,
+      "title": "Check the reasoning before revealing the answers",
+      "alt": "Check the reasoning before revealing the answers. A. Name target, frame, sample, parameter and statistic. B. Compare recruitment designs and replacement rules. C. Compute two means and identify the plotted unit. D. Compare the two no-replacement SEs. E. Explain what approaches a normal shape. F. Hold n fixed and compare the frame means. G. Interpret the three kinds of dating distribution.",
+      "explanation": "Work through the complete prompts on this page. Have students write a design or denominator alongside their result. Do not display the next page until they have committed to a response.\n\nA. A question targets 12 planned survey units, but only 8 are accessible and their recorded counts are 2, 4, 6, 8, 10, 12, 14, 16. Three accessible counts, 2, 8, 12, are drawn by simple random sampling without replacement. Identify the target, frame and sample. Compute the frame parameter and sample statistic for the mean; can you compute the 12-unit target mean?\n\nB. The same eight counts are ordered in two groups of four: (2,4,6,8) and (10,12,14,16). Design a probability sample of four that selects two randomly within each group. Name a nonprobability alternative for interviewing knowledgeable informants and explain why the SRS margin of error does not transfer. If you instead draw three cases with replacement, can a row appear twice within a draw? Under either regime, can it reappear in a later independent sample?\n\nC. The same frame is reset between two draws of size 3. Sample 1 is (2,8,12) and sample 2 is (6,10,14). Compute the two means. In a histogram of 4,000 means from such repetitions, does each counted value stand for an observation or a mean? Contrast the SD of the eight raw counts with the empirical SE of the mean.\n\nD. The full teaching frame has N=984, mean 2,316.00 BP and frame SD S=2,372.12 BP with denominator N−1. Compare n=25 and n=100 with 4,000 SRS replicates each, no replacement within a sample. Use SE = S√((1−n/N)/n); predict both theoretical SEs and which histogram is narrower on common axes. What would the SE ratio be if draws were independent with replacement? Does either design alter the full-frame mean?\n\nE. Draw n=1, 4 and 25 independent exponential observations (population mean=1, variance=1) per replicate. In each case standardize the replicate mean as √n(x̄−1). What converges toward normality as n increases, under what assumptions? Does n=30 guarantee normality or change the raw distribution?\n\nF. Hold n=100 and 4,000 repetitions per frame fixed, no replacement within either draw. The full frame has 984 ages with mean 2,316.00 BP, and the longitude < −119° frame has 403 ages with mean 2,810.34 BP. Which center should each histogram approach, and by how many BP do the two frame means differ? Would more western observations recover the full-file mean? Explain sampling variability versus frame bias, specifying the intended target.\n\nG. Bird’s global compilation reports 180,070 scrubbed dates; the regional course CSV contains 984 determinations. A chart shows a high count at some conventional BP age. List two stages affecting whether a past event yields a row. Explain why a conventional age histogram, a calibrated calendar-time summary, and the sample-mean distribution answer different questions. What additional evidence would you want before interpreting the raw peak as greater human activity?",
+      "code": "",
+      "keywords": " §§16–17 XXI.22; XXII.23",
+      "expanded": true,
+      "artwork": "week07-assets/slide-24.svg",
+      "thumb": "week07-assets/slide-24-thumb.png"
+    },
+    {
+      "id": "week07-reveal",
+      "aliases": [
+        "slide-25"
+      ],
+      "number": 25,
+      "title": "Explain the design behind each answer",
+      "alt": "Explain the design behind each answer. A. Frame mean 9; sample mean 7.33. B. Two random units per stratum; expert recruitment is purposive. C. Means 7.33 and 10.00; one plotted mean per replicate. D. Theoretical SEs 468.36 and 224.84 BP. E. Standardized replicate means approach normality. F. The western frame mean is 494.34 BP higher. G. Date production, selection and reporting shape the record.",
+      "explanation": "Reveal the answers after predictions. Ask students to justify a claim by naming what is held constant, what changes and what still cannot be inferred.\n\nA. Target: 12 planned units. Frame: the eight accessible units. Sample: three drawn units. Frame mean is 72/8 = 9; sample mean is 22/3 ≈ 7.33. The four unavailable counts are needed to compute the target mean exactly.\n\nB. This is stratified random sampling with two per group, equal allocation here because both groups have four units. Purposive expert recruitment is a nonprobability alternative for depth; it lacks the known probability mechanism required for design-based SRS error measures. A row can repeat within a draw only with replacement, and can recur across distinct replicates in either regime.\n\nC. Means are 7.33 and 10.00. Each count in the histogram of means represents one estimate from a complete replicate. Individual SD measures variation among the eight observations; empirical SE is the SD of the 4,000 simulated means.\n\nD. The no-replacement theoretical SEs are about 468.36 and 224.84 BP; n=100 is narrower. The ratio n=100 to n=25 is about 0.480, compared with 0.5 for independent draws with replacement. The mean parameter remains 2,316.00 BP.\n\nE. The distribution of standardized replicate means approaches standard normal for iid observations with finite positive variance in this illustration. The raw exponential distribution stays skewed. There is no universal cutoff n=30, and dependence or infinite variance can change the result.\n\nF. Full draws center on 2,316.00 BP; western draws center on 2,810.34 BP. The difference is 494.34 BP. Random variation remains in each distribution. For a full-file target the western restriction is a systematic frame mismatch. More western observations can improve precision for the western mean; they do not fix the gap.\n\nG. Preservation and decisions about excavation, dating or reporting can all shape inclusion. A conventional age histogram counts lab ages on a radiocarbon scale. Calibrated summaries relate measurements to calendar time under a curve and assumptions. A sampling distribution concerns the variation of a statistic under repeated draws. To interpret past activity, examine materials and contexts, dating uncertainty and research intensity, and compare with independent evidence.",
+      "code": "",
+      "keywords": " §§16–17 XXI.22; XXII.23",
+      "expanded": true,
+      "artwork": "week07-assets/slide-25.svg",
+      "thumb": "week07-assets/slide-25-thumb.png"
+    },
+    {
+      "id": "week07-exit",
+      "aliases": [
+        "slide-26"
+      ],
+      "number": 26,
+      "title": "Move from the target to a defensible claim",
+      "alt": "Move from the target to a defensible claim. Target → frame → sample → statistic → repeated samples. Read the sampling distribution and its SE. State the precision result, coverage limit and defensible claim.",
+      "explanation": "Trace target → frame → sample → statistic → repeated samples → distribution → SE → inference. State one precision result, one coverage limit, and one piece of additional evidence that could change your historical interpretation.",
+      "code": "",
+      "keywords": " §18 XXIII; Final challenge",
+      "expanded": false,
+      "artwork": "week07-assets/slide-26.svg",
+      "thumb": "week07-assets/slide-26-thumb.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Target and design",
+      "start": 1
+    },
+    {
+      "title": "Sampling distributions",
+      "start": 8
+    },
+    {
+      "title": "Precision and frame",
+      "start": 12
+    },
+    {
+      "title": "Radiocarbon evidence",
+      "start": 16
+    },
+    {
+      "title": "Practice and feedback",
+      "start": 24
+    }
+  ],
+  "pdf": "week07-assets/week07-visual-master.pdf",
+  "pdfFilename": "ANTH418_Week07.pdf"
+}
