@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #fbf9f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 187.82208 358.57728 
+L 378.59328 358.57728 
+L 378.59328 169.46496 
+L 187.82208 169.46496 
+z
+" clip-path="url(#p1fdf61a493)" style="fill: #e0f1eb; stroke: #007e79; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 399.79008 358.57728 
+L 590.56128 358.57728 
+L 590.56128 169.46496 
+L 399.79008 169.46496 
+z
+" clip-path="url(#p1fdf61a493)" style="fill: #e0f1eb; stroke: #007e79; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 611.75808 358.57728 
+L 802.52928 358.57728 
+L 802.52928 169.46496 
+L 611.75808 169.46496 
+z
+" clip-path="url(#p1fdf61a493)" style="fill: #e0f1eb; stroke: #007e79; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #172d3e; font: 700 14px 'DejaVu Sans'; text-anchor: start" x="202.447872" y="207.8784" transform="rotate(-0 202.447872 207.8784)">Record</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #172d3e; font: 13px 'DejaVu Sans'" transform="translate(202.447872 255.997521)">One artifact ID</text>
+    <text style="fill: #172d3e; font: 13px 'DejaVu Sans'" transform="translate(202.447872 273.518067)">Layer: BARF</text>
+    <text style="fill: #172d3e; font: 13px 'DejaVu Sans'" transform="translate(202.447872 291.038614)">Material: fine chert</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #172d3e; font: 700 14px 'DejaVu Sans'; text-anchor: start" x="414.415872" y="207.8784" transform="rotate(-0 414.415872 207.8784)">Cross-classify</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #172d3e; font: 13px 'DejaVu Sans'" transform="translate(414.415872 264.757794)">BARF row</text>
+    <text style="fill: #172d3e; font: 13px 'DejaVu Sans'" transform="translate(414.415872 282.278341)">Fine chert column</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 384.834951 264.02112 
+Q 390.039241 264.02112 393.231071 264.02112 
+" style="fill: none; stroke: #172d3e; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 388.031071 261.42112 
+L 393.231071 264.02112 
+L 388.031071 266.62112 
+" style="fill: none; stroke: #172d3e; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="fill: #172d3e; font: 700 14px 'DejaVu Sans'; text-anchor: start" x="626.383872" y="207.8784" transform="rotate(-0 626.383872 207.8784)">Increment one cell</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #172d3e; font: 13px 'DejaVu Sans'" transform="translate(626.383872 264.757794)">BARF × fine chert: +1</text>
+    <text style="fill: #172d3e; font: 13px 'DejaVu Sans'" transform="translate(626.383872 282.278341)">Final cell total: 201</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 596.802951 264.02112 
+Q 602.007241 264.02112 605.199071 264.02112 
+" style="fill: none; stroke: #172d3e; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 599.999071 261.42112 
+L 605.199071 264.02112 
+L 599.999071 266.62112 
+" style="fill: none; stroke: #172d3e; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="fill: #172d3e; font: 700 25px 'DejaVu Sans'; text-anchor: start" x="64.512" y="41.472" transform="rotate(-0 64.512 41.472)">From one flake to one cell</text>
+  </g>
+  <g id="text_8">
+   <text style="fill: #172d3e; font: 14px 'DejaVu Sans'; text-anchor: start" x="64.512" y="77.76" transform="rotate(-0 64.512 77.76)">Unit of analysis · one recorded flake</text>
+  </g>
+  <g id="text_9">
+   <text style="fill: #172d3e; font: 700 13px 'DejaVu Sans'; text-anchor: start" x="64.512" y="489.888" transform="rotate(-0 64.512 489.888)">Which cell does this flake increment?</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1fdf61a493">
+   <rect x="175.104" y="119.232" width="635.904" height="295.488"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -12,7 +12,7 @@ title: Lecture Presentations
 - [Week 8 — Confidence Intervals and Hypothesis Testing](week08.qmd)
 - [Week 9 — Comparing Two Groups: t-tests](week09.qmd)
 - Week 10 — Midterm Break · Midterm break
-- Week 11 — Chi-Square and Tests of Proportions · Pending review
+- [Week 11 — Chi-Square and Tests of Proportions](week11.qmd)
 - Week 12 — Analysis of Variance · Pending review
 - Week 13 — Measures of Association · Pending review
 - Week 14 — Regression Analysis · Pending review

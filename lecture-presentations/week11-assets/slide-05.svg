@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #fbf9f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 175.104 414.72 
+L 811.008 414.72 
+L 811.008 119.232 
+L 175.104 119.232 
+z
+" style="fill: #fbf9f3"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="md77773bde2" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#md77773bde2" x="175.104" y="414.72" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font: 13px 'DejaVu Sans'; text-anchor: middle" x="175.104" y="431.597969" transform="rotate(-0 175.104 431.597969)">50.0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#md77773bde2" x="265.947429" y="414.72" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font: 13px 'DejaVu Sans'; text-anchor: middle" x="265.947429" y="431.597969" transform="rotate(-0 265.947429 431.597969)">55.0%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#md77773bde2" x="356.790857" y="414.72" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font: 13px 'DejaVu Sans'; text-anchor: middle" x="356.790857" y="431.597969" transform="rotate(-0 356.790857 431.597969)">60.0%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#md77773bde2" x="447.634286" y="414.72" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font: 13px 'DejaVu Sans'; text-anchor: middle" x="447.634286" y="431.597969" transform="rotate(-0 447.634286 431.597969)">65.0%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#md77773bde2" x="538.477714" y="414.72" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font: 13px 'DejaVu Sans'; text-anchor: middle" x="538.477714" y="431.597969" transform="rotate(-0 538.477714 431.597969)">70.0%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#md77773bde2" x="629.321143" y="414.72" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font: 13px 'DejaVu Sans'; text-anchor: middle" x="629.321143" y="431.597969" transform="rotate(-0 629.321143 431.597969)">75.0%</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#md77773bde2" x="720.164571" y="414.72" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font: 13px 'DejaVu Sans'; text-anchor: middle" x="720.164571" y="431.597969" transform="rotate(-0 720.164571 431.597969)">80.0%</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#md77773bde2" x="811.008" y="414.72" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font: 13px 'DejaVu Sans'; text-anchor: middle" x="811.008" y="431.597969" transform="rotate(-0 811.008 431.597969)">85.0%</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="fill: #172d3e; font: 13px 'DejaVu Sans'; text-anchor: middle" x="493.056" y="448.179531" transform="rotate(-0 493.056 448.179531)">Share within layer (axis shown from 50% to 85%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="LineCollection_1">
+    <path d="M 464.015888 270.466016 
+L 572.123429 270.466016 
+" clip-path="url(#p1fdf61a493)" style="fill: none; stroke: #a34325; stroke-width: 3"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 175.104 414.72 
+L 811.008 414.72 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m482008099c" d="M 0 6.020797 
+C 1.596734 6.020797 3.128285 5.386408 4.257347 4.257347 
+C 5.386408 3.128285 6.020797 1.596734 6.020797 0 
+C 6.020797 -1.596734 5.386408 -3.128285 4.257347 -4.257347 
+C 3.128285 -5.386408 1.596734 -6.020797 0 -6.020797 
+C -1.596734 -6.020797 -3.128285 -5.386408 -4.257347 -4.257347 
+C -5.386408 -3.128285 -6.020797 -1.596734 -6.020797 0 
+C -6.020797 1.596734 -5.386408 3.128285 -4.257347 4.257347 
+C -3.128285 5.386408 -1.596734 6.020797 0 6.020797 
+z
+" style="stroke: #007e79"/>
+    </defs>
+    <g clip-path="url(#p1fdf61a493)">
+     <use xlink:href="#m482008099c" x="464.015888" y="270.466016" style="fill: #007e79; stroke: #007e79"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="fill: #172d3e; font: 700 13px 'DejaVu Sans'" transform="translate(444.585966 210.934373)">BARF</text>
+    <text style="fill: #172d3e; font: 700 13px 'DejaVu Sans'" transform="translate(441.465966 225.491529)">65.9%</text>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p1fdf61a493)">
+     <use xlink:href="#m482008099c" x="572.123429" y="270.466016" style="fill: #007e79; stroke: #007e79"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="fill: #172d3e; font: 700 13px 'DejaVu Sans'" transform="translate(532.01335 324.941554)">RBL-CLBRF</text>
+    <text style="fill: #172d3e; font: 700 13px 'DejaVu Sans'" transform="translate(549.573507 339.498711)">71.9%</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #172d3e; font: 700 17px 'DejaVu Sans'; text-anchor: middle" x="493.056" y="154.69056" transform="rotate(-0 493.056 154.69056)">BARF − RBL-CLBRF = -6.0 percentage points</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="fill: #172d3e; font: 700 25px 'DejaVu Sans'; text-anchor: start" x="64.512" y="41.472" transform="rotate(-0 64.512 41.472)">The difference keeps the comparison order</text>
+  </g>
+  <g id="text_14">
+   <text style="fill: #172d3e; font: 14px 'DejaVu Sans'; text-anchor: start" x="64.512" y="77.76" transform="rotate(-0 64.512 77.76)">Within-layer fine chert shares · BARF minus RBL-CLBRF</text>
+  </g>
+  <g id="text_15">
+   <text style="fill: #172d3e; font: 700 13px 'DejaVu Sans'; text-anchor: start" x="64.512" y="489.888" transform="rotate(-0 64.512 489.888)">Why is BARF minus RBL-CLBRF negative?</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1fdf61a493">
+   <rect x="175.104" y="119.232" width="635.904" height="295.488"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #fbf9f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 187.82208 203.79924 
+L 349.85208 203.79924 
+Q 358.65208 203.79924 358.65208 194.99924 
+L 358.65208 179.38924 
+Q 358.65208 170.58924 349.85208 170.58924 
+L 187.82208 170.58924 
+Q 179.02208 170.58924 179.02208 179.38924 
+L 179.02208 194.99924 
+Q 179.02208 203.79924 187.82208 203.79924 
+z
+" style="fill: #e0f1eb; stroke: #007e79; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="187.82208" y="191.54674" transform="rotate(-0 187.82208 191.54674)">Landscape survey</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 543.92832 203.79924 
+L 829.83082 203.79924 
+Q 838.63082 203.79924 838.63082 194.99924 
+L 838.63082 179.38924 
+Q 838.63082 170.58924 829.83082 170.58924 
+L 543.92832 170.58924 
+Q 535.12832 170.58924 535.12832 179.38924 
+L 535.12832 194.99924 
+Q 535.12832 203.79924 543.92832 203.79924 
+z
+" style="fill: #e0f1eb; stroke: #007e79; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="543.92832" y="191.54674" transform="rotate(-0 543.92832 191.54674)">Archaeological flakes and cores</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 395.548406 187.19424 
+Q 458.080214 187.19424 520.612023 187.19424 
+" style="fill: none; stroke: #007e79; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 400.748406 189.79424 
+L 395.548406 187.19424 
+L 400.748406 184.59424 
+" style="fill: none; stroke: #007e79; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 515.412023 184.59424 
+L 520.612023 187.19424 
+L 515.412023 189.79424 
+" style="fill: none; stroke: #007e79; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="187.82208" y="240.38208" transform="rotate(-0 187.82208 240.38208)">Published: Do survey frequencies match archaeological use?</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_5">
+     <path d="M 187.82208 345.63348 
+L 393.11958 345.63348 
+Q 401.91958 345.63348 401.91958 336.83348 
+L 401.91958 321.22348 
+Q 401.91958 312.42348 393.11958 312.42348 
+L 187.82208 312.42348 
+Q 179.02208 312.42348 179.02208 321.22348 
+L 179.02208 336.83348 
+Q 179.02208 345.63348 187.82208 345.63348 
+z
+" style="fill: #e0f1eb; stroke: #007e79; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="187.82208" y="333.38098" transform="rotate(-0 187.82208 333.38098)">Four occupation layers</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_6">
+     <path d="M 543.92832 345.63348 
+L 806.14832 345.63348 
+Q 814.94832 345.63348 814.94832 336.83348 
+L 814.94832 321.22348 
+Q 814.94832 312.42348 806.14832 312.42348 
+L 543.92832 312.42348 
+Q 535.12832 312.42348 535.12832 321.22348 
+L 535.12832 336.83348 
+Q 535.12832 345.63348 543.92832 345.63348 
+z
+" style="fill: #e0f1eb; stroke: #007e79; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="543.92832" y="333.38098" transform="rotate(-0 543.92832 333.38098)">Four grouped flake materials</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 395.548406 329.02848 
+Q 458.080214 329.02848 520.612023 329.02848 
+" style="fill: none; stroke: #007e79; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 400.748406 331.62848 
+L 395.548406 329.02848 
+L 400.748406 326.42848 
+" style="fill: none; stroke: #007e79; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 515.412023 326.42848 
+L 520.612023 329.02848 
+L 515.412023 331.62848 
+" style="fill: none; stroke: #007e79; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="187.82208" y="382.21632" transform="rotate(-0 187.82208 382.21632)">Teaching: Does composition differ among layers?</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="64.512" y="41.472" transform="rotate(-0 64.512 41.472)">Two comparisons ask different questions</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="64.512" y="77.76" transform="rotate(-0 64.512 77.76)">Sehonghong · landscape availability and archaeological use</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d3e" x="64.512" y="489.888" transform="rotate(-0 64.512 489.888)">Which comparison needs landscape survey data?</text>
+  </g>
+ </g>
+</svg>

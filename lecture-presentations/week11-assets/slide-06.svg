@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="921.6" height="518.4" viewBox="0 0 921.6 518.4">
+<rect width="921.6" height="518.4" fill="#fbf9f3"/>
+<text x="55" y="41" font-size="12" font-weight="700" font-family="Arial,sans-serif" fill="#007e79">ANTH418  /  WEEK 11</text>
+<text x="55" y="88" font-size="29" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Anatomy of a contingency table</text>
+<rect x="55" y="111" width="810" height="1" fill="#a6b6b5"/>
+<rect x="54" y="124" width="810" height="43" fill="#e0f1eb"/>
+<text x="70" y="151" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Layer</text>
+<text x="255" y="151" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Quartz</text>
+<text x="390" y="151" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Dolerite</text>
+<text x="550" y="151" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Fine chert</text>
+<text x="680" y="151" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Other</text>
+<text x="790" y="151" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Total</text>
+<rect x="54" y="170" width="810" height="43" fill="#f1efe7"/>
+<text x="70" y="197" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">BAS</text>
+<text x="255" y="197" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">12</text>
+<text x="390" y="197" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">59</text>
+<text x="550" y="197" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">138</text>
+<text x="680" y="197" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">25</text>
+<text x="790" y="197" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">234</text>
+<rect x="54" y="216" width="810" height="43" fill="#f1efe7"/>
+<text x="70" y="243" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">RBL-CLBRF</text>
+<text x="255" y="243" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">10</text>
+<text x="390" y="243" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">36</text>
+<text x="550" y="243" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">194</text>
+<text x="680" y="243" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">30</text>
+<text x="790" y="243" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">270</text>
+<rect x="54" y="262" width="810" height="43" fill="#f1efe7"/>
+<text x="70" y="289" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">RF</text>
+<text x="255" y="289" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">21</text>
+<text x="390" y="289" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">56</text>
+<text x="550" y="289" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">140</text>
+<text x="680" y="289" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">34</text>
+<text x="790" y="289" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">251</text>
+<rect x="54" y="308" width="810" height="43" fill="#f1efe7"/>
+<text x="70" y="335" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">BARF</text>
+<text x="255" y="335" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">44</text>
+<text x="390" y="335" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">28</text>
+<rect x="535" y="311" width="100" height="36" fill="#c5e3d9"/>
+<text x="550" y="335" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">201</text>
+<text x="680" y="335" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">32</text>
+<text x="790" y="335" font-size="17" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">305</text>
+<rect x="54" y="354" width="810" height="43" fill="#e0f1eb"/>
+<text x="70" y="381" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Total</text>
+<text x="255" y="381" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">87</text>
+<text x="390" y="381" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">179</text>
+<text x="550" y="381" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">673</text>
+<text x="680" y="381" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">121</text>
+<text x="790" y="381" font-size="17" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">1,060</text>
+<text x="55" y="450" font-size="16" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">201 is one cell; 305 is the BARF row total; 1,060 is the grand total.</text>
+</svg>

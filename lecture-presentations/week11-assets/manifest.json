@@ -1,0 +1,376 @@
+{
+  "number": 11,
+  "title": "Chi-Square and Tests of Proportions",
+  "slideCount": 23,
+  "slides": [
+    {
+      "id": "week11-s01",
+      "aliases": [
+        "slide-01"
+      ],
+      "number": 1,
+      "title": "Chi-Square and Tests of Proportions",
+      "alt": "Chi-Square and Tests of Proportions. Count records and compare the right denominators. Build a categorical null model and check the evidence. Use the Sehonghong assemblage to interpret a bounded claim. Readings · Perkins Ch. 6; Williams & Quave Ch. 10; Gregory et al. (2023).",
+      "explanation": "Nominal labels such as raw material name categories. Ordinal labels rank categories, but adjacent categories need not be equally spaced. A measured length is numerical. One recorded flake gives one joint layer–material observation. The sampled and recovered assemblage defines the immediate scope of inference.",
+      "code": "",
+      "keywords": " Overview, objectives, readings, §1 I",
+      "expanded": false,
+      "artwork": "week11-assets/slide-01.svg",
+      "thumb": "week11-assets/slide-01-thumb.png"
+    },
+    {
+      "id": "week11-s02",
+      "aliases": [
+        "slide-02"
+      ],
+      "number": 2,
+      "title": "From one flake to one cell",
+      "alt": "The path goes from one flake record to the intersection of BARF and fine chert. One record increments that cell once.",
+      "explanation": "Nominal labels such as raw material name categories. Ordinal labels rank categories, but adjacent categories need not be equally spaced. A measured length is numerical. One recorded flake gives one joint layer–material observation. The sampled and recovered assemblage defines the immediate scope of inference.\n\nRead the artwork. Which cell does this flake increment?\n\nThe path goes from one flake record to the intersection of BARF and fine chert. One record increments that cell once.",
+      "code": "",
+      "keywords": "V11-06 Overview, objectives, readings, §1 I",
+      "expanded": false,
+      "artwork": "week11-assets/slide-02.svg",
+      "thumb": "week11-assets/slide-02-thumb.png"
+    },
+    {
+      "id": "week11-s03",
+      "aliases": [
+        "slide-03"
+      ],
+      "number": 3,
+      "title": "More flakes can mean a smaller share",
+      "alt": "RBL-CLBRF has 194 of 270 (71.9%). BARF has 201 of 305 (65.9%).",
+      "explanation": "A count measures the number of records in a category. Divide by the layer total for a within-layer share. Dividing by 1,060 instead describes the fraction of the whole teaching file contributed by that cell. Record denominator and missing category handling before comparing shares.\n\nRead the artwork. Which layer has more fine chert flakes? Which has the higher share?\n\nRBL-CLBRF has 194 of 270 (71.9%). BARF has 201 of 305 (65.9%).",
+      "code": "",
+      "keywords": "V11-02 §2 II",
+      "expanded": false,
+      "artwork": "week11-assets/slide-03.svg",
+      "thumb": "week11-assets/slide-03-thumb.png"
+    },
+    {
+      "id": "week11-s04",
+      "aliases": [
+        "slide-04"
+      ],
+      "number": 4,
+      "title": "Same 40%, different precision",
+      "alt": "The two dots align at 40%. The 4-of-10 interval stretches from 17% to 69%, and the 40-of-100 interval from 31% to 50%.",
+      "explanation": "At fixed proportion, independent samples of different sizes can provide different precision. The Wilson examples hold the observed estimate at 40% and change the sample size. Wilson intervals apply to binomial proportions under the associated sampling model. Clustered flake records may need a design-aware method.\n\nRead the artwork. Which sample gives the more precise estimate?\n\nThe two dots align at 40%. The 4-of-10 interval stretches from 17% to 69%, and the 40-of-100 interval from 31% to 50%.",
+      "code": "",
+      "keywords": "V11-01 §3 III",
+      "expanded": false,
+      "artwork": "week11-assets/slide-04.svg",
+      "thumb": "week11-assets/slide-04-thumb.png"
+    },
+    {
+      "id": "week11-s05",
+      "aliases": [
+        "slide-05"
+      ],
+      "number": 5,
+      "title": "The difference keeps the comparison order",
+      "alt": "The BARF point is left of the RBL-CLBRF point. Subtracting in the labeled order gives −6.0 percentage points from unrounded shares.",
+      "explanation": "Report direction and absolute percentage-point difference first. BARF minus RBL-CLBRF is about −6.0 percentage points, whereas the ratio of shares is about 0.92. An uncertainty interval for the contrast needs a sampling model. Separate intervals for each group do not directly give the contrast interval.\n\nRead the artwork. Why is BARF minus RBL-CLBRF negative?\n\nThe BARF point is left of the RBL-CLBRF point. Subtracting in the labeled order gives −6.0 percentage points from unrounded shares.",
+      "code": "",
+      "keywords": "V11-07 §4 IV",
+      "expanded": false,
+      "artwork": "week11-assets/slide-05.svg",
+      "thumb": "week11-assets/slide-05-thumb.png"
+    },
+    {
+      "id": "week11-s06",
+      "aliases": [
+        "slide-06"
+      ],
+      "number": 6,
+      "title": "Anatomy of a contingency table",
+      "alt": "Anatomy of a contingency table. Rows · occupation layers Columns · grouped raw materials Cell · one layer–material count Margins · each row and column total Grand total · 1,060 recorded flakes",
+      "explanation": "Rows are occupation layers and columns are materials. Read an observed cell, compare its row and column margins, and check the grand total. Row shares compare compositions. Column shares instead describe the layer distribution within a material.",
+      "code": "",
+      "keywords": " §5 V, XVII–XVIII",
+      "expanded": false,
+      "artwork": "week11-assets/slide-06.svg",
+      "thumb": "week11-assets/slide-06-thumb.png"
+    },
+    {
+      "id": "week11-s07",
+      "aliases": [
+        "slide-07"
+      ],
+      "number": 7,
+      "title": "A benchmark determines the expected counts",
+      "alt": "Paired bars show N times each null probability. Equal shares give 33.3 each; availability gives 50, 30 and 20. Unrounded counts sum to 100 in either case.",
+      "explanation": "Goodness-of-fit compares one variable to fixed null probabilities; expected counts are N times those probabilities. An independence test cross-classifies two variables and compares observed cells with row total × column total / N. Its null states that material composition is the same across layers in the modeled population. An expected count is a model average and can be fractional.\n\nRead the artwork. What happens to the expected count for A when the benchmark changes?\n\nPaired bars show N times each null probability. Equal shares give 33.3 each; availability gives 50, 30 and 20. Unrounded counts sum to 100 in either case.",
+      "code": "",
+      "keywords": "V11-08 §§6, 8 VI, VIII",
+      "expanded": false,
+      "artwork": "week11-assets/slide-07.svg",
+      "thumb": "week11-assets/slide-07-thumb.png"
+    },
+    {
+      "id": "week11-s08",
+      "aliases": [
+        "slide-08"
+      ],
+      "number": 8,
+      "title": "What would independence predict?",
+      "alt": "BARF contains 44 crystalline quartz flakes against an expected 25.03. The expected bar uses the row total, column total and grand total.",
+      "explanation": "Goodness-of-fit compares one variable to fixed null probabilities; expected counts are N times those probabilities. An independence test cross-classifies two variables and compares observed cells with row total × column total / N. Its null states that material composition is the same across layers in the modeled population. An expected count is a model average and can be fractional.\n\nRead the artwork. Why can an expected count have a fractional part?\n\nBARF contains 44 crystalline quartz flakes against an expected 25.03. The expected bar uses the row total, column total and grand total.",
+      "code": "",
+      "keywords": "V11-03 §§6, 8 VI, VIII, XX",
+      "expanded": false,
+      "artwork": "week11-assets/slide-08.svg",
+      "thumb": "week11-assets/slide-08-thumb.png"
+    },
+    {
+      "id": "week11-s09",
+      "aliases": [
+        "slide-09"
+      ],
+      "number": 9,
+      "title": "Both signs contribute to the right-tail test",
+      "alt": "Two signed Pearson residuals become positive squared contributions. The red line marks the observed statistic of 58.20. The p-value is the tiny area under the null curve to the right of that threshold.",
+      "explanation": "Add (observed − expected)² / expected over cells. The statistic is nonnegative. Larger values indicate greater aggregate departure. Use df=(r−1)(c−1) for independence and k−1 for k fixed-probability goodness-of-fit categories. Fitted null parameters can change the latter degrees of freedom. The p-value is the right-tail probability under the null and its assumptions.\n\nRead the artwork. Why do positive and negative departures both increase χ²?\n\nTwo signed Pearson residuals become positive squared contributions. The red line marks the observed statistic of 58.20. The p-value is the tiny area under the null curve to the right of that threshold.",
+      "code": "",
+      "keywords": "V11-09 §7 VII, XIX",
+      "expanded": false,
+      "artwork": "week11-assets/slide-09.svg",
+      "thumb": "week11-assets/slide-09-thumb.png"
+    },
+    {
+      "id": "week11-s10",
+      "aliases": [
+        "slide-10"
+      ],
+      "number": 10,
+      "title": "Grouping changes the expected-count check",
+      "alt": "Each dot is a cell. The raw table has eight dots below 5; the grouped table has none, with minimum expected count 19.21. The diagnostic concerns the approximation, while the study design determines independence.",
+      "explanation": "Check for clustered artifacts, recovery practices and formation processes. These affect design-based independence and representativeness. Examine expected frequencies for the usual asymptotic approximation. Substantively justified grouping can reduce sparsity and changes the categories addressed by the inference.\n\nRead the artwork. What changes to the left of the threshold after grouping?\n\nEach dot is a cell. The raw table has eight dots below 5; the grouped table has none, with minimum expected count 19.21. The diagnostic concerns the approximation, while the study design determines independence.",
+      "code": "",
+      "keywords": "V11-10 §9 IX, XX",
+      "expanded": false,
+      "artwork": "week11-assets/slide-10.svg",
+      "thumb": "week11-assets/slide-10-thumb.png"
+    },
+    {
+      "id": "week11-s11",
+      "aliases": [
+        "slide-11"
+      ],
+      "number": 11,
+      "title": "Where does the table depart from independence?",
+      "alt": "The BARF row shows +3.79 for crystalline quartz and −3.28 for dolerite. BAS dolerite is +3.10.",
+      "explanation": "Pearson residuals divide O−E by √E. The sign gives direction and the square gives the cell contribution. Adjusted standardized residuals additionally account for the fitted row and column proportions. Treat a scan across many cells as an exploratory diagnostic.\n\nRead the artwork. Which BARF material is overrepresented and which is underrepresented?\n\nThe BARF row shows +3.79 for crystalline quartz and −3.28 for dolerite. BAS dolerite is +3.10.",
+      "code": "",
+      "keywords": "V11-04 §10 X, XXI–XXII",
+      "expanded": false,
+      "artwork": "week11-assets/slide-11.svg",
+      "thumb": "week11-assets/slide-11-thumb.png"
+    },
+    {
+      "id": "week11-s12",
+      "aliases": [
+        "slide-12"
+      ],
+      "number": 12,
+      "title": "More records can strengthen evidence at the same V",
+      "alt": "The second sample multiplies the four cell counts by ten. V stays .20, but chi-square increases from 1.6 to 16 and p declines.",
+      "explanation": "For a 2×2 table, the magnitude version of Phi is √(χ²/N). For larger tables Cramér’s V divides χ² by N times the smaller of r−1 and c−1 before taking the square root. V measures association magnitude. Evaluate its archaeological importance against context.\n\nRead the artwork. Which measure stays the same when the counts are multiplied by ten?\n\nThe second sample multiplies the four cell counts by ten. V stays .20, but chi-square increases from 1.6 to 16 and p declines.",
+      "code": "",
+      "keywords": "V11-11 §11 XI, XXIII",
+      "expanded": false,
+      "artwork": "week11-assets/slide-12.svg",
+      "thumb": "week11-assets/slide-12-thumb.png"
+    },
+    {
+      "id": "week11-s13",
+      "aliases": [
+        "slide-13"
+      ],
+      "number": 13,
+      "title": "What can you do with sparse expected counts?",
+      "alt": "The middle panel lists exact or simulation-based inference that can retain the original categories. Any option still requires a defensible sampling design.",
+      "explanation": "Fisher’s exact test conditions on table margins. Larger tables may make exact computation expensive. A Monte Carlo version requires reporting the simulation count and, for reproducibility, the seed. The likelihood-ratio statistic G uses observed-to-expected ratios and its usual reference distribution is also asymptotic. Changing the test cannot fix a dependent or biased sampling design.\n\nRead the artwork. Which options keep all original material categories?\n\nThe middle panel lists exact or simulation-based inference that can retain the original categories. Any option still requires a defensible sampling design.",
+      "code": "",
+      "keywords": "V11-12 §12 XII, XXIV",
+      "expanded": false,
+      "artwork": "week11-assets/slide-13.svg",
+      "thumb": "week11-assets/slide-13-thumb.png"
+    },
+    {
+      "id": "week11-s14",
+      "aliases": [
+        "slide-14"
+      ],
+      "number": 14,
+      "title": "Compare full layer composition on one scale",
+      "alt": "All four bars extend to 100%. Fine chert is the widest segment in each. RBL-CLBRF has the highest fine-chert percentage at 71.9%.",
+      "explanation": "Use counts to show evidential weight, 100% bars to compare within-layer composition, a mosaic to show both margins and conditional composition, and signed residuals to locate unexpected cells. Read a residual display alongside the original counts.\n\nRead the artwork. Which material has the largest share in every layer?\n\nAll four bars extend to 100%. Fine chert is the widest segment in each. RBL-CLBRF has the highest fine-chert percentage at 71.9%.",
+      "code": "",
+      "keywords": "V11-13 §13 XIII, XXII",
+      "expanded": false,
+      "artwork": "week11-assets/slide-14.svg",
+      "thumb": "week11-assets/slide-14-thumb.png"
+    },
+    {
+      "id": "week11-s15",
+      "aliases": [
+        "slide-15"
+      ],
+      "number": 15,
+      "title": "One association, several explanations",
+      "alt": "One association, several explanations. What differs? · Material composition across the recorded layers. What could produce it? · Availability, procurement, reduction or recovery. What would help? · Cortex, technological ratios and chronological context.",
+      "explanation": "The landscape survey and site assemblage represent different observation processes. Survey availability can motivate an expected pattern if access and survey coverage support it. Gregory and colleagues published a survey-versus-use comparison of archaeological flakes and cores. Assignment 7 instead cross-classifies flakes by layer and grouped material. Cortex records retained outer surfaces. Flake-to-core and noncortical-to-cortical ratios probe reduction and transport under explicit assumptions. Chronology, landscape access, source availability, recovery and preservation provide competing explanations and additional tests for mobility or climatic accounts.",
+      "code": "",
+      "keywords": " §14 XXV",
+      "expanded": false,
+      "artwork": "week11-assets/slide-15.svg",
+      "thumb": "week11-assets/slide-15-thumb.png"
+    },
+    {
+      "id": "week11-s16",
+      "aliases": [
+        "slide-16"
+      ],
+      "number": 16,
+      "title": "Sehonghong in Highland Lesotho",
+      "alt": "Sehonghong in Highland Lesotho. Highland Lesotho · archaeological evidence from Sehonghong Landscape observations describe available stone. Excavated flakes and cores record material use and reduction. Access, recovery and preservation shape the evidence we observe.",
+      "explanation": "The landscape survey and site assemblage represent different observation processes. Survey availability can motivate an expected pattern if access and survey coverage support it. Gregory and colleagues published a survey-versus-use comparison of archaeological flakes and cores. Assignment 7 instead cross-classifies flakes by layer and grouped material. Cortex records retained outer surfaces. Flake-to-core and noncortical-to-cortical ratios probe reduction and transport under explicit assumptions. Chronology, landscape access, source availability, recovery and preservation provide competing explanations and additional tests for mobility or climatic accounts.",
+      "code": "",
+      "keywords": " §§15–18 XIV–XVII, XXV",
+      "expanded": false,
+      "artwork": "week11-assets/slide-16.svg",
+      "thumb": "week11-assets/slide-16-thumb.png"
+    },
+    {
+      "id": "week11-s17",
+      "aliases": [
+        "slide-17"
+      ],
+      "number": 17,
+      "title": "Two kinds of records support two kinds of evidence",
+      "alt": "The left panel shows landscape survey observations, which supply material availability evidence. The right panel shows evidence of archaeological use.",
+      "explanation": "The landscape survey and site assemblage represent different observation processes. Survey availability can motivate an expected pattern if access and survey coverage support it. Gregory and colleagues published a survey-versus-use comparison of archaeological flakes and cores. Assignment 7 instead cross-classifies flakes by layer and grouped material. Cortex records retained outer surfaces. Flake-to-core and noncortical-to-cortical ratios probe reduction and transport under explicit assumptions. Chronology, landscape access, source availability, recovery and preservation provide competing explanations and additional tests for mobility or climatic accounts.\n\nRead the artwork. Which records can inform the supply benchmark?\n\nThe left panel shows landscape survey observations, which supply material availability evidence. The right panel shows evidence of archaeological use.",
+      "code": "",
+      "keywords": "V11-14 §§15–18 XIV–XVII, XXV",
+      "expanded": false,
+      "artwork": "week11-assets/slide-17.svg",
+      "thumb": "week11-assets/slide-17-thumb.png"
+    },
+    {
+      "id": "week11-s18",
+      "aliases": [
+        "slide-18"
+      ],
+      "number": 18,
+      "title": "Two comparisons ask different questions",
+      "alt": "The first row connects the landscape survey to archaeological flakes and cores. The second connects four layers to material composition among flakes only.",
+      "explanation": "The landscape survey and site assemblage represent different observation processes. Survey availability can motivate an expected pattern if access and survey coverage support it. Gregory and colleagues published a survey-versus-use comparison of archaeological flakes and cores. Assignment 7 instead cross-classifies flakes by layer and grouped material. Cortex records retained outer surfaces. Flake-to-core and noncortical-to-cortical ratios probe reduction and transport under explicit assumptions. Chronology, landscape access, source availability, recovery and preservation provide competing explanations and additional tests for mobility or climatic accounts.\n\nRead the artwork. Which comparison needs landscape survey data?\n\nThe first row connects the landscape survey to archaeological flakes and cores. The second connects four layers to material composition among flakes only.\n\nGregory et al. report χ²(30) = 1,074.4, p < .01, and Fisher p < .01 for the published comparison (local PDF p. 17). The classroom grouped analysis reports χ²(9) = 58.20, p ≈ 2.98 × 10⁻⁹ and Cramér’s V ≈ 0.135.",
+      "code": "",
+      "keywords": "V11-05 §§19, 23 XIX, XXIV–XXV",
+      "expanded": false,
+      "artwork": "week11-assets/slide-18.svg",
+      "thumb": "week11-assets/slide-18-thumb.png"
+    },
+    {
+      "id": "week11-s19",
+      "aliases": [
+        "slide-19"
+      ],
+      "number": 19,
+      "title": "What additional observations bear on mobility?",
+      "alt": "The middle panel lists cortex and technological ratios. The right panel lists additional contextual checks. A material association by itself cannot distinguish mobility from other explanations.",
+      "explanation": "The landscape survey and site assemblage represent different observation processes. Survey availability can motivate an expected pattern if access and survey coverage support it. Gregory and colleagues published a survey-versus-use comparison of archaeological flakes and cores. Assignment 7 instead cross-classifies flakes by layer and grouped material. Cortex records retained outer surfaces. Flake-to-core and noncortical-to-cortical ratios probe reduction and transport under explicit assumptions. Chronology, landscape access, source availability, recovery and preservation provide competing explanations and additional tests for mobility or climatic accounts.\n\nRead the artwork. Where would you look for evidence of reduction or transport?\n\nThe middle panel lists cortex and technological ratios. The right panel lists additional contextual checks. A material association by itself cannot distinguish mobility from other explanations.",
+      "code": "",
+      "keywords": "V11-15 §§20–22 XXV",
+      "expanded": false,
+      "artwork": "week11-assets/slide-19.svg",
+      "thumb": "week11-assets/slide-19-thumb.png"
+    },
+    {
+      "id": "week11-s20",
+      "aliases": [
+        "slide-20"
+      ],
+      "number": 20,
+      "title": "Audit the sample before running the test",
+      "alt": "The middle panel states that all 1,060 records are retained; 365 is the count labeled Complete, not the analytic denominator.",
+      "explanation": "Read the frozen file, audit IDs and completeness, inspect the original table, recode the four named materials, build the grouped table, and check expected counts before interpreting χ², residuals or V. Display observed composition alongside the count table.\n\nRead the artwork. Does the demonstrated table retain only complete flakes?\n\nThe middle panel states that all 1,060 records are retained; 365 is the count labeled Complete, not the analytic denominator.",
+      "code": "",
+      "keywords": "V11-16 §23, R Workflow XIV–XXVI",
+      "expanded": false,
+      "artwork": "week11-assets/slide-20.svg",
+      "thumb": "week11-assets/slide-20-thumb.png"
+    },
+    {
+      "id": "week11-s21",
+      "aliases": [
+        "slide-21"
+      ],
+      "number": 21,
+      "title": "From a table to a defensible report",
+      "alt": "From a table to a defensible report. Audit IDs, completeness and categories before recoding. Build counts and row proportions, then check expected frequencies. Report the test, residual pattern and association magnitude. Open the companion to copy the complete R workflow.",
+      "explanation": "Read the frozen file, audit IDs and completeness, inspect the original table, recode the four named materials, build the grouped table, and check expected counts before interpreting χ², residuals or V. Display observed composition alongside the count table.",
+      "code": "flakes <- read.csv(\"assignments/assignment07_lesotho_chisquare/data/lesotho_raw_material.csv\")\nstopifnot(nrow(flakes) == 1060, !anyDuplicated(flakes$artifact_id))\ntable(flakes$completeness, useNA = \"ifany\")\ntable(flakes$level, flakes$raw_material, useNA = \"ifany\")\nlayer_order <- c(\"BAS\", \"RBL-CLBRF\", \"RF\", \"BARF\")\nmaterial_order <- c(\"CrystallineQuartz\", \"Dolerite\", \"FineChert\", \"Other\")\nother <- c(\"Agate\", \"CoarseChert\", \"Quartzite\", \"Sandstone\")\nstopifnot(setequal(flakes$raw_material, c(material_order[1:3], other)))\ngroup <- ifelse(flakes$raw_material %in% other, \"Other\", flakes$raw_material)\ntab <- table(factor(flakes$level, levels = layer_order),\n             factor(group, levels = material_order))\nstopifnot(sum(tab) == nrow(flakes))\nfit <- chisq.test(tab)\ntab\nround(prop.table(tab, margin = 1), 3)\nfit\nround(fit$expected, 2)\nsum(fit$expected < 5)\nround(fit$residuals, 2)\nround(fit$stdres, 2)\nsqrt(unname(fit$statistic) / (sum(tab) * (min(dim(tab)) - 1)))\nbarplot(t(prop.table(tab, 1)), legend.text = TRUE,\n        ylab = \"Share of flakes within layer\")\nraw <- table(flakes$level, flakes$raw_material)\nraw_expected <- outer(rowSums(raw), colSums(raw)) / sum(raw)\nstopifnot(sum(raw_expected < 5) == 8L, abs(min(fit$expected) - 19.20566037735849) < 1e-5)\nprint(c(raw_below_five = sum(raw_expected < 5),\n        grouped_min = min(fit$expected),\n        complete_labels = sum(flakes$completeness == \"Complete\")))\ndelta <- prop.table(tab, 1)[\"BARF\", \"FineChert\"] -\n         prop.table(tab, 1)[\"RBL-CLBRF\", \"FineChert\"]\nprint(100 * delta)\nprint(fit$residuals[\"BARF\", ]^2)\n",
+      "keywords": " §23, R Workflow XIV–XXVI",
+      "expanded": false,
+      "artwork": "week11-assets/slide-21.svg",
+      "thumb": "week11-assets/slide-21-thumb.png"
+    },
+    {
+      "id": "week11-practice",
+      "aliases": [
+        "slide-22"
+      ],
+      "number": 22,
+      "title": "Practice · work through A–F",
+      "alt": "Practice · work through A–F. A. For fine chert, compare BARF (201 of 305) with RBL-CLBRF (194 of 270) by count and within-layer share. Which is larger on each measure? B. Use the BARF row total 305, crystalline quartz column total 87 and grand total 1,060 to compute an expected count under independence. C. BARF has 44 observed crystalline quartz flakes. State the sign of the residual and explain what the sign means. D. State the hypothesis for a one-sample comparison with specified availability proportions. State the null for the four-layer teaching table. E. The original table has 8 of 28 expected counts below 5. Give one defensible response to sparsity and one issue that response cannot address. F. Report χ²(9)=58.20, p≈2.98×10⁻⁹ and V≈0.135 in plain language. Name evidence needed to evaluate a mobility explanation.",
+      "explanation": "A. For fine chert, compare BARF (201 of 305) with RBL-CLBRF (194 of 270) by count and within-layer share. Which is larger on each measure?\n\nB. Use the BARF row total 305, crystalline quartz column total 87 and grand total 1,060 to compute an expected count under independence.\n\nC. BARF has 44 observed crystalline quartz flakes. State the sign of the residual and explain what the sign means.\n\nD. State the hypothesis for a one-sample comparison with specified availability proportions. State the null for the four-layer teaching table.\n\nE. The original table has 8 of 28 expected counts below 5. Give one defensible response to sparsity and one issue that response cannot address.\n\nF. Report χ²(9)=58.20, p≈2.98×10⁻⁹ and V≈0.135 in plain language. Name evidence needed to evaluate a mobility explanation.",
+      "code": "",
+      "keywords": " Key distinctions, common mistakes, study questions, takeaway, references XXVII–XXVIII",
+      "expanded": true,
+      "artwork": "week11-assets/slide-22.svg",
+      "thumb": "week11-assets/slide-22-thumb.png"
+    },
+    {
+      "id": "week11-reveal",
+      "aliases": [
+        "slide-23"
+      ],
+      "number": 23,
+      "title": "Feedback · compare your reasoning",
+      "alt": "Feedback · compare your reasoning. A. BARF count, RBL-CLBRF share. B. 25.03. C. Positive, more observed than expected. D. Fit to specified proportions versus independence of material and layer. E. Evaluate an exact or simulation-based alternative, or justify a grouping on archaeological grounds. Dependence between observations still requires attention. F. Evidence of an association with modest magnitude in this teaching table. Cortex, technological ratios and landscape/chronological context help evaluate mobility.",
+      "explanation": "A. BARF count, RBL-CLBRF share.\n\nB. 25.03.\n\nC. Positive, more observed than expected.\n\nD. Fit to specified proportions versus independence of material and layer.\n\nE. Evaluate an exact or simulation-based alternative, or justify a grouping on archaeological grounds. Dependence between observations still requires attention.\n\nF. Evidence of an association with modest magnitude in this teaching table. Cortex, technological ratios and landscape/chronological context help evaluate mobility.",
+      "code": "",
+      "keywords": " Key distinctions, common mistakes, study questions, takeaway, references XXVII–XXVIII",
+      "expanded": true,
+      "artwork": "week11-assets/slide-23.svg",
+      "thumb": "week11-assets/slide-23-thumb.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Counts and uncertainty",
+      "start": 1
+    },
+    {
+      "title": "Null models and chi-square",
+      "start": 6
+    },
+    {
+      "title": "Diagnostics and effect size",
+      "start": 10
+    },
+    {
+      "title": "Sehonghong and R",
+      "start": 15
+    },
+    {
+      "title": "Practice and feedback",
+      "start": 22
+    }
+  ],
+  "pdf": "week11-assets/week11-visual-master.pdf",
+  "pdfFilename": "ANTH418_Week11.pdf"
+}

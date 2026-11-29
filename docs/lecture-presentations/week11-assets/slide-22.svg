@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="921.6" height="518.4" viewBox="0 0 921.6 518.4">
+<rect width="921.6" height="518.4" fill="#fbf9f3"/>
+<text x="55" y="41" font-size="12" font-weight="700" font-family="Arial,sans-serif" fill="#007e79">ANTH418  /  WEEK 11</text>
+<text x="55" y="88" font-size="29" font-weight="700" font-family="Arial,sans-serif" fill="#172d3e">Practice · work through A–F</text>
+<rect x="55" y="111" width="810" height="1" fill="#a6b6b5"/>
+<rect x="48" y="134" width="393" height="89" fill="#e0f1eb"/>
+<text x="55" y="157" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">A. For fine chert, compare BARF (201 of 305) with</text>
+<text x="55" y="173" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">RBL-CLBRF (194 of 270) by count and within-layer</text>
+<text x="55" y="189" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">share. Which is larger on each measure?</text>
+<rect x="48" y="239" width="393" height="89" fill="#e0f1eb"/>
+<text x="55" y="262" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">B. Use the BARF row total 305, crystalline quartz</text>
+<text x="55" y="278" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">column total 87 and grand total 1,060 to compute an</text>
+<text x="55" y="294" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">expected count under independence.</text>
+<rect x="48" y="344" width="393" height="89" fill="#e0f1eb"/>
+<text x="55" y="367" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">C. BARF has 44 observed crystalline quartz flakes.</text>
+<text x="55" y="383" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">State the sign of the residual and explain what the</text>
+<text x="55" y="399" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">sign means.</text>
+<rect x="462" y="134" width="393" height="89" fill="#e0f1eb"/>
+<text x="469" y="157" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">D. State the hypothesis for a one-sample comparison</text>
+<text x="469" y="173" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">with specified availability proportions. State the</text>
+<text x="469" y="189" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">null for the four-layer teaching table.</text>
+<rect x="462" y="239" width="393" height="89" fill="#e0f1eb"/>
+<text x="469" y="262" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">E. The original table has 8 of 28 expected counts</text>
+<text x="469" y="278" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">below 5. Give one defensible response to sparsity</text>
+<text x="469" y="294" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">and one issue that response cannot address.</text>
+<rect x="462" y="344" width="393" height="89" fill="#e0f1eb"/>
+<text x="469" y="367" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">F. Report χ²(9)=58.20, p≈2.98×10⁻⁹ and V≈0.135 in</text>
+<text x="469" y="383" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">plain language. Name evidence needed to evaluate a</text>
+<text x="469" y="399" font-size="13" font-weight="400" font-family="Arial,sans-serif" fill="#172d3e">mobility explanation.</text>
+</svg>
