@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 03   /   VISUAL REVISION 18</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Design is a blueprint for inference</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="224" width="177.6" height="174" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="259" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Objective</text>
+<text x="87.0" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">What claim?</text>
+<line x1="253.6" y1="311.0" x2="273.6" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="284.6,311.0 271.60,317.00 271.60,305.00" fill="#172c40"/>
+<rect x="290.6" y="224" width="177.6" height="174" fill="#e5eefb" stroke="none"/>
+<text x="307.6" y="259" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Sample</text>
+<text x="307.6" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Which cases?</text>
+<line x1="474.20000000000005" y1="311.0" x2="494.20000000000005" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="505.20000000000005,311.0 492.20,317.00 492.20,305.00" fill="#172c40"/>
+<rect x="511.2" y="224" width="177.6" height="174" fill="#f9edd4" stroke="none"/>
+<text x="528.2" y="259" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Measure</text>
+<text x="528.2" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Which evidence?</text>
+<line x1="694.8" y1="311.0" x2="714.8" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="725.8,311.0 712.80,317.00 712.80,305.00" fill="#172c40"/>
+<rect x="731.8" y="224" width="177.6" height="174" fill="#e4f2ec" stroke="none"/>
+<text x="748.8" y="259" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Analyze</text>
+<text x="748.8" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Which comparison?</text>
+<line x1="915.4" y1="311.0" x2="935.4" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="946.4,311.0 933.40,317.00 933.40,305.00" fill="#172c40"/>
+<rect x="952.4" y="224" width="177.6" height="174" fill="#e5eefb" stroke="none"/>
+<text x="969.4" y="259" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Interpret</text>
+<text x="969.4" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">What can it support?</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Document which choices were made before and after looking at the observations.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 03   /   VISUAL REVISION 28</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Document how a row was produced</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="205" width="324.6666666666667" height="148" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="240" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Select</text>
+<text x="87.0" y="281" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Record sampling frame</text>
+<text x="87.0" y="314" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">and source ID</text>
+<line x1="400.6666666666667" y1="279.0" x2="420.6666666666667" y2="279.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.6666666666667,279.0 418.67,285.00 418.67,273.00" fill="#172c40"/>
+<rect x="437.6666666666667" y="205" width="324.6666666666667" height="148" fill="#e5eefb" stroke="none"/>
+<text x="454.6666666666667" y="240" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Screen</text>
+<text x="454.6666666666667" y="281" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Apply collagen</text>
+<text x="454.6666666666667" y="314" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">quality criteria</text>
+<line x1="768.3333333333334" y1="279.0" x2="788.3333333333334" y2="279.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="799.3333333333334,279.0 786.33,285.00 786.33,273.00" fill="#172c40"/>
+<rect x="805.3333333333334" y="205" width="324.6666666666667" height="148" fill="#f9edd4" stroke="none"/>
+<text x="822.3333333333334" y="240" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Retain</text>
+<text x="822.3333333333334" y="281" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Link lab values</text>
+<text x="822.3333333333334" y="314" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">to the original ID</text>
+<line x1="600" y1="363" x2="600.0" y2="394.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="600,405 594.00,392.00 606.00,392.00" fill="#172c40"/>
+<rect x="450" y="415" width="335" height="103" fill="#f9edd4" stroke="none"/>
+<text x="467" y="450" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Excluded sample</text>
+<text x="467" y="491" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Record the reason</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">A codebook records units, category meanings and missingness.</text>
+</svg>

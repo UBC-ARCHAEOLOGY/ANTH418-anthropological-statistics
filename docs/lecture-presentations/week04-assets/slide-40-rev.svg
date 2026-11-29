@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 04   /   VISUAL REVISION 40</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Choose, calculate, and interpret</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="224" width="232.75" height="174" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="259" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Inspect</text>
+<text x="87.0" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Unit, scale,</text>
+<text x="87.0" y="333" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">missingness</text>
+<line x1="308.75" y1="311.0" x2="328.75" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="339.75,311.0 326.75,317.00 326.75,305.00" fill="#172c40"/>
+<rect x="345.75" y="224" width="232.75" height="174" fill="#e5eefb" stroke="none"/>
+<text x="362.75" y="259" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Plot</text>
+<text x="362.75" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Shape, groups,</text>
+<text x="362.75" y="333" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">possible extremes</text>
+<line x1="584.5" y1="311.0" x2="604.5" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="615.5,311.0 602.50,317.00 602.50,305.00" fill="#172c40"/>
+<rect x="621.5" y="224" width="232.75" height="174" fill="#f9edd4" stroke="none"/>
+<text x="638.5" y="259" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Summarize</text>
+<text x="638.5" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Center and spread</text>
+<text x="638.5" y="333" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">that fit the data</text>
+<line x1="860.25" y1="311.0" x2="880.25" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="891.25,311.0 878.25,317.00 878.25,305.00" fill="#172c40"/>
+<rect x="897.25" y="224" width="232.75" height="174" fill="#e4f2ec" stroke="none"/>
+<text x="914.25" y="259" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Interpret</text>
+<text x="914.25" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Bound the claim;</text>
+<text x="914.25" y="333" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">rerender cleanly</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Read the Study Guide, then repeat the workflow in the Practice Workbook.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 02   /   VISUAL REVISION 03</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">What makes an analysis legible?</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="224" width="324.6666666666667" height="174" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="259" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Run the command</text>
+<text x="87.0" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">filter(!is.na(d13c))</text>
+<line x1="400.6666666666667" y1="311.0" x2="420.6666666666667" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.6666666666667,311.0 418.67,317.00 418.67,305.00" fill="#172c40"/>
+<rect x="437.6666666666667" y="224" width="324.6666666666667" height="174" fill="#e5eefb" stroke="none"/>
+<text x="454.6666666666667" y="259" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Describe the step</text>
+<text x="454.6666666666667" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Keep available carbon</text>
+<text x="454.6666666666667" y="333" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">measurements</text>
+<line x1="768.3333333333334" y1="311.0" x2="788.3333333333334" y2="311.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="799.3333333333334,311.0 786.33,317.00 786.33,305.00" fill="#172c40"/>
+<rect x="805.3333333333334" y="224" width="324.6666666666667" height="174" fill="#f9edd4" stroke="none"/>
+<text x="822.3333333333334" y="259" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Explain the choice</text>
+<text x="822.3333333333334" y="300" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Show a pooled carbon</text>
+<text x="822.3333333333334" y="333" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">distribution</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">A reader can audit the choice when code, result and purpose appear together.</text>
+</svg>

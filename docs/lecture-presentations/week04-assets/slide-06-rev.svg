@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 04   /   VISUAL REVISION 06</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Description and inference ask different questions</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="65" y="274" width="260" height="140" fill="#e4f2ec" stroke="none"/>
+<text x="82" y="309" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Measured sample</text>
+<text x="82" y="350" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Observed values</text>
+<line x1="333" y1="332" x2="403.4186485740274" y2="257.97013867858664" stroke="#172c40" stroke-width="3"/>
+<polygon points="411,250 406.39,263.55 397.69,255.28" fill="#172c40"/>
+<line x1="333" y1="352" x2="402.7564493134463" y2="431.7216563582243" stroke="#172c40" stroke-width="3"/>
+<polygon points="410,440 396.92,434.17 405.95,426.27" fill="#172c40"/>
+<rect x="422" y="182" width="690" height="128" fill="#e5eefb" stroke="none"/>
+<text x="439" y="217" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Description</text>
+<text x="439" y="258" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Summarize those observations: center, spread and shape</text>
+<rect x="422" y="375" width="690" height="142" fill="#f9edd4" stroke="none"/>
+<text x="439" y="410" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Inference</text>
+<text x="439" y="451" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Use a sampling design or model to reason about a wider target</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">The lower path needs an explicit target and a basis for generalizing.</text>
+</svg>

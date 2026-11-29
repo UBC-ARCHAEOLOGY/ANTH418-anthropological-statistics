@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 03   /   V03-08</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Change one design choice at a time</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="172" font-family="Arial" font-size="21" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Constructed example · Survey visible pottery in the same kind of field plot.</text>
+<text x="353" y="223" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">BASELINE: FIELD A AT T1</text>
+<text x="753" y="223" font-family="Arial" font-size="20" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">CHANGE ONE FEATURE</text>
+<line x1="60" y1="246" x2="1140" y2="246" stroke="#95aab2" stroke-width="2"/>
+<line x1="60" y1="361" x2="1140" y2="361" stroke="#95aab2" stroke-width="2"/>
+<line x1="60" y1="466" x2="1140" y2="466" stroke="#95aab2" stroke-width="2"/>
+<line x1="60" y1="551" x2="1140" y2="551" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="282" font-family="Arial" font-size="25" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Intervention</text>
+<text x="60" y="403" font-family="Arial" font-size="25" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Time</text>
+<text x="60" y="508" font-family="Arial" font-size="25" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Comparison</text>
+<rect x="353" y="260" width="34" height="34" fill="#faf8f2" stroke="#172c40"/>
+<text x="370" y="283" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">–</text>
+<rect x="387" y="260" width="34" height="34" fill="#faf8f2" stroke="#172c40"/>
+<text x="404" y="283" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">–</text>
+<rect x="353" y="294" width="34" height="34" fill="#faf8f2" stroke="#172c40"/>
+<text x="370" y="317" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">–</text>
+<rect x="387" y="294" width="34" height="34" fill="#faf8f2" stroke="#172c40"/>
+<text x="404" y="317" font-family="Arial" font-size="19" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">–</text>
+<rect x="753" y="260" width="34" height="34" fill="#e5eefb" stroke="#172c40"/>
+<text x="770" y="283" font-family="Arial" font-size="19" fill="#245aa0" text-anchor="middle" font-weight="700" xml:space="preserve">P</text>
+<rect x="787" y="260" width="34" height="34" fill="#f9edd4" stroke="#172c40"/>
+<text x="804" y="283" font-family="Arial" font-size="19" fill="#854600" text-anchor="middle" font-weight="700" xml:space="preserve">Q</text>
+<rect x="753" y="294" width="34" height="34" fill="#f9edd4" stroke="#172c40"/>
+<text x="770" y="317" font-family="Arial" font-size="19" fill="#854600" text-anchor="middle" font-weight="700" xml:space="preserve">Q</text>
+<rect x="787" y="294" width="34" height="34" fill="#e5eefb" stroke="#172c40"/>
+<text x="804" y="317" font-family="Arial" font-size="19" fill="#245aa0" text-anchor="middle" font-weight="700" xml:space="preserve">P</text>
+<text x="439" y="287" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Field A · four quadrats</text>
+<text x="439" y="316" font-family="Arial" font-size="16" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Survey without assigning protocols</text>
+<text x="833" y="279" font-family="Arial" font-size="18" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Randomly assign two protocols</text>
+<text x="833" y="304" font-family="Arial" font-size="17" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">P = standard; Q = intensive</text>
+<text x="833" y="329" font-family="Arial" font-size="16" fill="#006a66" text-anchor="start" font-weight="400" xml:space="preserve">Same field, quadrats and time (T1)</text>
+<rect x="353" y="377" width="58" height="35" fill="#e4f2ec" stroke="#006a66"/>
+<text x="382" y="401" font-family="Arial" font-size="18" fill="#006a66" text-anchor="middle" font-weight="700" xml:space="preserve">A</text>
+<text x="427" y="401" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">One visit at T1</text>
+<rect x="753" y="377" width="58" height="35" fill="#e4f2ec" stroke="#006a66"/>
+<text x="782" y="401" font-family="Arial" font-size="18" fill="#006a66" text-anchor="middle" font-weight="700" xml:space="preserve">T1</text>
+<rect x="850" y="377" width="58" height="35" fill="#e4f2ec" stroke="#006a66"/>
+<text x="879" y="401" font-family="Arial" font-size="18" fill="#006a66" text-anchor="middle" font-weight="700" xml:space="preserve">T2</text>
+<line x1="821" y1="394" x2="832.0" y2="394.0" stroke="#006a66" stroke-width="3"/>
+<polygon points="843,394 830.00,400.00 830.00,388.00" fill="#006a66"/>
+<text x="753" y="438" font-family="Arial" font-size="17" fill="#006a66" text-anchor="start" font-weight="400" xml:space="preserve">One field · no assignment · same plots</text>
+<rect x="353" y="482" width="58" height="35" fill="#e4f2ec" stroke="#006a66"/>
+<text x="382" y="506" font-family="Arial" font-size="18" fill="#006a66" text-anchor="middle" font-weight="700" xml:space="preserve">A</text>
+<text x="427" y="507" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">One field (A)</text>
+<rect x="753" y="482" width="58" height="35" fill="#e4f2ec" stroke="#006a66"/>
+<text x="782" y="506" font-family="Arial" font-size="18" fill="#006a66" text-anchor="middle" font-weight="700" xml:space="preserve">A</text>
+<rect x="827" y="482" width="58" height="35" fill="#e4f2ec" stroke="#006a66"/>
+<text x="856" y="506" font-family="Arial" font-size="18" fill="#006a66" text-anchor="middle" font-weight="700" xml:space="preserve">B</text>
+<text x="900" y="507" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Add field B</text>
+<text x="753" y="540" font-family="Arial" font-size="16" fill="#006a66" text-anchor="start" font-weight="400" xml:space="preserve">T1 · no assignment · same survey protocol</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Assignment, time and comparison answer three independent questions. Next: the shared time axis.</text>
+</svg>

@@ -1,7 +1,7 @@
 {
   "number": 2,
   "title": "Using R, RStudio, and Quarto",
-  "version": "Week 2 VFEPS release",
+  "version": "Visual-first batch · private review",
   "pdf": "week02-assets/week02-visual-master.pdf",
   "slideCount": 34,
   "sections": [
@@ -47,12 +47,12 @@
     },
     {
       "title": "What makes an analysis legible?",
-      "alt": "Code runs · Comments explain steps · Prose explains decisions",
-      "explanation": "A literate analysis integrates prose and executable code around an argument. Explain why you filter observations, show the command and report the consequence. A copied number can drift away from the command that produced it.",
+      "alt": "Which part tells a reader why the filtering step belongs in the analysis? The third card connects keeping available carbon values to the purpose of the display.",
+      "explanation": "Which part tells a reader why the filtering step belongs in the analysis? The third card connects keeping available carbon values to the purpose of the display.\n\nA literate analysis integrates prose and executable code around an argument. Explain why you filter observations, show the command and report the consequence. A copied number can drift away from the command that produced it.",
       "number": 3,
       "id": "slide-03",
-      "artwork": "week02-assets/slide-03.svg",
-      "thumb": "week02-assets/slide-03-thumb.png"
+      "artwork": "week02-assets/slide-03-rev.svg",
+      "thumb": "week02-assets/slide-03-rev-thumb.png"
     },
     {
       "title": "Reproducibility starts during analysis",
@@ -188,12 +188,12 @@
     },
     {
       "title": "Read a pipe as a sequence",
-      "alt": "Data → Select columns → Filter rows → Summarize",
-      "explanation": "The native pipe passes its left side into the next call. select() keeps columns, filter() keeps rows, mutate() creates or changes columns, and group_by() defines groups for subsequent computations such as summarise(). Inspect intermediate objects while learning.",
+      "alt": "At which step do you decide which observations remain? The filter card marks the row decision between select and summarize.",
+      "explanation": "At which step do you decide which observations remain? The filter card marks the row decision between select and summarize.\n\nThe native pipe passes its left side into the next call. select() keeps columns, filter() keeps rows, mutate() creates or changes columns, and group_by() defines groups for subsequent computations such as summarise(). Inspect intermediate objects while learning.",
       "number": 18,
       "id": "slide-18",
-      "artwork": "week02-assets/slide-18.svg",
-      "thumb": "week02-assets/slide-18-thumb.png"
+      "artwork": "week02-assets/slide-18-rev.svg",
+      "thumb": "week02-assets/slide-18-rev-thumb.png"
     },
     {
       "title": "Start with the dataset and its provenance",
@@ -225,14 +225,14 @@
       "thumb": "week02-assets/slide-21-thumb.png"
     },
     {
-      "title": "Select columns, then filter rows",
-      "alt": "Track the table shape: select removes columns; filter removes records using a condition. The missing value is a constructed example.",
-      "explanation": "Track the table shape: select removes columns; filter removes records using a condition. The missing value is a constructed example.\n\nMac lecture PDF pp. 8, 42–43; Study Guide: Pipe and core dplyr verbs; handling missingness; Practice Workbook §§12–16, 18. ",
+      "title": "Follow the column. Then follow the row.",
+      "alt": "Constructed records. The blue Site column disappears after select(ID, d13c). The amber row B has a missing carbon value and disappears after filter(!is.na(d13c)). IDs A and C remain.",
+      "explanation": "Constructed records. The blue Site column disappears after select(ID, d13c). The amber row B has a missing carbon value and disappears after filter(!is.na(d13c)). IDs A and C remain.\n\nTrack the table shape: select removes columns; filter removes records using a condition. The missing value is a constructed example.\n\nMac lecture PDF pp. 8, 42–43; Study Guide: Pipe and core dplyr verbs; handling missingness; Practice Workbook §§12–16, 18. ",
       "number": 22,
       "keywords": "V02-06",
       "id": "slide-22",
-      "artwork": "week02-assets/slide-22.svg",
-      "thumb": "week02-assets/slide-22-thumb.png"
+      "artwork": "week02-assets/slide-22-rev.svg",
+      "thumb": "week02-assets/slide-22-rev-thumb.png"
     },
     {
       "title": "A summary needs its denominator",
@@ -276,12 +276,12 @@
     },
     {
       "title": "Exploring and explaining serve different purposes",
-      "alt": "Explore: try and compare · Explain: curate and label",
-      "explanation": "Exploratory plots help you find missingness, anomalies, and candidate patterns. An explanatory plot gives a reader the relevant comparison, units, and context. Keep enough record of exploration to make the final choice inspectable.",
+      "alt": "At what point do you choose a view for the reader? The right branch follows comparison and leads to the labelled display for the reader.",
+      "explanation": "At what point do you choose a view for the reader? The right branch follows comparison and leads to the labelled display for the reader.\n\nExploratory plots help you find missingness, anomalies, and candidate patterns. An explanatory plot gives a reader the relevant comparison, units, and context. Keep enough record of exploration to make the final choice inspectable.",
       "number": 27,
       "id": "slide-27",
-      "artwork": "week02-assets/slide-27.svg",
-      "thumb": "week02-assets/slide-27-thumb.png"
+      "artwork": "week02-assets/slide-27-rev.svg",
+      "thumb": "week02-assets/slide-27-rev-thumb.png"
     },
     {
       "title": "Use inline R for results in sentences",
@@ -305,12 +305,12 @@
     },
     {
       "title": "Diagnose the first error",
-      "alt": "Object missing → check names and execution order · File missing → check project and path · Function missing → check package and spelling",
-      "explanation": "If the Console shows +, check for an unfinished expression such as an unmatched quote or parenthesis. Escape cancels the pending input in RStudio. Resolve the first error before interpreting downstream errors.",
+      "alt": "Which check follows each error message? Each message has an arrow to its first diagnostic check.",
+      "explanation": "Which check follows each error message? Each message has an arrow to its first diagnostic check.\n\nIf the Console shows +, check for an unfinished expression such as an unmatched quote or parenthesis. Escape cancels the pending input in RStudio. Resolve the first error before interpreting downstream errors.",
       "number": 30,
       "id": "slide-30",
-      "artwork": "week02-assets/slide-30.svg",
-      "thumb": "week02-assets/slide-30-thumb.png"
+      "artwork": "week02-assets/slide-30-rev.svg",
+      "thumb": "week02-assets/slide-30-rev-thumb.png"
     },
     {
       "title": "Concept check: where did the object come from?",

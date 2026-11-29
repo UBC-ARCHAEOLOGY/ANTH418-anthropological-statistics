@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960pt" height="540pt" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T19:23:03.702568</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 960 540 
+L 960 0 
+L 0 0 
+z
+" style="fill: #faf8f2"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 62.4 113.4 
+L 897.6 113.4 
+" style="fill: none; stroke: #c4d2ce; stroke-width: 1.5; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 72 183.6 
+L 307.2 183.6 
+" style="fill: none; stroke: #00796f; stroke-width: 4; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 352.32 183.6 
+L 587.52 183.6 
+" style="fill: none; stroke: #255a97; stroke-width: 4; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 632.64 183.6 
+L 867.84 183.6 
+" style="fill: none; stroke: #9a580b; stroke-width: 4; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00796f" x="62.4" y="35.1" transform="rotate(-0 62.4 35.1)">CASE STUDY: EL ARGAR DIETS</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c40" x="62.4" y="89.1" transform="rotate(-0 62.4 89.1)">Audit the observations before summarizing</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00796f" x="62.4" y="504.9" transform="rotate(-0 62.4 504.9)">ANTH418  /  WEEK 4</text>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c40" x="72" y="226.8" transform="rotate(-0 72 226.8)">48 at La Bastida</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c40" x="72" y="329.4" transform="rotate(-0 72 329.4)">52 originally sampled</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c40" x="352.32" y="226.8" transform="rotate(-0 352.32 226.8)">21 at Gatas</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c40" x="352.32" y="329.4" transform="rotate(-0 352.32 329.4)">23 originally sampled</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c40" x="632.64" y="226.8" transform="rotate(-0 632.64 226.8)">69 retained people</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; fill: #172c40" transform="translate(632.64 308.353125)">Check usable values for</text>
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; fill: #172c40" transform="translate(632.64 329.4)">each isotope</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00796f" x="96" y="469.8" transform="rotate(-0 96 469.8)">Knipper et al. (2020)   ·   La Bastida and Gatas</text>
+  </g>
+ </g>
+</svg>

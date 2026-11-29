@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 04   /   DEVIATION BRIDGE</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">From a signed deviation to a standard deviation</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<text x="65" y="181" font-family="Arial" font-size="21" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Vessel thickness · five deviations from the mean: −9, −5, +2, +4, +8 mm</text>
+<line x1="416" y1="216" x2="416" y2="535" stroke="#95aab2" stroke-width="2"/>
+<line x1="791" y1="216" x2="791" y2="535" stroke="#95aab2" stroke-width="2"/>
+<text x="66" y="254" font-family="Arial" font-size="23" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">1  Measure the deviation</text>
+<text x="438" y="254" font-family="Arial" font-size="23" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">2  Square the distance</text>
+<text x="815" y="254" font-family="Arial" font-size="23" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">3  Divide, then take the root</text>
+<line x1="87" y1="402" x2="377" y2="402" stroke="#172c40" stroke-width="2"/>
+<line x1="105" y1="392" x2="105" y2="412" stroke="#172c40" stroke-width="2"/>
+<line x1="352" y1="392" x2="352" y2="412" stroke="#172c40" stroke-width="2"/>
+<line x1="352" y1="359" x2="116.0" y2="359.0" stroke="#245aa0" stroke-width="3"/>
+<polygon points="105,359 118.00,353.00 118.00,365.00" fill="#245aa0"/>
+<text x="228" y="333" font-family="Arial" font-size="27" fill="#245aa0" text-anchor="middle" font-weight="700" xml:space="preserve">−9 mm</text>
+<text x="105" y="434" font-family="Arial" font-size="20" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">−9</text>
+<text x="352" y="434" font-family="Arial" font-size="20" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">0</text>
+<text x="229" y="478" font-family="Arial" font-size="20" fill="#172c40" text-anchor="middle" font-weight="400" xml:space="preserve">Left of the sample mean</text>
+<rect x="536" y="318" width="143" height="143" fill="#e5eefb" stroke="#245aa0"/>
+<text x="608" y="303" font-family="Arial" font-size="20" fill="#245aa0" text-anchor="middle" font-weight="700" xml:space="preserve">9 mm</text>
+<text x="524" y="399" font-family="Arial" font-size="20" fill="#245aa0" text-anchor="end" font-weight="700" xml:space="preserve">9 mm</text>
+<text x="608" y="397" font-family="Arial" font-size="27" fill="#245aa0" text-anchor="middle" font-weight="700" xml:space="preserve">81 mm²</text>
+<text x="608" y="509" font-family="Arial" font-size="22" fill="#172c40" text-anchor="middle" font-weight="700" xml:space="preserve">(−9 mm)² = 81 mm²</text>
+<text x="815" y="302" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Sum all five squares</text>
+<text x="815" y="336" font-family="Arial" font-size="27" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">190 mm²</text>
+<text x="815" y="386" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Divide by n − 1 = 4</text>
+<text x="815" y="420" font-family="Arial" font-size="27" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">47.5 mm²</text>
+<text x="815" y="469" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Take the square root</text>
+<text x="815" y="503" font-family="Arial" font-size="27" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">6.89 mm</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Squaring gives mm²; the square root brings sample SD back to mm.</text>
+<text x="60" y="628" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Next: all five squared deviations in the original bar chart.</text>
+</svg>

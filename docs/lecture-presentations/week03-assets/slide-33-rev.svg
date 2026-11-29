@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 03   /   VISUAL REVISION 33</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Reproduce the calculation and assess the claim</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70.0" y="181" width="324.6666666666667" height="135" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="216" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Reproduce</text>
+<text x="87.0" y="257" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Same data and code</text>
+<line x1="400.6666666666667" y1="248.5" x2="420.6666666666667" y2="248.5" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.6666666666667,248.5 418.67,254.50 418.67,242.50" fill="#172c40"/>
+<rect x="437.6666666666667" y="181" width="324.6666666666667" height="135" fill="#e5eefb" stroke="none"/>
+<text x="454.6666666666667" y="216" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Rerun</text>
+<text x="454.6666666666667" y="257" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Compare computed output</text>
+<line x1="768.3333333333334" y1="248.5" x2="788.3333333333334" y2="248.5" stroke="#172c40" stroke-width="3"/>
+<polygon points="799.3333333333334,248.5 786.33,254.50 786.33,242.50" fill="#172c40"/>
+<rect x="805.3333333333334" y="181" width="324.6666666666667" height="135" fill="#f9edd4" stroke="none"/>
+<text x="822.3333333333334" y="216" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Interpret</text>
+<text x="822.3333333333334" y="257" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Check assumptions</text>
+<rect x="70.0" y="364" width="324.6666666666667" height="135" fill="#e4f2ec" stroke="none"/>
+<text x="87.0" y="399" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Replicate</text>
+<text x="87.0" y="440" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">New observations</text>
+<line x1="400.6666666666667" y1="431.5" x2="420.6666666666667" y2="431.5" stroke="#172c40" stroke-width="3"/>
+<polygon points="431.6666666666667,431.5 418.67,437.50 418.67,425.50" fill="#172c40"/>
+<rect x="437.6666666666667" y="364" width="324.6666666666667" height="135" fill="#e5eefb" stroke="none"/>
+<text x="454.6666666666667" y="399" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Compare</text>
+<text x="454.6666666666667" y="440" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">A similar question</text>
+<line x1="768.3333333333334" y1="431.5" x2="788.3333333333334" y2="431.5" stroke="#172c40" stroke-width="3"/>
+<polygon points="799.3333333333334,431.5 786.33,437.50 786.33,425.50" fill="#172c40"/>
+<rect x="805.3333333333334" y="364" width="324.6666666666667" height="135" fill="#f9edd4" stroke="none"/>
+<text x="822.3333333333334" y="399" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Interpret</text>
+<text x="822.3333333333334" y="440" font-family="Arial" font-size="20" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Evaluate context</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">The first path checks the computation; the second evaluates a claim with new evidence.</text>
+</svg>

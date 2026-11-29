@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect x="0" y="0" width="1200" height="675" fill="#faf8f2" stroke="none"/>
+<text x="60" y="52" font-family="Arial" font-size="18" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">ANTH418   /   WEEK 02   /   VISUAL REVISION 30</text>
+<text x="60" y="114" font-family="Arial" font-size="38" fill="#172c40" text-anchor="start" font-weight="700" xml:space="preserve">Diagnose the first error</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#95aab2" stroke-width="2"/>
+<rect x="70" y="187" width="390" height="86" fill="#e4f2ec" stroke="none"/>
+<text x="87" y="222" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">object not found</text>
+<line x1="475" y1="227" x2="569.0" y2="227.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="580,227 567.00,233.00 567.00,221.00" fill="#172c40"/>
+<rect x="595" y="187" width="535" height="86" fill="#e5eefb" stroke="none"/>
+<text x="612" y="222" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">Check the name and execution order</text>
+<rect x="70" y="297" width="390" height="86" fill="#e5eefb" stroke="none"/>
+<text x="87" y="332" font-family="Arial" font-size="23" fill="#245aa0" text-anchor="start" font-weight="700" xml:space="preserve">cannot open file</text>
+<line x1="475" y1="337" x2="569.0" y2="337.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="580,337 567.00,343.00 567.00,331.00" fill="#172c40"/>
+<rect x="595" y="297" width="535" height="86" fill="#f9edd4" stroke="none"/>
+<text x="612" y="332" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">Check the project root and path</text>
+<rect x="70" y="407" width="390" height="86" fill="#f9edd4" stroke="none"/>
+<text x="87" y="442" font-family="Arial" font-size="23" fill="#854600" text-anchor="start" font-weight="700" xml:space="preserve">could not find function</text>
+<line x1="475" y1="447" x2="569.0" y2="447.0" stroke="#172c40" stroke-width="3"/>
+<polygon points="580,447 567.00,453.00 567.00,441.00" fill="#172c40"/>
+<rect x="595" y="407" width="535" height="86" fill="#e4f2ec" stroke="none"/>
+<text x="612" y="442" font-family="Arial" font-size="23" fill="#006a66" text-anchor="start" font-weight="700" xml:space="preserve">Check spelling and loaded packages</text>
+<line x1="60" y1="563" x2="1140" y2="563" stroke="#95aab2" stroke-width="2"/>
+<text x="60" y="601" font-family="Arial" font-size="19" fill="#172c40" text-anchor="start" font-weight="400" xml:space="preserve">Fix the first error before interpreting later messages.</text>
+</svg>
