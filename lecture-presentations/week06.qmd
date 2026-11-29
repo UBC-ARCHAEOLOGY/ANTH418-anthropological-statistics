@@ -1,0 +1,24 @@
+---
+title: "Week 6 — Data Transformation and Missing Values"
+toc: false
+page-layout: full
+css: viewer.css
+---
+
+```{=html}
+<div class="lecture-viewer" id="lecture-viewer"><p role="status">Loading presentation…</p></div>
+<script type="module">
+import {mount} from "./viewer.js";
+const root = document.getElementById("lecture-viewer");
+try {
+  const response = await fetch("./week06-assets/manifest.json");
+  if (!response.ok) throw new Error(response.statusText);
+  mount(root, await response.json());
+} catch (error) {
+  root.textContent = "The presentation could not load. Serve the site over HTTP and reload.";
+  console.error(error);
+}
+</script>
+```
+
+[Study Guide](../weeks/week06.qmd) · [Practice Workbook](../practice-workbooks/week06.qmd) · [Week 6 readings](../syllabus.qmd#week-6-14-october-2026)

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="921.6" height="518.4" viewBox="0 0 921.6 518.4">
+<rect width="921.6" height="518.4" fill="#faf8f2"/>
+<text x="55" y="31" font-size="12" font-weight="700" font-family="Arial,sans-serif" fill="#087777">ANTH418  /  WEEK 06</text>
+<text x="55" y="70" font-size="25" font-weight="700" font-family="Arial,sans-serif" fill="#17324a">Compare your decision with the feedback</text>
+<rect x="55" y="99" width="812" height="1" fill="#A6B6B5"/>
+<text x="68" y="144" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">A. Raw gaps 8 and 32; log₂ gaps 1 and 1.</text>
+<text x="68" y="190" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">B. B share 30% → 25%; B/C stays 0.60.</text>
+<text x="68" y="236" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">C. A–T2 is a missing cell; B–T2 is a missing expected row.</text>
+<text x="68" y="282" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">D. Mean 8 stays fixed; sample SD falls 4.74 → 4.24.</text>
+<text x="68" y="328" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">E. MAR conditional on material under the stated assumption.</text>
+<text x="68" y="374" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">F. 299/311 and 299/801 answer different descriptive questions.</text>
+<text x="68" y="420" font-size="20" font-weight="400" font-family="Arial,sans-serif" fill="#17324a">G. T4 stays the first documented presence.</text>
+</svg>

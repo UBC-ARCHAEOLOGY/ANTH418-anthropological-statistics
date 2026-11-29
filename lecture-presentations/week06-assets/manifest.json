@@ -1,0 +1,436 @@
+{
+  "number": 6,
+  "title": "Data Transformation and Missing Values",
+  "slideCount": 27,
+  "slides": [
+    {
+      "id": "week06-decisions",
+      "aliases": [
+        "slide-01"
+      ],
+      "number": 1,
+      "title": "Preparation is analysis",
+      "alt": "Preparation is analysis. Inspect the comparison, the observational unit and the meaning of zero. Transformation changes values; exclusion changes membership. Document the choices before inference.",
+      "explanation": "Begin with the comparison, unit of observation, and meaning of zero. Ask whether an operation changes values, membership in the analysis, or uncertainty. Keep a log of decisions so someone else can reproduce the comparison.",
+      "code": "",
+      "keywords": " Opening; Questions; Objectives I.1",
+      "expanded": false,
+      "artwork": "week06-assets/slide-01.svg",
+      "thumb": "week06-assets/slide-01-thumb.png"
+    },
+    {
+      "id": "week06-preserve",
+      "aliases": [
+        "slide-02"
+      ],
+      "number": 2,
+      "title": "Transform the variable and keep the cases",
+      "alt": "Transform the variable and keep the cases. Case  ·  Size  ·  ln(Size) A  ·  5  ·  1.609 B  ·  8  ·  2.079 C  ·  12  ·  2.485 Keep the raw and derived columns keyed by case ID.",
+      "explanation": "Show raw and derived columns keyed by case ID. A function changes the numerical representation of the same observations. Never overwrite the raw value; keep the function, arguments, units and reasons. For the Guide’s illustrative sizes 5, 8, 12, 18, 35, 90, 250, preserve the size column next to its natural log.",
+      "code": "",
+      "keywords": " §1 I.1; II.2",
+      "expanded": false,
+      "artwork": "week06-assets/slide-02.svg",
+      "thumb": "week06-assets/slide-02-thumb.png"
+    },
+    {
+      "id": "week06-diagnose",
+      "aliases": [
+        "slide-03"
+      ],
+      "number": 3,
+      "title": "Diagnose the problem before choosing the function",
+      "alt": "Four constructed panels distinguish a long tail, unusual predictor position, widening residual spread, and a curved outcome relationship.",
+      "explanation": "Read the artwork: Which panel shows a fan rather than a curved average relationship?\n\nUse a histogram for long-tailed shape, influence checks for extreme cases, residual-versus-fitted plots for a fan, and scatterplots for curvature. A log can compress large observations; that alone does not repair leverage, heteroscedasticity or model misspecification. Check the corresponding diagnostic on the transformed scale.",
+      "code": "",
+      "keywords": "W06-Diagnose §2 II.2–3; XVIII.20",
+      "expanded": false,
+      "artwork": "week06-assets/slide-03.svg",
+      "thumb": "week06-assets/slide-03-thumb.png"
+    },
+    {
+      "id": "week06-log-spacing",
+      "aliases": [
+        "slide-04"
+      ],
+      "number": 4,
+      "title": "Same cases, different spacing",
+      "alt": "The same eight IDs have two ordered dot displays; upper raw values crowd toward the right tail, then sit at integer log positions.",
+      "explanation": "Read the artwork: Which raw distances become equal on the log scale?\n\nCompare the aligned case IDs A–H. Values 8, 16, 32, 64 become 3, 4, 5, 6 under log base two. A doubling adds one unit and the ranks are preserved. Axes differ because units change. Interpret effects on a log scale as ratios after back-transforming differences.",
+      "code": "",
+      "keywords": "W06-Transform §§1–3 II.3; III.4",
+      "expanded": false,
+      "artwork": "week06-assets/slide-04.svg",
+      "thumb": "week06-assets/slide-04-thumb.png"
+    },
+    {
+      "id": "week06-domain",
+      "aliases": [
+        "slide-05"
+      ],
+      "number": 5,
+      "title": "Match each function to its domain",
+      "alt": "Four input number lines distinguish included segments and excluded zero, with signed cube root extending into negatives.",
+      "explanation": "Read the artwork: Which functions accept 0?\n\nLog needs x>0 (R returns −Inf at zero and NaN for negative real input). Square root allows zero but excludes negatives. A signed cube root works for every real number. Reciprocal excludes zero; on positive values −1/x preserves rank while 1/x reverses it. Never add a constant just to make a function run without justifying the resulting interpretation and checking sensitivity.",
+      "code": "",
+      "keywords": "W06-Domain §3 III.4; XIX.21",
+      "expanded": false,
+      "artwork": "week06-assets/slide-05.svg",
+      "thumb": "week06-assets/slide-05-thumb.png"
+    },
+    {
+      "id": "week06-power",
+      "aliases": [
+        "slide-06"
+      ],
+      "number": 6,
+      "title": "Search a family with a visible domain",
+      "alt": "Matched axes show labelled lambda curves for Box–Cox and Yeo–Johnson, with the Box–Cox negative half shaded.",
+      "explanation": "Read the artwork: Which family produces values for zero and negative x?\n\nBox–Cox uses (x^λ−1)/λ for positive inputs and log(x) at zero λ. At λ=1 it is x−1; .5 gives 2(sqrt(x)−1); −1 gives 1−1/x. Yeo–Johnson applies power rules to shifted values on both sides of 0, with logarithmic limits; λ=1 is identity. Compare λ based on a diagnostic or model criterion and retain interpretable units. No optimum is estimated in the figure.",
+      "code": "",
+      "keywords": "W06-Power §4 IV.5",
+      "expanded": false,
+      "artwork": "week06-assets/slide-06.svg",
+      "thumb": "week06-assets/slide-06-thumb.png"
+    },
+    {
+      "id": "week06-zscore",
+      "aliases": [
+        "slide-07"
+      ],
+      "number": 7,
+      "title": "Locate zero and one standard deviation",
+      "alt": "Dots for the same eight cases before and after z-scoring keep shape and order on axes with different units.",
+      "explanation": "Read the artwork: Where does the raw mean appear after standardizing?\n\nSubtract the sample mean then divide by sample SD. Mean 0 and SD 1 follow when SD is positive. Positive z means above the mean. Linear rescaling preserves order, shape, and spacing ratios, so skew can persist. A constant variable with SD zero has no defined z-score. Equal weighting in distance-based methods is a consequential choice.",
+      "code": "",
+      "keywords": "W06-Standardize §4 V.6",
+      "expanded": false,
+      "artwork": "week06-assets/slide-07.svg",
+      "thumb": "week06-assets/slide-07-thumb.png"
+    },
+    {
+      "id": "week06-composition",
+      "aliases": [
+        "slide-08"
+      ],
+      "number": 8,
+      "title": "Closing a composition can change every share",
+      "alt": "The same two compositions appear in stacked bars of original units and percentages; only A's absolute amount rises.",
+      "explanation": "Read the artwork: Which parts changed absolutely, and which changed as shares?\n\nCompare parts 20,30,50 and 40,30,50. Only A changes in absolute units, but all shares change. B/C stays 0.6. ALR uses log(part/reference); CLR subtracts the mean log of the strictly positive parts, with coordinate sum zero. Ratios answer relative questions; closure can induce associations. Investigate structural, rounded or below-detection zeros before selecting a zero strategy.",
+      "code": "",
+      "keywords": "W06-Composition §4 extension VI.7",
+      "expanded": false,
+      "artwork": "week06-assets/slide-08.svg",
+      "thumb": "week06-assets/slide-08-thumb.png"
+    },
+    {
+      "id": "week06-transform-practice",
+      "aliases": [
+        "slide-09"
+      ],
+      "number": 9,
+      "title": "Practice a reproducible transformation comparison",
+      "alt": "Practice a reproducible transformation comparison. Inspect → diagnose → transform → compare → document. Make raw, root and log views for the same eight observations. Retain the raw column and label each scale.",
+      "explanation": "Inspect → diagnose → transform → compare → document. Use the same A–H observations in the raw, square-root and log histograms, plus paired strip charts for case spacing. Retain x and read each axis in its own units. Which gap changes if both inputs double? Name the plot, domain and intended use in your report. The integrated activity on page 25 supplies the full conditions; page 26 supplies feedback.",
+      "code": "sizes <- c(5, 8, 12, 18, 35, 90, 250)\nprint(data.frame(size = sizes, ln_size = log(sizes)))\n\nraw <- c(1, 2, 3, 4, 8, 16, 32, 64)\nobservations <- data.frame(id = LETTERS[1:8], raw = raw,\n                           log2_value = log2(raw), root = sqrt(raw),\n                           z = as.numeric(scale(raw)))\nprint(observations)\nop <- par(mfrow = c(1, 3))\nstripchart(raw, xlab = \"Raw value\", pch = 19)\nstripchart(sqrt(raw), xlab = \"Square root\", pch = 19)\nstripchart(log2(raw), xlab = \"Base-two log\", pch = 19)\nhist(raw, breaks = 5, xlab = \"Raw value\", main = \"Raw\")\nhist(sqrt(raw), breaks = 5, xlab = \"Square root\", main = \"Square root\")\nhist(log2(raw), breaks = 5, xlab = \"Base-two log\", main = \"Log base two\")\npar(op)\n\nsigned_cube_root <- function(x) sign(x) * abs(x)^(1/3)\ntest_input <- c(-8, 0, 8)\nprint(data.frame(x = test_input, signed_cube_root = signed_cube_root(test_input)))\nprint(-1 / c(1, 2, 5, 10, 50))\n\npower <- function(x, lambda) {\n  stopifnot(all(x > 0))\n  if (lambda == 0) log(x) else expm1(lambda * log(x)) / lambda\n}\nyeo_johnson <- function(x, lambda) {\n  out <- numeric(length(x))\n  nonnegative <- x >= 0\n  out[nonnegative] <- power(1 + x[nonnegative], lambda)\n  out[!nonnegative] <- -power(1 - x[!nonnegative], 2 - lambda)\n  out\n}\nfor (lambda in c(-1, 0, .5, 1, 2)) {\n  print(list(lambda = lambda, box_cox = power(c(1, 2, 4), lambda),\n             yeo_johnson = yeo_johnson(c(-2, 0, 2), lambda)))\n}\nprint(c(raw_mean = mean(raw), raw_sd = sd(raw),\n        z_mean = mean(observations$z), z_sd = sd(observations$z)))\n\nparts <- rbind(before = c(A = 20, B = 30, C = 50),\n               after = c(A = 40, B = 30, C = 50))\nshares <- 100 * parts / rowSums(parts)\nalr <- log(parts[, c(\"A\", \"B\")] / parts[, \"C\"])\nclr <- log(parts) - rowMeans(log(parts))\nprint(list(shares = shares, alr_with_C_as_reference = alr, clr = clr))\n",
+      "keywords": " §5 and Practice 1 II.3; III Practice 2; IV Practice 3",
+      "expanded": false,
+      "artwork": "week06-assets/slide-09.svg",
+      "thumb": "week06-assets/slide-09-thumb.png"
+    },
+    {
+      "id": "week06-zero",
+      "aliases": [
+        "slide-10"
+      ],
+      "number": 10,
+      "title": "Read zero as a documented result",
+      "alt": "Read zero as a documented result. 0 · measured or documented absence 1 · documented presence in a binary outcome NA · information is unavailable What does a surveyed context with zero bones tell you?",
+      "explanation": "A surveyed context with zero animal bones has a recorded count. An unexamined context has an unknown count. For the binary case 1 means documented presence, 0 documented absence, and NA unknown. The codebook and collection context determine meaning.",
+      "code": "",
+      "keywords": " §6 VII.8",
+      "expanded": false,
+      "artwork": "week06-assets/slide-10.svg",
+      "thumb": "week06-assets/slide-10-thumb.png"
+    },
+    {
+      "id": "week06-count-missing",
+      "aliases": [
+        "slide-11"
+      ],
+      "number": 11,
+      "title": "Count what arithmetic uses",
+      "alt": "A constructed vector of four slots has one marked NA, an NA default mean and an observed-only mean of 7/3.",
+      "explanation": "Read the artwork: Which denominator belongs to the observed-only mean?\n\nWith c(1,2,NA,4), sum() and mean() return NA by default; na.rm=TRUE returns 7 and 7/3. The missing count is 1/4 and the observed mean uses 3 values. Use is.na(), sum(), mean(), colSums(), and complete.cases() for counts or case checks. Equality with NA gives unknown; removing NA does not recover unseen data.",
+      "code": "",
+      "keywords": "W06-NA-Audit §§7–8 VII Practice 5; XVIII.20",
+      "expanded": false,
+      "artwork": "week06-assets/slide-11.svg",
+      "thumb": "week06-assets/slide-11-thumb.png"
+    },
+    {
+      "id": "week06-expected-grid",
+      "aliases": [
+        "slide-12"
+      ],
+      "number": 12,
+      "title": "Find the missing cell and the missing row",
+      "alt": "A three-column alignment compares the planned site-period grid, source cells and completed grid with documented gap labels.",
+      "explanation": "Read the artwork: Which gap exists in the source as a row already?\n\nA–period 2 exists but the measurement is unavailable; B–period 2 is expected and absent from the file. Define the survey grid first. complete() can make the absent row visible; label its provenance. Do not complete impossible combinations or fill an unrecorded cell with zero by default.",
+      "code": "",
+      "keywords": "W06-Missing-Rows §9 VIII.9",
+      "expanded": false,
+      "artwork": "week06-assets/slide-12.svg",
+      "thumb": "week06-assets/slide-12-thumb.png"
+    },
+    {
+      "id": "week06-mechanisms",
+      "aliases": [
+        "slide-13"
+      ],
+      "number": 13,
+      "title": "Ask what predicts missingness",
+      "alt": "Three rows compare whether recorded material and unseen size within material predict missingness.",
+      "explanation": "Read the artwork: Which example makes missingness depend on unseen size after conditioning?\n\nMCAR: a hypothetical random recorder failure independent of outcomes and covariates. MAR: recorder failure depends on observed material, with equal missing rates for all unseen sizes within material. MNAR: within material, small objects are still more likely to be missing. Survey design, preservation, excavation, sampling, historical documentation, literacy, participation and recording practices matter. Patterns in recorded fields can question MCAR; the observed data alone usually cannot distinguish MAR from MNAR.",
+      "code": "",
+      "keywords": "W06-Mechanisms §10 IX.10; Practice 6",
+      "expanded": false,
+      "artwork": "week06-assets/slide-13.svg",
+      "thumb": "week06-assets/slide-13-thumb.png"
+    },
+    {
+      "id": "week06-deletion",
+      "aliases": [
+        "slide-14"
+      ],
+      "number": 14,
+      "title": "Listwise deletion removes measured fields too",
+      "alt": "The table labels A and D as kept and B and C as dropped, with the known fields still visible for comparison.",
+      "explanation": "Read the artwork: What known evidence disappears from the complete-case set?\n\nIn the constructed four-row example, B has a missing count and C has a missing date. Complete-case count plus date retains A and D. Separate observed counts or dates each use 3 rows but different IDs. Listwise deletion changes sample size and may change composition or estimates; validity depends on the target and missingness process. Pairwise estimates may use inconsistent subsets; report n for each.",
+      "code": "x <- c(1, 2, NA, 4)\nprint(list(default_sum = sum(x), default_mean = mean(x),\n           observed_sum = sum(x, na.rm = TRUE), observed_mean = mean(x, na.rm = TRUE),\n           is_missing = is.na(x), missing_n = sum(is.na(x)),\n           missing_share = mean(is.na(x))))\n\nrecords <- data.frame(site = c(\"A\", \"A\", \"B\"), period = c(1L, 2L, 1L),\n                      value = c(12, NA, 15), row_in_source = TRUE)\nexpected <- expand.grid(site = c(\"A\", \"B\"), period = 1:2, stringsAsFactors = FALSE)\ngrid <- merge(expected, records, by = c(\"site\", \"period\"), all.x = TRUE)\ngrid$status <- ifelse(is.na(grid$row_in_source), \"expected row added\",\n                      ifelse(is.na(grid$value), \"explicit missing cell\", \"recorded\"))\nprint(grid)\n\ncases <- data.frame(site = LETTERS[1:4], count = c(12, NA, 0, 8),\n                    date = c(1200, 1250, NA, 1300))\nkeep <- complete.cases(cases[c(\"count\", \"date\")])\nprint(colSums(is.na(cases)))\nprint(cases[keep, ])\nprint(c(count_n = sum(!is.na(cases$count)), date_n = sum(!is.na(cases$date)),\n        joint_n = sum(keep)))\n\nvalue <- c(2, 5, 8, 11, 14, NA)\nobserved <- value[!is.na(value)]\nfilled <- value\nfilled[is.na(filled)] <- mean(observed)\nsummarize <- function(x) c(n = length(x), mean = mean(x), sample_sd = sd(x))\nprint(rbind(observed_only = summarize(observed), mean_filled = summarize(filled)))\n",
+      "keywords": "W06-Deletion §11 X.11",
+      "expanded": false,
+      "artwork": "week06-assets/slide-14.svg",
+      "thumb": "week06-assets/slide-14-thumb.png"
+    },
+    {
+      "id": "week06-single-fill",
+      "aliases": [
+        "slide-15"
+      ],
+      "number": 15,
+      "title": "Mean fill adds a point without adding residual spread",
+      "alt": "The same five observations are plotted on a shared axis; the right panel adds an imputed value at the mean, offset vertically for visibility.",
+      "explanation": "Read the artwork: How can the mean stay fixed while sample SD falls?\n\nFor 2,5,8,11,14 and one unknown, observed-only mean is 8 and sample SD is 4.74. One fill at 8 gives n=6 and SD 4.24: squared deviations stay 90, divisor rises from 4 to 5. A single mean or median fill can distort variance and association and understates uncertainty when treated as observed. A missing-value indicator flags a decision but is not a generic bias correction.",
+      "code": "",
+      "keywords": "W06-Mean-Fill §11 X.12",
+      "expanded": false,
+      "artwork": "week06-assets/slide-15.svg",
+      "thumb": "week06-assets/slide-15-thumb.png"
+    },
+    {
+      "id": "week06-mice",
+      "aliases": [
+        "slide-16"
+      ],
+      "number": 16,
+      "title": "Analyze each completion and then pool",
+      "alt": "One incomplete sample branches to three constructed completions, all use a mean analysis, and converge on one pool.",
+      "explanation": "Read the artwork: Where does uncertainty across the completions enter?\n\nMICE cycles through conditional models for incomplete variables and draws plausible values. Fit the same analysis separately in each completed dataset. Pool estimates and combine within- and between-imputation uncertainty using Rubin’s rules. The figure uses constructed completions to illustrate pooling, not MICE output. Model choice and missingness assumptions matter; Assignment 3 needs no imputation model.\n\nFor the illustration the completed means are 7, 8 and 9. The pooled mean is 8. Within-imputation variance averages 10/3, between-imputation variance is 1, and total variance is 14/3 after the finite-m correction. These tiny data illustrate arithmetic rather than a credible fitted model.",
+      "code": "completed <- cbind(c(4, 8, 12, 4), c(4, 8, 12, 8), c(4, 8, 12, 12))\nQ <- colMeans(completed)\nU <- apply(completed, 2, var) / nrow(completed)\nm <- length(Q)\nW <- mean(U)\nB <- var(Q)\npooled_variance <- W + (1 + 1/m) * B\nprint(list(completed_means = Q, within_variances = U,\n           pooled_mean = mean(Q), pooled_variance = pooled_variance))\n",
+      "keywords": "W06-MICE §11 XI.13",
+      "expanded": false,
+      "artwork": "week06-assets/slide-16.svg",
+      "thumb": "week06-assets/slide-16-thumb.png"
+    },
+    {
+      "id": "week06-seshat-unit",
+      "aliases": [
+        "slide-17"
+      ],
+      "number": 17,
+      "title": "Identify what the teaching file counts",
+      "alt": "Identify what the teaching file counts. Seshat · historical and archaeological evidence Teaching CSV · three aggregate status rows Source frame · 801 observations, with no dates in the teaching file D-PLACE · a separate comparative resource",
+      "explanation": "Seshat standardizes historical information. D-PLACE links cultural, linguistic and environmental sources and is a separate resource. Read the three-row aggregate CSV and its codebook. Each row is a status tally; the underlying units are 801 observations from the documented regression frame, not a count of societies. The CSV lacks dates and case-level predictors.",
+      "code": "",
+      "keywords": " §§12,16 XII.14; XIII.15",
+      "expanded": false,
+      "artwork": "week06-assets/slide-17.svg",
+      "thumb": "week06-assets/slide-17-thumb.png"
+    },
+    {
+      "id": "week06-three-states",
+      "aliases": [
+        "slide-18"
+      ],
+      "number": 18,
+      "title": "Keep unknowns visible in the denominator audit",
+      "alt": "Three directly labelled bars distinguish 299 documented present, 12 documented absent and 490 unknown.",
+      "explanation": "Read the artwork: Which status accounts for most observations?\n\nDocumented present 299, documented absent 12, unknown 490, total 801. Each bar is a distinct outcome state as recorded in the source frame. About 61% are unknown. Keep labels explicit, and ask whether a blank marks an unobserved belief or a negative observation.",
+      "code": "",
+      "keywords": "W06-Seshat-States §§12,17 XIII.15",
+      "expanded": false,
+      "artwork": "week06-assets/slide-18.svg",
+      "thumb": "week06-assets/slide-18-thumb.png"
+    },
+    {
+      "id": "week06-denominators",
+      "aliases": [
+        "slide-19"
+      ],
+      "number": 19,
+      "title": "Change one coding rule and compare",
+      "alt": "Matched proportion bars run from zero to one and show 299/311 (96.1%) and 299/801 (37.3%).",
+      "explanation": "Read the artwork: Which count stays fixed, and what enters the second denominator?\n\nAnalysis A retains unknowns and reports 299/311 among documented states. Analysis B simulates unknown recoded absent, giving 299/801 and 502 coded absences including 490 reassigned unknowns. Beheim’s r=0.97 refers to case-level missingness and recoded absence in the published analysis, not an output required from the three-row CSV or a measure of historical ordering.",
+      "code": "path <- \"assignments/assignment03_seshat_missing/data/seshat_missingness_counts.csv\"\nstates <- read.csv(path)\nn <- setNames(states$count, states$status)\npresent <- n[[\"known_present\"]]\nabsent <- n[[\"known_absent\"]]\nunknown <- n[[\"missing_unknown\"]]\nknown <- present + absent\ntotal <- sum(n)\nprint(states)\nscenarios <- data.frame(\n  rule = c(\"Documented states only\", \"Unknown classified as absent\"),\n  coded_present = present, recorded_absent = absent,\n  unknown_assigned_absent = c(0, unknown),\n  denominator = c(known, total),\n  share = present / c(known, total)\n)\nprint(scenarios)\nbarplot(scenarios$share, names.arg = c(\"Known states\", \"Unknown as absent\"),\n        ylim = c(0, 1), ylab = \"Share coded present\")\ntimeline <- c(NA_integer_, NA_integer_, NA_integer_, 1L)\nassumed <- ifelse(is.na(timeline), 0L, timeline)\nprint(data.frame(period = paste0(\"T\", 1:4), documented = timeline, scenario = assumed))\n",
+      "keywords": "W06-Denominators §§13,15,18 XIV.16; XV.17",
+      "expanded": false,
+      "artwork": "week06-assets/slide-19.svg",
+      "thumb": "week06-assets/slide-19-thumb.png"
+    },
+    {
+      "id": "week06-forward-bias",
+      "aliases": [
+        "slide-20"
+      ],
+      "number": 20,
+      "title": "Recoding adds early zeros without adding earlier evidence",
+      "alt": "A matched T1–T4 timeline shows a constructed documentation row and a row where the same unknowns are relabelled as absence.",
+      "explanation": "Read the artwork: Which time point stays observed and what was added?\n\nRead the same four periods in both rows. The first documented presence stays at T4. The shaded block of earlier values changes from unknown to assumed absence. Especially when later documentation is more complete, this can push an estimated origin forward. The sequence is constructed; it is not a dated Seshat history.",
+      "code": "",
+      "keywords": "W06-Forward-Bias §14 XVI.18",
+      "expanded": false,
+      "artwork": "week06-assets/slide-20.svg",
+      "thumb": "week06-assets/slide-20-thumb.png"
+    },
+    {
+      "id": "week06-published-conditions",
+      "aliases": [
+        "slide-21"
+      ],
+      "number": 21,
+      "title": "Separate the published reanalysis from the classroom tally",
+      "alt": "The published reanalysis table labels two region sets, their assumed onset dates and the contrast reported under each.",
+      "explanation": "Read the artwork: Which onset shift reversed the contrast after excluding regions?\n\nThe retracted 2019 article compared changes in complexity seven centuries before and after first documented presence in 12 regions. Beheim et al. report that moving the assumed onset back 100 years reversed that contrast for the 12-region analysis. In the six-region subset excluding mission/conquest cases, they found no clear difference at the documented date or 100 years earlier; moving it 300 years earlier reversed the original direction. Attribute these model- and subset-dependent results. They do not date first beliefs with certainty or come from either classroom proportion.\n\nThe authors of the retraction note described problems with the original treatment and substantial revisions, while reporting that their revised work still supported their interpretation. Our classroom comparison addresses sensitivity to coding, and leaves the historical question open.",
+      "code": "",
+      "keywords": "W06-Conditions §§13–15,19 XVI.18; XVII.19",
+      "expanded": false,
+      "artwork": "week06-assets/slide-21.svg",
+      "thumb": "week06-assets/slide-21-thumb.png"
+    },
+    {
+      "id": "week06-two-versions",
+      "aliases": [
+        "slide-22"
+      ],
+      "number": 22,
+      "title": "Keep the original and the scenario side by side",
+      "alt": "Keep the original and the scenario side by side. Keep the original three-state tally. Build a second scenario with an explicit coding rule. Compare denominators, then describe sensitivity.",
+      "explanation": "Make two analytical versions without altering source data. In the aggregate file this means a separate scenario tally; with individual records use a separate field and preserve the status code. A large change demonstrates sensitivity to this choice. A small change supports robustness only across the specified choices.",
+      "code": "",
+      "keywords": " §§15–18; Practice 2 XII–XV; XVII.19",
+      "expanded": false,
+      "artwork": "week06-assets/slide-22.svg",
+      "thumb": "week06-assets/slide-22-thumb.png"
+    },
+    {
+      "id": "week06-debug",
+      "aliases": [
+        "slide-23"
+      ],
+      "number": 23,
+      "title": "Audit every preparation decision",
+      "alt": "Audit every preparation decision. Check domains, original variables and missingness. Record every exclusion or recoding and its denominator. Try another defensible rule and check what changes.",
+      "explanation": "Check Q–Q plots, histograms and missingness maps as relevant. Catch invalid log inputs, NA equality, indiscriminate replacement, dropped rows without n, claimed recovery of missing values by MICE and inferred chronology from a descriptive comparison. Record the variable definitions, domain, exclusions, rationale and code.",
+      "code": "",
+      "keywords": " Checklist XVIII.20; XIX.21",
+      "expanded": false,
+      "artwork": "week06-assets/slide-23.svg",
+      "thumb": "week06-assets/slide-23-thumb.png"
+    },
+    {
+      "id": "week06-assignment",
+      "aliases": [
+        "slide-24"
+      ],
+      "number": 24,
+      "title": "Make the evidence trail reproducible",
+      "alt": "Make the evidence trail reproducible. Define the source unit and the three evidence states. Show the status audit and two scenarios with their denominators. Explain the change and write a bounded conclusion. Submit a reproducible Quarto workflow.",
+      "explanation": "Report status definitions, inspected source, denominator of each summary and what changed. Show three states before running the recoding comparison. Submit reproducible Quarto work. No formal tests, reconstruction of case histories, regression, or multiple imputation required from the supplied counts.",
+      "code": "",
+      "keywords": " §§16–19 XX.22; XXI",
+      "expanded": false,
+      "artwork": "week06-assets/slide-24.svg",
+      "thumb": "week06-assets/slide-24-thumb.png"
+    },
+    {
+      "id": "week06-practice",
+      "aliases": [
+        "slide-25"
+      ],
+      "number": 25,
+      "title": "Work the checks before seeing feedback",
+      "alt": "Work the checks before seeing feedback. A. Compare raw and log₂ gaps for two doublings. B. Reclose two compositions and check B/C. C. Identify the missing cell and expected row. D. Compare n, mean and sample SD before and after mean fill. E. Identify the conditional missingness mechanism. F. Compare Seshat denominators under two coding rules. G. Identify which timeline entries are evidence or assumptions.",
+      "explanation": "Work individually with the complete prompts and data in the companion. Pause before the next page. Ask students to cite the values, denominator or assumption they used for each answer.\n\nA. The eight constructed values are 1, 2, 3, 4, 8, 16, 32, 64. Compare the gaps 8→16 and 32→64 first in raw units and then in log base two. Which scale makes these doublings equally spaced? Say whether the same log is defined at 0.\n\nB. For the constructed parts (A,B,C) = (20,30,50) and (40,30,50), assume the same absolute units and reclose each vector to 100%. Does B's share stay the same? Calculate B/C before and after. What does CLR require if any part is zero?\n\nC. The schedule calls for A and B in both T1 and T2. The file lists A–T1 = 12, A–T2 = NA and B–T1 = 15. Identify the missing cell and the missing row. Distinguish an unknown observation from a reported zero.\n\nD. Compare observed-only and mean-fill versions of (2,5,8,11,14,NA). Use the mean of the five observed values to fill the sixth. Give n, mean and sample SD for each. Assume no other fields govern case selection. Why can the two sample SDs differ with the same mean?\n\nE. A recorder fails more often for clay than stone. Within the same recorded material, suppose the failure probability does not vary with the unseen object size. For the given variables, which mechanism does the assumption illustrate? What condition would make it MNAR?\n\nF. The Seshat teaching file counts 299 recorded presences, 12 recorded absences and 490 unknowns. Compute the presence share among documented states and the share under an assumption that unknowns count as absence. Give each denominator and state whether either share estimates historical onset.\n\nG. The constructed series is (NA,NA,NA,1) for T1–T4. Replace early NA with 0 in a separate scenario. Which first event remains observed? What historical claim does the new row appear to add, and which part is an assumption?",
+      "code": "",
+      "keywords": " §§3–5,7–11,13–19 III–XI; XIII–XX",
+      "expanded": true,
+      "artwork": "week06-assets/slide-25.svg",
+      "thumb": "week06-assets/slide-25-thumb.png"
+    },
+    {
+      "id": "week06-reveal",
+      "aliases": [
+        "slide-26"
+      ],
+      "number": 26,
+      "title": "Compare your decision with the feedback",
+      "alt": "Compare your decision with the feedback. A. Raw gaps 8 and 32; log₂ gaps 1 and 1. B. B share 30% → 25%; B/C stays 0.60. C. A–T2 is a missing cell; B–T2 is a missing expected row. D. Mean 8 stays fixed; sample SD falls 4.74 → 4.24. E. MAR conditional on material under the stated assumption. F. 299/311 and 299/801 answer different descriptive questions. G. T4 stays the first documented presence.",
+      "explanation": "Reveal the reasoning after students have committed to answers. Ask for one alternative treatment and the evidence needed to defend it.\n\nA. The raw gaps are 8 and 32; both log₂ gaps are 1. A real-valued log requires positive input. R returns negative infinity at 0, which is outside the finite log domain.\n\nB. B falls from 30% to 25%; B/C is 0.60 before and after. CLR takes logarithms of all components, so the starting composition must have strictly positive parts. Investigate the source of a zero first.\n\nC. A–T2 is an explicitly missing cell; B–T2 is an implicitly missing expected row. Completing the grid can make B–T2 visible as NA. Neither gap is evidence for zero.\n\nD. Observed-only n=5, mean=8, SD≈4.74; mean-fill n=6, mean=8, SD≈4.24. The added 8 contributes zero squared deviation. The sample-variance divisor rises from 4 to 5.\n\nE. This illustrates MAR conditional on recorded material. It would be MNAR if, within material, failure still depended on the unseen size under the proposed model. The observed data alone need not distinguish those mechanisms.\n\nF. The documented share is 299/311 ≈ 96.1%. The second is 299/801 ≈ 37.3%; its denominator includes all 490 reassigned unknowns and 12 actual recorded absences. These are descriptive proportions under specified rules. The aggregate data have no history or dates with which to estimate onset.\n\nG. T4 stays the first documented presence. The new row looks like a switch from absence to presence, but its early zeros are imposed by the scenario.",
+      "code": "",
+      "keywords": " §§3–5,7–11,13–19 III–XI; XIII–XX",
+      "expanded": true,
+      "artwork": "week06-assets/slide-26.svg",
+      "thumb": "week06-assets/slide-26-thumb.png"
+    },
+    {
+      "id": "week06-exit",
+      "aliases": [
+        "slide-27"
+      ],
+      "number": 27,
+      "title": "Explain what changed and what remains unknown",
+      "alt": "Explain what changed and what remains unknown. Name a preparation decision. Explain which values or cases changed. Report both versions and say what remains uncertain.",
+      "explanation": "Exit check: name a decision, explain which values or cases changed, report both versions, and say what remains uncertain. Return to the opening question: how can a visible and reproducible preparation pathway change what you would infer?",
+      "code": "",
+      "keywords": " Takeaways; Checklist XXI; Final challenge",
+      "expanded": false,
+      "artwork": "week06-assets/slide-27.svg",
+      "thumb": "week06-assets/slide-27-thumb.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Transformations",
+      "start": 1
+    },
+    {
+      "title": "Missing evidence",
+      "start": 10
+    },
+    {
+      "title": "Deletion and imputation",
+      "start": 14
+    },
+    {
+      "title": "Seshat coding sensitivity",
+      "start": 17
+    },
+    {
+      "title": "Practice and feedback",
+      "start": 25
+    }
+  ],
+  "pdf": "week06-assets/week06-visual-master.pdf",
+  "pdfFilename": "ANTH418_Week06.pdf"
+}

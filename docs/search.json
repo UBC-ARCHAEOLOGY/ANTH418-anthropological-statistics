@@ -5310,7 +5310,7 @@
     "href": "lecture-presentations/index.html",
     "title": "Lecture Presentations",
     "section": "",
-    "text": "Week 1 — Introduction: Why Quantitative Anthropology?\nWeek 2 — Using R, RStudio, and Quarto\nWeek 3 — Measurement and Research Design\nWeek 4 — Measures of Central Tendency and Dispersion\nWeek 5 — Exploratory Data Analysis and Visualization\nWeek 6 — Transformations, Missing Values, and Analytical Decisions · Pending review\nWeek 7 — Probability, Sampling, and Sampling Distributions · Pending review\nWeek 8 — Confidence Intervals and Hypothesis Testing · Pending review\nWeek 9 — Comparing Two Groups: t-tests · Pending review\nWeek 10 — Midterm Break · Midterm break\nWeek 11 — Chi-Square and Tests of Proportions · Pending review\nWeek 12 — Analysis of Variance · Pending review\nWeek 13 — Measures of Association · Pending review\nWeek 14 — Regression Analysis · Pending review\n\n\n\n\n Back to top"
+    "text": "Week 1 — Introduction: Why Quantitative Anthropology?\nWeek 2 — Using R, RStudio, and Quarto\nWeek 3 — Measurement and Research Design\nWeek 4 — Measures of Central Tendency and Dispersion\nWeek 5 — Exploratory Data Analysis and Visualization\nWeek 6 — Transformations, Missing Values, and Analytical Decisions\nWeek 7 — Probability, Sampling, and Sampling Distributions · Pending review\nWeek 8 — Confidence Intervals and Hypothesis Testing · Pending review\nWeek 9 — Comparing Two Groups: t-tests · Pending review\nWeek 10 — Midterm Break · Midterm break\nWeek 11 — Chi-Square and Tests of Proportions · Pending review\nWeek 12 — Analysis of Variance · Pending review\nWeek 13 — Measures of Association · Pending review\nWeek 14 — Regression Analysis · Pending review\n\n\n\n\n Back to top"
   },
   {
     "objectID": "lecture-presentations/week02.html",
@@ -5339,5 +5339,12 @@
     "title": "Week 5 — Exploratory Data Analysis and Visualization",
     "section": "",
     "text": "Loading presentation…\n\nStudy Guide · Practice Workbook · Week 5 readings\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "lecture-presentations/week06.html",
+    "href": "lecture-presentations/week06.html",
+    "title": "Week 6 — Data Transformation and Missing Values",
+    "section": "",
+    "text": "Loading presentation…\n\nStudy Guide · Practice Workbook · Week 6 readings\n\n\n\n Back to top"
   }
 ]
