@@ -42,6 +42,7 @@ project:
     - practice-workbooks/week11.qmd
     - practice-workbooks/week12.qmd
     - practice-workbooks/week13.qmd
+    - practice-workbooks/week14.qmd
     - assignments/index.qmd
     - assignments/assignment01_knipper_descriptive/assignment01_knipper_descriptive.qmd
     - assignments/assignment02_kinbank_visualization/assignment02_kinbank_visualization.qmd
@@ -84,6 +85,7 @@ project:
     - downloads/practice-workbooks/ANTH418_Week11_Practice.zip
     - downloads/practice-workbooks/ANTH418_Week12_Practice.zip
     - downloads/practice-workbooks/ANTH418_Week13_Practice.zip
+    - downloads/practice-workbooks/ANTH418_Week14_Practice.zip
 
 website:
   title: "ANTH418: Anthropological Statistics"
@@ -175,6 +177,9 @@ website:
 
           - href: practice-workbooks/week13.qmd
             text: "Week 13 — Measures of Association"
+
+          - href: practice-workbooks/week14.qmd
+            text: "Week 14 — Regression Analysis"
 
       - href: assignments/index.qmd
         text: Assignments

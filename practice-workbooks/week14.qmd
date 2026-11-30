@@ -1,0 +1,340 @@
+---
+title: "ANTH418 Week 14 Practice Workbook"
+subtitle: "Regression Analysis"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+execute:
+  echo: true
+  message: false
+---
+
+::: {.callout-tip title="Start here — download the editable workbook"}
+This webpage is the rendered version of an **editable Quarto workbook**.
+
+1. [**Download Week 14 Practice Package (.zip)**](../downloads/practice-workbooks/ANTH418_Week14_Practice.zip) and unzip it.
+2. Open **week14-practice.qmd** in RStudio. Keep the **data** folder beside it.
+3. Work in order. For each exercise, **predict → run → inspect → explain**.
+4. Write your explanations in the QMD, render as you go, and finish with the **Clean Render Test**.
+:::
+
+# How to use this workbook
+
+**Monday, 7 December 2026**
+
+Read the [Week 14 Study Guide](../weeks/week14.qmd) for the concepts. This workbook follows the applied workflow of [Assignment 10 — Predicting Flake Mass](../assignments/assignment10_flake_regression/assignment10_flake_regression.qmd).
+
+All measurements and calculations in the workbook use **fictional experimental flakes**. Each row represents one flake. Blank entries are intentional. Use the exercise data for practice and open Assignment 10 separately for your assignment.
+
+# Learning objectives
+
+- Audit paired measurements and distinguish a predictor, a response, a fitted value, and a residual.
+- Fit a simple regression and interpret slope, uncertainty, and $R^2$ on the fitted scale.
+- Interpret a log-response slope as a ratio of fitted geometric means.
+- Diagnose model fit, distinguish mean-response and individual prediction intervals, and assess extrapolation and archaeological transfer.
+
+# Movement I — From Correlation to a Fitted Line
+
+## 1. Inspect the paired flake measurements
+
+**Predict.** What does one row represent? If one thickness is missing and one mass is missing, how can you tell how many complete pairs remain?
+
+```{r}
+library(ggplot2)
+
+data_path <- "data/fictional_flakes.csv"
+if (!file.exists(data_path)) {
+  data_path <- "data/week14/fictional_flakes.csv"
+}
+flakes <- read.csv(data_path, na.strings = c("", "NA"))
+measurements <- c("mean_thickness", "weight")
+
+str(flakes)
+c(missing_ids = sum(is.na(flakes$flake_id) | flakes$flake_id == ""),
+  duplicate_ids = sum(duplicated(flakes$flake_id)))
+colSums(is.na(flakes[measurements]))
+
+complete <- complete.cases(flakes[measurements])
+pairs <- flakes[complete, ]
+stopifnot(all(is.finite(pairs$mean_thickness)),
+          all(is.finite(pairs$weight) & pairs$weight > 0))
+pairs$log_weight <- log10(pairs$weight)
+rownames(pairs) <- pairs$flake_id
+
+c(records = nrow(flakes), complete_pairs = nrow(pairs))
+summary(pairs[c("weight", "mean_thickness", "log_weight")])
+```
+
+### Practice 1
+
+Report the unit of analysis, the units of mean thickness and recorded mass, the number of missing values in each measurement, and the number of complete pairs. Identify the excluded records by flake ID. Explain why the model checks masses before taking logarithms and why separate summaries of the two columns cannot replace matching rows.
+
+## 2. Choose a response and inspect the scatterplot
+
+**Predict.** Pearson’s $r$ stays the same when you exchange the variables. What question would the regression answer if you swapped thickness and log mass?
+
+```{r}
+#| label: fig-thickness-scatter
+#| fig-cap: "Fictional paired measurements before fitting a line."
+#| fig-alt: "Log mass generally increases with thickness. One point sits well to the right of the main cluster."
+#| fig-width: 7
+#| fig-height: 4.3
+
+scatter <- ggplot(pairs, aes(mean_thickness, log_weight)) +
+  geom_point(colour = "#214b5a", size = 2.6) +
+  labs(x = "Mean thickness (mm)", y = expression(log[10]*"(mass in g)")) +
+  theme_minimal(base_size = 14)
+scatter
+```
+
+**Inspect before continuing.** Write down the direction, whether the relationship looks roughly straight, how the vertical spread varies, and any observations you would investigate. Then predict where the confidence band will be narrowest.
+
+```{r}
+#| label: fig-mean-band
+#| fig-cap: "Fictional fitted line and pointwise 95% confidence band for the mean log response. W08 is labelled for the residual exercise."
+#| fig-alt: "A rising straight line and shaded mean-response confidence band. W08 is above the fitted line."
+#| fig-width: 7
+#| fig-height: 4.3
+
+example_flake <- pairs[pairs$flake_id == "W08", ]
+
+scatter +
+  geom_smooth(method = "lm", formula = y ~ x, level = 0.95,
+              colour = "#214b5a", fill = "#9bc1cc") +
+  geom_point(data = example_flake, shape = 1, size = 3.5, colour = "#9c482c") +
+  geom_text(data = example_flake, aes(label = flake_id),
+            vjust = -0.9, colour = "#9c482c")
+```
+
+### Practice 2
+
+State the response and predictor, then explain what the line estimates at a fixed thickness. Locate the narrowest part of the band. Explain why a point outside the band need not be an unusual individual flake.
+
+## 3. Connect least squares to one residual
+
+**Predict.** From the position of W08 in the fitted plot, predict the sign of its residual.
+
+```{r}
+example_flake[c("flake_id", "mean_thickness", "weight", "log_weight")]
+```
+
+### Practice 3
+
+Mark the observed response and the fitted response you would read from the line at W08’s thickness. Sketch the vertical segment between them. Explain why squaring the residuals prevents positive and negative differences from cancelling. Least squares chooses the line that minimizes the sum of those squares on the **log-mass scale**. Record your prediction and return to W08 after fitting the model.
+
+# Movement II — Fit, Transform, and Diagnose
+
+## 4. Fit the model and check the hand calculation
+
+**Predict.** What sign should the slope have? Compare zero thickness with the values on the plot. How would that affect your interpretation of the intercept?
+
+```{r}
+fit <- lm(log_weight ~ mean_thickness, data = pairs, na.action = na.fail)
+fit_summary <- summary(fit)
+
+nobs(fit)
+range(pairs$mean_thickness)
+coef(fit_summary)
+confint(fit, "mean_thickness", level = 0.95)
+pearson <- with(pairs, cor(mean_thickness, log_weight))
+c(pearson_squared = pearson^2, model_R_squared = fit_summary$r.squared)
+all.equal(pearson^2, fit_summary$r.squared)
+```
+
+**Return to W08.** Use the numbers in the coefficient table and W08’s measured thickness to calculate $b_0+b_1x$ by hand. Subtract it from the observed log mass and square the difference before checking below.
+
+```{r}
+b0 <- unname(coef(fit)["(Intercept)"])
+b1 <- unname(coef(fit)["mean_thickness"])
+hand_fitted <- b0 + b1 * example_flake$mean_thickness
+hand_residual <- example_flake$log_weight - hand_fitted
+
+round(c(observed = example_flake$log_weight, fitted = hand_fitted,
+        residual = hand_residual, squared_residual = hand_residual^2), 5)
+all.equal(hand_fitted, unname(fitted(fit)["W08"]))
+all.equal(hand_residual, unname(residuals(fit)["W08"]))
+```
+
+### Practice 4
+
+Report $n$, the intercept and slope, the slope’s 95% confidence interval and two-sided p-value, and $R^2$. Interpret the slope in log₁₀-mass units per millimetre. Explain what the slope interval and p-value say under the model assumptions, and why the intercept at 0 mm has limited physical meaning. Give the sign and meaning of W08’s residual. Explain why the squared Pearson correlation and $R^2$ agree here, and name the response scale to which $R^2$ refers.
+
+## 5. Interpret the slope in grams through a ratio
+
+**Predict.** A straight line adds $b_1$ on the log scale for each additional millimetre. On the original scale, will the fitted change be a fixed difference in grams or a fixed ratio?
+
+```{r}
+factor_per_mm <- 10^b1
+c(factor_per_mm = factor_per_mm,
+  percent_change = (factor_per_mm - 1) * 100)
+```
+
+### Practice 5
+
+Write both a multiplicative and a percentage interpretation for two flakes differing by one millimetre in mean thickness. Exponentiating the mean of the logs gives a geometric mean on the mass scale. Explain why the resulting ratio compares fitted geometric-mean masses and why estimating the **conditional arithmetic mean** needs information about variability on the log scale and an appropriate retransformation method.
+
+## 6. Diagnose the line and check the effect of a distant flake
+
+**Predict.** Sketch how a curve and a widening funnel would each look in the residuals-versus-fitted plot. Which one would make you question the fitted mean function?
+
+```{r}
+#| label: fig-residuals
+#| fig-cap: "Residuals versus fitted values. Does the centre or spread of the residual cloud change?"
+#| fig-alt: "Residuals lie on both sides of zero over the fitted log-mass range, with a negative residual for the rightmost flake."
+#| fig-width: 7
+#| fig-height: 4.6
+
+plot(fit, which = 1, pch = 16, col = "#214b5a", sub.caption = "")
+```
+
+**Predict.** Where would much heavier tails than a normal distribution show up in a Q–Q plot?
+
+```{r}
+#| label: fig-qq
+#| fig-cap: "Normal Q–Q plot. How closely do standardized residuals follow the reference line, especially at the ends?"
+#| fig-alt: "Standardized residuals plotted against theoretical normal quantiles, with a reference line."
+#| fig-width: 7
+#| fig-height: 4.6
+
+plot(fit, which = 2, pch = 16, col = "#214b5a", sub.caption = "")
+```
+
+**Predict.** Which flake is likely to have high leverage because of its thickness? Which part of this plot shows unusual log mass given thickness?
+
+```{r}
+#| label: fig-leverage
+#| fig-cap: "Residuals versus leverage. Dashed curves mark Cook’s distance levels 0.5 and 1."
+#| fig-alt: "Standardized residuals plotted against leverage, with a separated high-leverage point and dashed Cook’s distance contours."
+#| fig-width: 7
+#| fig-height: 4.6
+
+plot(fit, which = 5, pch = 16, col = "#214b5a",
+     sub.caption = "", cook.levels = c(0.5, 1))
+```
+
+A large residual is a large vertical discrepancy. High leverage comes from an unusual predictor value. Influence means that leaving a point out materially changes the fit. Cook’s distance helps identify records worth investigating.
+
+**Predict.** Look at W17’s position relative to the other flakes. Would leaving it out steepen or flatten the line? This comparison shows how sensitive the fitted line is to one observation.
+
+```{r}
+#| label: fig-sensitivity
+#| fig-cap: "Sensitivity comparison. The dashed fit omits W17 and is drawn only over the retained flakes’ thickness range."
+#| fig-alt: "The solid and dashed regression lines differ, especially toward the thick end. W17 is marked at the far right."
+#| fig-width: 7
+#| fig-height: 4.6
+
+fit_without_w17 <- update(fit, subset = flake_id != "W17")
+rbind(all_complete_pairs = coef(fit),
+      without_W17 = coef(fit_without_w17))
+
+pairs_without_w17 <- pairs[pairs$flake_id != "W17", ]
+distant_flake <- pairs[pairs$flake_id == "W17", ]
+scatter +
+  geom_smooth(aes(linetype = "All complete pairs"), method = "lm",
+              formula = y ~ x, se = FALSE, colour = "#214b5a") +
+  geom_smooth(data = pairs_without_w17, aes(linetype = "Without W17"),
+              method = "lm", formula = y ~ x, se = FALSE, colour = "#9c482c") +
+  geom_text(data = distant_flake, aes(label = flake_id), hjust = 1.3) +
+  scale_linetype_manual(values = c("All complete pairs" = "solid",
+                                   "Without W17" = "dashed")) +
+  labs(linetype = NULL) +
+  theme(legend.position = "bottom")
+```
+
+### Practice 6
+
+Describe each diagnostic in one sentence. Explain how visible curvature, changing spread, or a substantial departure in the Q–Q tails would affect your interpretation of the fitted mean or its usual intervals. Report how the slope changes without W17 and what evidence, such as a documented measurement error, would justify excluding a real flake. Flakes from one knapping sequence can share material and production conditions. Explain why these plots cannot establish independent errors and what sequence information you would request. Use the **full fit** in the remaining exercises.
+
+# Movement III — Prediction, Explanation, and Archaeological Transfer
+
+## 7. Compare two interval targets at one thickness
+
+**Predict.** At 8 mm, should the interval for the mean log mass and the interval for one comparable new flake share a centre? Which interval should be wider?
+
+```{r}
+in_range <- data.frame(mean_thickness = 8)
+mean_log <- predict(fit, newdata = in_range, interval = "confidence", level = 0.95)
+new_log <- predict(fit, newdata = in_range, interval = "prediction", level = 0.95)
+
+round(rbind(mean_log_mass = mean_log[1, ],
+            new_flake_log_mass = new_log[1, ]), 5)
+all.equal(mean_log[1, "fit"], new_log[1, "fit"])
+c(mean_width = unname(diff(mean_log[1, c("lwr", "upr")])),
+  individual_width = unname(diff(new_log[1, c("lwr", "upr")])))
+```
+
+### Practice 7
+
+Report the shared fitted centre, label the target and the log₁₀ mass scale of each interval, and compare their widths. Explain the extra source of variability in the individual interval. Relate the mean interval here to the shaded band in Exercise 2.
+
+## 8. Decide where prediction is supported
+
+**Predict.** Put 21 mm on the workbook’s thickness axis. Will the regression equation evaluate there? What evidence supports its use at that thickness?
+
+```{r}
+thickness_range <- range(pairs$mean_thickness)
+proposed_thickness <- 21
+thickness_range
+data.frame(proposed_mm = proposed_thickness,
+           outside_observed_range = proposed_thickness < thickness_range[1] |
+             proposed_thickness > thickness_range[2])
+```
+
+### Practice 8
+
+Flag whether this proposed prediction is extrapolation. Explain what the residuals and $R^2$ reveal about the fitted flakes and how you would check errors on genuinely new flakes. Give one way that raw material, reduction technique, or retouch could change the quality of prediction on another assemblage.
+
+## 9. Return to the archaeological question
+
+**Predict.** If retouch altered part of an artefact used to estimate original mass, what would you need to know before trusting the estimate?
+
+Bustos-Pérez and Baena used multiple measurements to predict flake mass in their experimental study. [Assignment 10](../assignments/assignment10_flake_regression/assignment10_flake_regression.qmd) uses mean thickness as a single predictor. Review the case discussion in the [Week 14 Study Guide](../weeks/week14.qmd) and consider what measurements would survive retouch.
+
+### Practice 9
+
+Name an independent line of evidence that would support a claim about production or retouch, such as a controlled knapping and resharpening experiment or measurements on comparable intact pieces. Explain why a useful prediction from thickness cannot establish that thickness alone determines mass.
+
+# Conceptual debugging
+
+## 10. Diagnose and rewrite each claim
+
+1. “The slope is an increase in grams per millimetre.” What is the response scale used to fit the line?
+2. “The $R^2$ describes the fraction of variation in raw mass accounted for by thickness.” Which measurements supplied the total sum of squares?
+3. “The shaded confidence band contains 95% of individual flakes at any thickness.” What does the band estimate?
+4. “W17 has high leverage, so delete it.” How would you check its influence and decide whether omission is justified?
+5. “A high in-sample $R^2$ means this line will predict accurately in a new assemblage.” What new data and error checks would support that claim?
+
+# Integrated fictional analysis
+
+## 11. Write a short analysis in Assignment 10 order
+
+Use only the workbook’s fictional CSV and write a concise analysis.
+
+1. Identify the unit, complete pairs, and transformation. Describe the scatterplot and fitted mean-response band.
+2. Fit the simple model. Report $n$, the slope and its uncertainty, $R^2$, and one residual. Explain the intercept in light of the observed range.
+3. Interpret the slope as a difference in fitted geometric-mean mass per millimetre.
+4. Discuss the three diagnostics and the sensitivity comparison. Identify a limitation of the independence check.
+5. Compare the two interval targets, flag extrapolation, and give one requirement for archaeological transfer and one limit on causal explanation.
+
+# Mastery checklist
+
+- [ ] I can keep paired measurements together and validate the response before transformation.
+- [ ] I can interpret a fitted value, a signed residual, and the least-squares criterion.
+- [ ] I can report the slope, its uncertainty, and $R^2$ on the fitted scale.
+- [ ] I can explain the slope as a ratio of fitted geometric means.
+- [ ] I can distinguish shape, spread, leverage, and influence in the diagnostic plots.
+- [ ] I can distinguish the two interval targets and judge whether an extrapolation or transfer claim is supported.
+
+# Final challenge — explain the workflow without code
+
+In one paragraph, explain to a classmate why you inspect paired measurements before fitting, what the slope and residuals tell you, and how you decide whether a prediction for an archaeological flake is defensible. Use the response scale and interval target explicitly.
+
+# Clean Render Test
+
+1. Save the QMD. In the extracted workbook folder, confirm that **data/fictional_flakes.csv** is present beside the QMD in the **data** directory.
+2. In RStudio choose **Session → Restart R**. Render the entire QMD without manually creating objects in the Console.
+3. Open the HTML and check that the audit, model output, confidence band, diagnostics, and interval comparison appear. Check that your written explanations are visible.
+4. If rendering fails, trace the first missing object to its chunk or check the data path before rerunning.
