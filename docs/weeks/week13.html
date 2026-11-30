@@ -362,6 +362,7 @@ window.Quarto = {
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p><strong>30 November and 2 December 2026</strong></p>
+<p>In <a href="../weeks/week12.html">Week 12</a>, we used ANOVA to compare a numerical measurement across groups. This week, both measurements vary along a numerical scale. We keep them paired by observation and ask how they vary together across the sites.</p>
 <p>Kukui nutshell survives in Hawaiian archaeological deposits. Could the carbon-isotope composition of the shell help reconstruct the conditions in which the tree grew? Lincoln et al.&nbsp;(2018) start with modern samples from Hawaiʻi Island. They compare isotope values with elevation and rainfall, then ask why a pattern visible at wetter sites weakens when drier sites are included.</p>
 <p>This week we <strong>identify the pairs → inspect a scatterplot → choose and calculate a measure → interpret the evidence</strong>. The kukui study connects those steps to <a href="../assignments/assignment09_kukui_correlation/assignment09_kukui_correlation.html">Assignment 9 — Hawaiian Kukui Isotopes</a>. The R workflow uses fictional measurements.</p>
 </section>
@@ -559,16 +560,36 @@ sample estimates:
 -0.8733463 </code></pre>
 </div>
 </div>
-<p>In this example, wetter sites tend to have lower δ¹³C values. Both coefficients describe a downward tendency, and the two squared values agree because the model fits a single predictor and an intercept to the same pairs. Read the confidence interval and p-value from the Pearson test in the context of the ten pairs and the assumptions above.</p>
+<p>In this example, wetter sites tend to have lower δ¹³C values. Both coefficients describe a downward tendency, and the two squared values agree because the model fits a single predictor and an intercept to the same pairs. For the ten fictional pairs, the estimated Pearson correlation is −0.873 and the approximate 95% confidence interval for the population correlation is −0.970 to −0.541. Under the model assumptions, the interval supports a negative linear association while leaving a range of magnitudes plausible. If the population correlation were zero, a test statistic at least as extreme as the observed one in either direction would occur about 0.096% of the time (<span class="math inline">\(p = 0.00096\)</span>). This gives evidence against zero linear correlation under the model.</p>
 </section>
 <section id="check-the-effect-of-a-distant-point" class="level3">
 <h3 class="anchored" data-anchor-id="check-the-effect-of-a-distant-point">Check the effect of a distant point</h3>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>with_extra <span class="ot">&lt;-</span> <span class="fu">rbind</span>(pairs, <span class="fu">data.frame</span>(<span class="at">site =</span> <span class="st">"K"</span>, <span class="at">rainfall =</span> <span class="dv">2400</span>, <span class="at">d13c =</span> <span class="sc">-</span><span class="dv">21</span>))</span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">original =</span> pearson, <span class="at">with_extra =</span> <span class="fu">with</span>(with_extra, <span class="fu">cor</span>(rainfall, d13c)))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>site_k <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">site =</span> <span class="st">"K"</span>, <span class="at">rainfall =</span> <span class="dv">2400</span>, <span class="at">d13c =</span> <span class="sc">-</span><span class="dv">21</span>)</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>with_extra <span class="ot">&lt;-</span> <span class="fu">rbind</span>(pairs, site_k)</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>previous <span class="ot">&lt;-</span> <span class="fu">par</span>(<span class="at">mar =</span> <span class="fu">c</span>(<span class="fl">5.1</span>, <span class="fl">5.1</span>, <span class="fl">4.1</span>, <span class="fl">2.1</span>))</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(d13c <span class="sc">~</span> rainfall, <span class="at">data =</span> pairs, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="st">"#214b5a"</span>,</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>     <span class="at">xlim =</span> <span class="fu">range</span>(with_extra<span class="sc">$</span>rainfall), <span class="at">ylim =</span> <span class="fu">range</span>(with_extra<span class="sc">$</span>d13c),</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>     <span class="at">xlab =</span> <span class="st">"Annual rainfall (mm/year)"</span>, <span class="at">ylab =</span> <span class="fu">expression</span>(delta<span class="sc">^</span>{<span class="dv">13</span>}<span class="sc">*</span>C<span class="sc">~</span>(<span class="st">"‰"</span>)))</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="fu">points</span>(d13c <span class="sc">~</span> rainfall, <span class="at">data =</span> site_k, <span class="at">pch =</span> <span class="dv">2</span>, <span class="at">col =</span> <span class="st">"#9c482c"</span>, <span class="at">lwd =</span> <span class="dv">2</span>)</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="fu">with</span>(site_k, <span class="fu">text</span>(rainfall, d13c, <span class="at">labels =</span> <span class="st">"K"</span>, <span class="at">pos =</span> <span class="dv">2</span>))</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(previous)</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">original =</span> pearson, <span class="at">with_extra =</span> <span class="fu">with</span>(with_extra, <span class="fu">cor</span>(rainfall, d13c)))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   original  with_extra 
 -0.87334628  0.04406123 </code></pre>
+</div>
+<div class="cell-output-display">
+<div id="fig-teaching-influence" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The original ten sites form a downward cloud. Site K sits far to the right and above the cloud.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-teaching-influence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week13_files/figure-html/fig-teaching-influence-1.png" class="img-fluid figure-img" alt="The original ten sites form a downward cloud. Site K sits far to the right and above the cloud." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-teaching-influence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Fictional sensitivity check. Site K is marked with an open triangle.
+</figcaption>
+</figure>
+</div>
 </div>
 </div>
 <p>The additional fictional site lies far to the right of the original points and has a relatively high δ¹³C value. Pearson’s <span class="math inline">\(r\)</span> changes from −0.87 to +0.04, essentially flattening the overall linear association. The change tells you that the estimate is sensitive to that site. In a real study, the site could reveal a measurement problem, a different environment, or a part of the gradient that was sparsely sampled.</p>
@@ -600,7 +621,7 @@ sample estimates:
 <img src="week13_files/figure-html/fig-teaching-threshold-1.png" class="img-fluid figure-img" alt="Carbon isotope values stay roughly level until 1,100 millimetres per year, then fall more steeply than the pooled fitted line." width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-teaching-threshold-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Fictional threshold example. The solid line fits all pairs. The dashed marker shows the change built into the teaching data.
+Figure&nbsp;3: Fictional threshold example. The solid line fits all pairs. The dashed marker shows the change built into the teaching data.
 </figcaption>
 </figure>
 </div>
@@ -655,8 +676,8 @@ Figure&nbsp;2: Fictional threshold example. The solid line fits all pairs. The d
 <li>What goes wrong if you sort rainfall and isotope values independently before calculating a correlation?</li>
 <li>What happens to covariance and Pearson’s <span class="math inline">\(r\)</span> if you convert rainfall from mm/year to m/year?</li>
 <li>Sketch a curved relationship where Spearman’s coefficient is high. How would the plot have to change for both correlations to be near zero?</li>
-<li>If Pearson’s <span class="math inline">\(r=-0.70\)</span>, what does its sign tell you? What does the corresponding simple regression <span class="math inline">\(R^2\)</span> tell you?</li>
-<li>Add the fictional site K to the first scatterplot. What about its position accounts for the change in <span class="math inline">\(r\)</span>? What would you check before excluding a real site like it?</li>
+<li>Use the ten-site Pearson output to explain the direction of the association, the range of population correlations supported by the 95% confidence interval, and what the p-value says under the zero-correlation model. What does the matching <span class="math inline">\(r^2\)</span> and <span class="math inline">\(R^2\)</span> tell you about the fitted line?</li>
+<li>Locate fictional site K in the sensitivity plot and compare the two values of <span class="math inline">\(r\)</span>. How do K’s rainfall and δ¹³C values help explain the change in sign and magnitude? What would you check before excluding a real site like it?</li>
 <li>Where does the fitted line systematically miss the points in the fictional threshold plot? What detail about the observations is lost when you report only the coefficient?</li>
 <li>What observations could help distinguish water stress from other environmental conditions that vary with elevation? What evidence would you need to apply a modern calibration to an excavated shell?</li>
 </ol>

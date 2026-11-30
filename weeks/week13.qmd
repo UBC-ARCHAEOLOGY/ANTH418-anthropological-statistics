@@ -13,6 +13,8 @@ execute:
 
 **30 November and 2 December 2026**
 
+In [Week 12](week12.qmd), we used ANOVA to compare a numerical measurement across groups. This week, both measurements vary along a numerical scale. We keep them paired by observation and ask how they vary together across the sites.
+
 Kukui nutshell survives in Hawaiian archaeological deposits. Could the carbon-isotope composition of the shell help reconstruct the conditions in which the tree grew? Lincoln et al. (2018) start with modern samples from Hawaiʻi Island. They compare isotope values with elevation and rainfall, then ask why a pattern visible at wetter sites weakens when drier sites are included.
 
 This week we **identify the pairs → inspect a scatterplot → choose and calculate a measure → interpret the evidence**. The kukui study connects those steps to [Assignment 9 — Hawaiian Kukui Isotopes](../assignments/assignment09_kukui_correlation/assignment09_kukui_correlation.qmd). The R workflow uses fictional measurements.
@@ -148,12 +150,26 @@ round(c(covariance = covariance, pearson = pearson, spearman = spearman,
 with(pairs, cor.test(rainfall, d13c, method = "pearson"))
 ```
 
-In this example, wetter sites tend to have lower δ¹³C values. Both coefficients describe a downward tendency, and the two squared values agree because the model fits a single predictor and an intercept to the same pairs. Read the confidence interval and p-value from the Pearson test in the context of the ten pairs and the assumptions above.
+In this example, wetter sites tend to have lower δ¹³C values. Both coefficients describe a downward tendency, and the two squared values agree because the model fits a single predictor and an intercept to the same pairs. For the ten fictional pairs, the estimated Pearson correlation is −0.873 and the approximate 95% confidence interval for the population correlation is −0.970 to −0.541. Under the model assumptions, the interval supports a negative linear association while leaving a range of magnitudes plausible. If the population correlation were zero, a test statistic at least as extreme as the observed one in either direction would occur about 0.096% of the time ($p = 0.00096$). This gives evidence against zero linear correlation under the model.
 
 ### Check the effect of a distant point
 
 ```{r}
-with_extra <- rbind(pairs, data.frame(site = "K", rainfall = 2400, d13c = -21))
+#| label: fig-teaching-influence
+#| fig-cap: "Fictional sensitivity check. Site K is marked with an open triangle."
+#| fig-alt: "The original ten sites form a downward cloud. Site K sits far to the right and above the cloud."
+#| fig-width: 7
+#| fig-height: 4
+
+site_k <- data.frame(site = "K", rainfall = 2400, d13c = -21)
+with_extra <- rbind(pairs, site_k)
+previous <- par(mar = c(5.1, 5.1, 4.1, 2.1))
+plot(d13c ~ rainfall, data = pairs, pch = 16, col = "#214b5a",
+     xlim = range(with_extra$rainfall), ylim = range(with_extra$d13c),
+     xlab = "Annual rainfall (mm/year)", ylab = expression(delta^{13}*C~("‰")))
+points(d13c ~ rainfall, data = site_k, pch = 2, col = "#9c482c", lwd = 2)
+with(site_k, text(rainfall, d13c, labels = "K", pos = 2))
+par(previous)
 c(original = pearson, with_extra = with(with_extra, cor(rainfall, d13c)))
 ```
 
@@ -201,8 +217,8 @@ Below the teaching breakpoint of 1,100 mm/year, the measurements fluctuate aroun
 1. What goes wrong if you sort rainfall and isotope values independently before calculating a correlation?
 2. What happens to covariance and Pearson’s $r$ if you convert rainfall from mm/year to m/year?
 3. Sketch a curved relationship where Spearman’s coefficient is high. How would the plot have to change for both correlations to be near zero?
-4. If Pearson’s $r=-0.70$, what does its sign tell you? What does the corresponding simple regression $R^2$ tell you?
-5. Add the fictional site K to the first scatterplot. What about its position accounts for the change in $r$? What would you check before excluding a real site like it?
+4. Use the ten-site Pearson output to explain the direction of the association, the range of population correlations supported by the 95% confidence interval, and what the p-value says under the zero-correlation model. What does the matching $r^2$ and $R^2$ tell you about the fitted line?
+5. Locate fictional site K in the sensitivity plot and compare the two values of $r$. How do K’s rainfall and δ¹³C values help explain the change in sign and magnitude? What would you check before excluding a real site like it?
 6. Where does the fitted line systematically miss the points in the fictional threshold plot? What detail about the observations is lost when you report only the coefficient?
 7. What observations could help distinguish water stress from other environmental conditions that vary with elevation? What evidence would you need to apply a modern calibration to an excavated shell?
 
