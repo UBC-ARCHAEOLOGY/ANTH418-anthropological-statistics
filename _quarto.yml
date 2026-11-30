@@ -30,6 +30,7 @@ project:
     - weeks/week11.qmd
     - weeks/week12.qmd
     - weeks/week13.qmd
+    - weeks/week14.qmd
     - practice-workbooks/week02.qmd
     - practice-workbooks/week03.qmd
     - practice-workbooks/week04.qmd
@@ -136,6 +137,9 @@ website:
 
           - href: weeks/week13.qmd
             text: "Week 13 — Measures of Association"
+
+          - href: weeks/week14.qmd
+            text: "Week 14 — Regression Analysis"
 
       - text: Practice Workbooks
         menu:
