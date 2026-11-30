@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Week 13 — Measures of Association – ANTH418: Anthropological Statistics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-e0b7586c60a3dfafa58c3aa0563cd08b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">ANTH418: Anthropological Statistics</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../syllabus.html"> 
+<span class="menu-text">Syllabus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../lecture-notes/index.html"> 
+<span class="menu-text">Lecture Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../lecture-presentations/index.html"> 
+<span class="menu-text">Lecture Presentations</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-study-guides" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Study Guides</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-study-guides">    
+        <li>
+    <a class="dropdown-item" href="../weeks/week02.html">
+ <span class="dropdown-text">Week 2 — R, RStudio &amp; Quarto</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week03.html">
+ <span class="dropdown-text">Week 3 — Measurement &amp; Research Design</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week04.html">
+ <span class="dropdown-text">Week 4 — Central Tendency &amp; Dispersion</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week05.html">
+ <span class="dropdown-text">Week 5 — EDA &amp; Visualization</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week06.html">
+ <span class="dropdown-text">Week 6 — Transformation &amp; Missing Data</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week07.html">
+ <span class="dropdown-text">Week 7 — Probability &amp; Sampling</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week08.html">
+ <span class="dropdown-text">Week 8 — Confidence Intervals &amp; Hypothesis Testing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week09.html">
+ <span class="dropdown-text">Week 9 — Comparing Two Groups: t-tests</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week11.html">
+ <span class="dropdown-text">Week 11 — Chi-Square &amp; Tests of Proportions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week12.html">
+ <span class="dropdown-text">Week 12 — Analysis of Variance</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week13.html">
+ <span class="dropdown-text">Week 13 — Measures of Association</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-practice-workbooks" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Practice Workbooks</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-practice-workbooks">    
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week02.html">
+ <span class="dropdown-text">Week 2 — R, RStudio &amp; Quarto</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week03.html">
+ <span class="dropdown-text">Week 3 — Measurement &amp; Research Design</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week04.html">
+ <span class="dropdown-text">Week 4 — Central Tendency &amp; Dispersion</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week05.html">
+ <span class="dropdown-text">Week 5 — EDA &amp; Visualization</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week06.html">
+ <span class="dropdown-text">Week 6 — Transformation &amp; Missing Data</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week07.html">
+ <span class="dropdown-text">Week 7 — Probability &amp; Sampling</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week08.html">
+ <span class="dropdown-text">Week 8 — Confidence Intervals &amp; Hypothesis Testing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week09.html">
+ <span class="dropdown-text">Week 9 — Comparing Two Groups: t-tests</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week11.html">
+ <span class="dropdown-text">Week 11 — Chi-Square &amp; Tests of Proportions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week12.html">
+ <span class="dropdown-text">Week 12 — Analysis of Variance</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../assignments/index.html"> 
+<span class="menu-text">Assignments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../readings/index.html"> 
+<span class="menu-text">Readings</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../resources/index.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning Objectives</a></li>
+  <li><a href="#required-readings" id="toc-required-readings" class="nav-link" data-scroll-target="#required-readings">Required Readings</a></li>
+  <li><a href="#supplementary-readings" id="toc-supplementary-readings" class="nav-link" data-scroll-target="#supplementary-readings">Supplementary Readings</a></li>
+  <li><a href="#movement-i-pairs-scatterplot" id="toc-movement-i-pairs-scatterplot" class="nav-link" data-scroll-target="#movement-i-pairs-scatterplot">Movement I — Pairs → Scatterplot</a>
+  <ul class="collapse">
+  <li><a href="#identify-what-each-point-represents" id="toc-identify-what-each-point-represents" class="nav-link" data-scroll-target="#identify-what-each-point-represents">1. Identify what each point represents</a></li>
+  <li><a href="#inspect-form-spread-and-unusual-observations" id="toc-inspect-form-spread-and-unusual-observations" class="nav-link" data-scroll-target="#inspect-form-spread-and-unusual-observations">2. Inspect form, spread, and unusual observations</a></li>
+  </ul></li>
+  <li><a href="#movement-ii-covariance-correlation" id="toc-movement-ii-covariance-correlation" class="nav-link" data-scroll-target="#movement-ii-covariance-correlation">Movement II — Covariance → Correlation</a>
+  <ul class="collapse">
+  <li><a href="#covariance-and-pearsons-r" id="toc-covariance-and-pearsons-r" class="nav-link" data-scroll-target="#covariance-and-pearsons-r">3. Covariance and Pearson’s r</a></li>
+  <li><a href="#spearmans-rank-correlation" id="toc-spearmans-rank-correlation" class="nav-link" data-scroll-target="#spearmans-rank-correlation">4. Spearman’s rank correlation</a></li>
+  <li><a href="#reading-r-r²-and-uncertainty" id="toc-reading-r-r²-and-uncertainty" class="nav-link" data-scroll-target="#reading-r-r²-and-uncertainty">5. Reading r, r², and uncertainty</a></li>
+  </ul></li>
+  <li><a href="#movement-iii-environmental-pattern-archaeological-interpretation" id="toc-movement-iii-environmental-pattern-archaeological-interpretation" class="nav-link" data-scroll-target="#movement-iii-environmental-pattern-archaeological-interpretation">Movement III — Environmental Pattern → Archaeological Interpretation</a>
+  <ul class="collapse">
+  <li><a href="#what-a-single-coefficient-can-hide" id="toc-what-a-single-coefficient-can-hide" class="nav-link" data-scroll-target="#what-a-single-coefficient-can-hide">6. What a single coefficient can hide</a></li>
+  <li><a href="#from-modern-sites-to-ancient-nutshell" id="toc-from-modern-sites-to-ancient-nutshell" class="nav-link" data-scroll-target="#from-modern-sites-to-ancient-nutshell">7. From modern sites to ancient nutshell</a></li>
+  </ul></li>
+  <li><a href="#r-workflow-for-week-13" id="toc-r-workflow-for-week-13" class="nav-link" data-scroll-target="#r-workflow-for-week-13">R Workflow for Week 13</a>
+  <ul class="collapse">
+  <li><a href="#inspect-and-plot-the-paired-values" id="toc-inspect-and-plot-the-paired-values" class="nav-link" data-scroll-target="#inspect-and-plot-the-paired-values">Inspect and plot the paired values</a></li>
+  <li><a href="#calculate-and-interpret-the-association" id="toc-calculate-and-interpret-the-association" class="nav-link" data-scroll-target="#calculate-and-interpret-the-association">Calculate and interpret the association</a></li>
+  <li><a href="#check-the-effect-of-a-distant-point" id="toc-check-the-effect-of-a-distant-point" class="nav-link" data-scroll-target="#check-the-effect-of-a-distant-point">Check the effect of a distant point</a></li>
+  <li><a href="#look-for-a-change-in-slope" id="toc-look-for-a-change-in-slope" class="nav-link" data-scroll-target="#look-for-a-change-in-slope">Look for a change in slope</a></li>
+  <li><a href="#key-distinctions-to-remember" id="toc-key-distinctions-to-remember" class="nav-link" data-scroll-target="#key-distinctions-to-remember">Key Distinctions to Remember</a></li>
+  <li><a href="#study-questions-and-preparation-for-assignment-9" id="toc-study-questions-and-preparation-for-assignment-9" class="nav-link" data-scroll-target="#study-questions-and-preparation-for-assignment-9">8. Study Questions and Preparation for Assignment 9</a></li>
+  <li><a href="#take-home-message" id="toc-take-home-message" class="nav-link" data-scroll-target="#take-home-message">Take-Home Message</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Week 13 — Measures of Association</h1>
+<p class="subtitle lead">Paired observations → scatterplot → correlation → archaeological interpretation</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p><strong>30 November and 2 December 2026</strong></p>
+<p>Kukui nutshell survives in Hawaiian archaeological deposits. Could the carbon-isotope composition of the shell help reconstruct the conditions in which the tree grew? Lincoln et al.&nbsp;(2018) start with modern samples from Hawaiʻi Island. They compare isotope values with elevation and rainfall, then ask why a pattern visible at wetter sites weakens when drier sites are included.</p>
+<p>This week we <strong>identify the pairs → inspect a scatterplot → choose and calculate a measure → interpret the evidence</strong>. The kukui study connects those steps to <a href="../assignments/assignment09_kukui_correlation/assignment09_kukui_correlation.html">Assignment 9 — Hawaiian Kukui Isotopes</a>. The R workflow uses fictional measurements.</p>
+</section>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning Objectives</h2>
+<p>By the end of this week, you should be able to</p>
+<ul>
+<li>identify the observational unit, preserve the pairing, and label both variables with their units</li>
+<li>use a scatterplot to assess direction, form, spread, and potentially influential observations</li>
+<li>explain how covariance becomes Pearson’s <span class="math inline">\(r\)</span> and how ranking gives Spearman’s coefficient</li>
+<li>distinguish a signed correlation from the share of variation accounted for by a fitted line</li>
+<li>describe an environmental threshold and explain what further evidence a causal or archaeological claim needs</li>
+</ul>
+</section>
+<section id="required-readings" class="level2">
+<h2 class="anchored" data-anchor-id="required-readings">Required Readings</h2>
+<ul>
+<li>Carlson, D. L. (2017). <em>Quantitative methods in archaeology using R</em>. Cambridge University Press. Read §9.2, “Numeric Data – Association,” pp.&nbsp;198–203. Compare the raw and ranked dart-point measurements. <a href="http://webcat2.library.ubc.ca/vwebv/holdingsInfo?bibId=8924512">UBC Library</a></li>
+<li>Perkins, M. A. (2026). <em>Using R for introductory statistics in social sciences</em>. Springer. Read Chapter 9, “Correlation and Regression Modeling,” pp.&nbsp;143–177. Follow the scatterplots and correlation checks into the bivariate regression example. <a href="https://go.exlibris.link/W3PgDGBM">UBC Library</a></li>
+<li>Lincoln, N. K., McCoy, M. D., &amp; Ladefoged, T. N. (2018). Stable carbon and nitrogen isotopes in kukui (<em>Aleurites moluccanus</em>) endocarp along rainfall and elevation gradients: Archaeological implications. <em>PLOS ONE, 13</em>(10), e0204654. Compare Figure 2 with Table 1 and consider how the sampling design bears on the archaeological interpretation. <a href="https://doi.org/10.1371/journal.pone.0204654" style="overflow-wrap: anywhere;">https://doi.org/10.1371/journal.pone.0204654</a></li>
+</ul>
+</section>
+<section id="supplementary-readings" class="level2">
+<h2 class="anchored" data-anchor-id="supplementary-readings">Supplementary Readings</h2>
+<ul>
+<li>Cumming, G., &amp; Calin-Jageman, R. (2024). <em>Introduction to the new statistics: Estimation, open science, and beyond</em> (2nd ed.). Routledge. Chapter 11 shows how a single point can change <span class="math inline">\(r\)</span> and discusses causal interpretations. <a href="https://doi.org/10.4324/9781032689470" class="uri">https://doi.org/10.4324/9781032689470</a></li>
+<li>Dressler, W. W. (2015). <em>The 5 things you need to know about statistics: Quantification in ethnographic research</em>. Left Coast Press. Chapter 5, pp.&nbsp;79–92, develops Pearson’s coefficient from paired deviations.</li>
+<li>Madrigal, L. (2012). <em>Statistics for anthropology</em> (2nd ed.). Cambridge University Press. Chapter 9, especially §9.2.1, works through Spearman’s ranks and ties. <a href="https://doi.org/10.1017/CBO9781139022699" class="uri">https://doi.org/10.1017/CBO9781139022699</a></li>
+</ul>
+</section>
+<section id="movement-i-pairs-scatterplot" class="level1">
+<h1>Movement I — Pairs → Scatterplot</h1>
+<section id="identify-what-each-point-represents" class="level2">
+<h2 class="anchored" data-anchor-id="identify-what-each-point-represents">1. Identify what each point represents</h2>
+<p>Lincoln et al.&nbsp;(2018) collected 506 ripe fruits from 71 sites in western and southern Hawaiʻi Island in 2015. The researchers measured the inner shell, or <strong>endocarp</strong>, of individual nuts and summarized isotope measurements by site. Assignment 9 uses one record per site. In an elevation–carbon plot, each point pairs that site’s elevation with its site-level carbon isotope value. Several fruits or trees from the same site contribute to that summary. Nearby sites may also share environmental conditions, which matters when estimating uncertainty.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Measurement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Elevation</td>
+<td>Metres (m)</td>
+</tr>
+<tr class="even">
+<td>Annual rainfall</td>
+<td>Millimetres per year (mm/year)</td>
+</tr>
+<tr class="odd">
+<td>Carbon isotope composition, δ¹³C</td>
+<td>Per mil (‰) relative to VPDB</td>
+</tr>
+<tr class="even">
+<td>Nitrogen isotope composition, δ¹⁵N</td>
+<td>Per mil (‰) relative to atmospheric nitrogen</td>
+</tr>
+</tbody>
+</table>
+<p>An isotope value in per mil expresses a relative difference in isotope ratio from a standard. A δ¹³C value of −23‰ is higher than −27‰. Assignment 9 focuses on carbon. If either measurement in a pair is missing, omit that whole pair for the comparison and report how many complete pairs remain. Preserve the site identifier when sorting or joining data so the measurements stay matched.</p>
+</section>
+<section id="inspect-form-spread-and-unusual-observations" class="level2">
+<h2 class="anchored" data-anchor-id="inspect-form-spread-and-unusual-observations">2. Inspect form, spread, and unusual observations</h2>
+<p>Put elevation on the horizontal axis and δ¹³C on the vertical axis. Look for a rising or falling cloud, curvature, flattening, gaps, clusters, and changes in vertical spread. Ask whether a straight line would describe the full range. A site far from the others in elevation can pull the trend toward itself. A site far above or below the trend may have a large residual. An <strong>influential observation</strong> is one whose inclusion materially changes the estimate. Compare results with and without a flagged point as a sensitivity check. Use field and measurement records to decide whether an exclusion is justified (Perkins, 2026; Cumming &amp; Calin-Jageman, 2024).</p>
+<p>Lincoln et al.&nbsp;sampled an elevation gradient and a second transect with a relatively narrow elevation range and a wider rainfall range. Plotting rainfall against δ¹³C and displaying continuous rainfall on the elevation plot help show where the two environmental gradients overlap. An elevation–rainfall scatterplot shows how closely the gradients track each other in the sampled sites.</p>
+</section>
+</section>
+<section id="movement-ii-covariance-correlation" class="level1">
+<h1>Movement II — Covariance → Correlation</h1>
+<section id="covariance-and-pearsons-r" class="level2">
+<h2 class="anchored" data-anchor-id="covariance-and-pearsons-r">3. Covariance and Pearson’s r</h2>
+<p>For each complete pair, subtract each variable’s mean and multiply the two deviations. The product is positive when both values are above their means or both are below. It is negative when they lie on opposite sides of their means. Sample covariance combines these products across the <span class="math inline">\(n\)</span> pairs (Dressler, 2015).</p>
+<p><span class="math display">\[
+\operatorname{cov}(x,y)=\frac{\sum_{i=1}^{n}(x_i-\bar{x})(y_i-\bar{y})}{n-1}.
+\]</span></p>
+<p>For elevation and δ¹³C, covariance is in metre–per mil units. Expressing elevation in kilometres divides that covariance by 1,000. Pearson’s <span class="math inline">\(r\)</span> divides covariance by the two sample standard deviations, <span class="math inline">\(s_x\)</span> and <span class="math inline">\(s_y\)</span>. Changing from metres to kilometres rescales the numerator and denominator equally, so <span class="math inline">\(r\)</span> stays the same.</p>
+<p><span class="math display">\[
+r=\frac{\operatorname{cov}(x,y)}{s_xs_y}.
+\]</span></p>
+<p>Pearson’s <span class="math inline">\(r\)</span> summarizes <strong>linear association</strong>. It is symmetric in <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> and ranges from −1 to +1, with the endpoints representing points exactly on a falling or rising line. Both variables must vary for <span class="math inline">\(r\)</span> to be defined. A value near zero indicates little overall linear association. A U-shaped relationship can still be strong because its falling and rising sections can cancel in the covariance (Carlson, 2017, §9.2).</p>
+</section>
+<section id="spearmans-rank-correlation" class="level2">
+<h2 class="anchored" data-anchor-id="spearmans-rank-correlation">4. Spearman’s rank correlation</h2>
+<p>Spearman’s coefficient, <span class="math inline">\(r_s\)</span>, is Pearson’s correlation calculated on the ranks of the two variables. Rank each variable separately, assign the average rank to ties, and keep ranks paired by observation. It summarizes <strong>monotonic association</strong>. As one variable increases, the other tends to move in one direction, even if the rate of change varies. A steep rise followed by a gradual rise can yield high <span class="math inline">\(r_s\)</span>. A U-shaped pattern changes direction, so a single rank correlation can miss it too (Carlson, 2017; Madrigal, 2012).</p>
+<p>Choose the measure according to the question and the scatterplot. Pearson’s <span class="math inline">\(r\)</span> describes how closely numerical values follow a straight line. Spearman’s <span class="math inline">\(r_s\)</span> describes agreement in order and can also be used with ordinal data. Ranking reduces the effect of an observation’s numerical distance from the others, but an unusual pair of ranks can still matter. Comparing the two measures can prompt a closer look at the plot.</p>
+</section>
+<section id="reading-r-r²-and-uncertainty" class="level2">
+<h2 class="anchored" data-anchor-id="reading-r-r²-and-uncertainty">5. Reading r, r², and uncertainty</h2>
+<p>In <strong>simple ordinary least-squares regression with an intercept</strong>, fitted to the same complete pairs, squaring Pearson’s <span class="math inline">\(r\)</span> gives the coefficient of determination, <span class="math inline">\(R^2\)</span>. It is the fraction of the observed squared variation in the response around its mean accounted for by the fitted line. For instance, <span class="math inline">\(r=-0.60\)</span> gives <span class="math inline">\(R^2=0.36\)</span>. The sign describes the direction of association and the square describes the share of variation accounted for by the line. Squaring Spearman’s coefficient does not give the share of variation accounted for in the original measurements (Carlson, 2017; Perkins, 2026).</p>
+<p>The sample coefficient describes the observed pairs. For Pearson’s <span class="math inline">\(r\)</span>, the usual test of zero population correlation and the large-sample confidence interval in R rely on independent pairs and the usual bivariate-normal model. Inspect the scatterplot and sampling design before interpreting the inference. A p-value addresses compatibility with zero population correlation under the test assumptions. The confidence interval indicates how precisely the association is estimated. Even a precise estimate can describe a poor summary of a curved or clustered pattern.</p>
+</section>
+</section>
+<section id="movement-iii-environmental-pattern-archaeological-interpretation" class="level1">
+<h1>Movement III — Environmental Pattern → Archaeological Interpretation</h1>
+<section id="what-a-single-coefficient-can-hide" class="level2">
+<h2 class="anchored" data-anchor-id="what-a-single-coefficient-can-hide">6. What a single coefficient can hide</h2>
+<p>In Figure 2, Lincoln et al.&nbsp;(2018) show that drier sites departed from the pattern seen at wetter sites, especially when δ¹³C was plotted against the elevation-to-rainfall ratio. The Results identify a break around <strong>970 mm/year</strong> of annual rainfall. Above that level, δ¹³C showed a stronger linear association with elevation than in the pooled sample. Below it, the authors found no statistically significant environmental associations for δ¹³C among the ten sites in that range. The nitrogen result was different. δ¹⁵N was associated with substrate age and did not show the carbon rainfall threshold.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Reading the reported threshold">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Reading the reported threshold
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The Results, Figure 2, and the Table 1 note give 970 mm/year, while the Table 1 column headings print 960 mm/year. The guide follows the text and figure. The break describes a pattern in these sampled sites and motivates a water-stress hypothesis. Its location and generality need further evidence.</p>
+</div>
+</div>
+<p>A threshold can mark an abrupt shift or a change in slope. The scatterplot can show where the relationship changes and how many observations support each part of the pattern. A single correlation summarizes all the pairs together and can obscure where the slope changes. In Assignment 9, keep rainfall continuous and use the plots to discuss whether the elevation–δ¹³C relationship looks similar across the rainfall gradient.</p>
+</section>
+<section id="from-modern-sites-to-ancient-nutshell" class="level2">
+<h2 class="anchored" data-anchor-id="from-modern-sites-to-ancient-nutshell">7. From modern sites to ancient nutshell</h2>
+<p>Elevation in Hawaiʻi covaries with conditions that can affect plant isotope composition, including temperature, humidity, and vapour pressure deficit. Lincoln et al.&nbsp;propose that the rainfall break may reflect water stress. Evaluating that mechanism would require evidence that distinguishes it from other conditions that change along the same gradients. Pairwise correlations among elevation, rainfall, and δ¹³C describe how they vary together. Estimating an elevation association adjusted for rainfall would require a multivariable model.</p>
+<p>Using the modern pattern to interpret an archaeological specimen also requires evidence about where the nut grew. People could have transported nuts between environments. Past atmospheric isotope composition and alterations during charring or burial can affect comparisons with modern material. Local growing conditions are more plausible when the context supports local origin and the isotope comparison accounts for those differences (Lincoln et al., 2018).</p>
+</section>
+</section>
+<section id="r-workflow-for-week-13" class="level1">
+<h1>R Workflow for Week 13</h1>
+<p>Run the chunks in order using base R. All values below are fictional. Each row represents one independently sampled teaching site. The examples use rainfall to illustrate the workflow and a change in slope without calculating the Assignment 9 results.</p>
+<section id="inspect-and-plot-the-paired-values" class="level3">
+<h3 class="anchored" data-anchor-id="inspect-and-plot-the-paired-values">Inspect and plot the paired values</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>teaching <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">site =</span> LETTERS[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>],</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">rainfall =</span> <span class="fu">seq</span>(<span class="dv">600</span>, <span class="dv">1500</span>, <span class="at">by =</span> <span class="dv">100</span>),</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">d13c =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">22</span>, <span class="sc">-</span><span class="dv">24</span>, <span class="sc">-</span><span class="dv">23</span>, <span class="sc">-</span><span class="dv">25</span>, <span class="sc">-</span><span class="dv">24</span>, <span class="sc">-</span><span class="dv">27</span>, <span class="sc">-</span><span class="dv">25</span>, <span class="sc">-</span><span class="dv">26</span>, <span class="sc">-</span><span class="dv">28</span>, <span class="sc">-</span><span class="dv">27</span>)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>pairs <span class="ot">&lt;-</span> teaching[<span class="fu">complete.cases</span>(teaching[<span class="fu">c</span>(<span class="st">"rainfall"</span>, <span class="st">"d13c"</span>)]), ]</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(pairs)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  site rainfall d13c
+1    A      600  -22
+2    B      700  -24
+3    C      800  -23
+4    D      900  -25
+5    E     1000  -24
+6    F     1100  -27</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(pairs)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 10</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>previous <span class="ot">&lt;-</span> <span class="fu">par</span>(<span class="at">mar =</span> <span class="fu">c</span>(<span class="fl">5.1</span>, <span class="fl">5.1</span>, <span class="fl">4.1</span>, <span class="fl">2.1</span>))</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(d13c <span class="sc">~</span> rainfall, <span class="at">data =</span> pairs, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="st">"#214b5a"</span>,</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>     <span class="at">xlab =</span> <span class="st">"Annual rainfall (mm/year)"</span>, <span class="at">ylab =</span> <span class="fu">expression</span>(delta<span class="sc">^</span>{<span class="dv">13</span>}<span class="sc">*</span>C<span class="sc">~</span>(<span class="st">"‰"</span>)))</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(previous)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-teaching-rainfall" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Ten points form a scattered downward trend as annual rainfall increases.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-teaching-rainfall-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week13_files/figure-html/fig-teaching-rainfall-1.png" class="img-fluid figure-img" alt="Ten points form a scattered downward trend as annual rainfall increases." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-teaching-rainfall-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Fictional teaching sites. Each point pairs annual rainfall with site-level carbon isotope composition.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="calculate-and-interpret-the-association" class="level3">
+<h3 class="anchored" data-anchor-id="calculate-and-interpret-the-association">Calculate and interpret the association</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>covariance <span class="ot">&lt;-</span> <span class="fu">with</span>(pairs, <span class="fu">cov</span>(rainfall, d13c))</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>pearson <span class="ot">&lt;-</span> <span class="fu">with</span>(pairs, <span class="fu">cor</span>(rainfall, d13c, <span class="at">method =</span> <span class="st">"pearson"</span>))</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>spearman <span class="ot">&lt;-</span> <span class="fu">with</span>(pairs, <span class="fu">cor</span>(rainfall, d13c, <span class="at">method =</span> <span class="st">"spearman"</span>))</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>fit <span class="ot">&lt;-</span> <span class="fu">lm</span>(d13c <span class="sc">~</span> rainfall, <span class="at">data =</span> pairs)</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">c</span>(<span class="at">covariance =</span> covariance, <span class="at">pearson =</span> pearson, <span class="at">spearman =</span> spearman,</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">pearson_squared =</span> pearson<span class="sc">^</span><span class="dv">2</span>, <span class="at">model_r_squared =</span> <span class="fu">summary</span>(fit)<span class="sc">$</span>r.squared), <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>     covariance         pearson        spearman pearson_squared model_r_squared 
+       -505.556          -0.873          -0.875           0.763           0.763 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">with</span>(pairs, <span class="fu">cor.test</span>(rainfall, d13c, <span class="at">method =</span> <span class="st">"pearson"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+    Pearson's product-moment correlation
+
+data:  rainfall and d13c
+t = -5.0712, df = 8, p-value = 0.0009635
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ -0.9697337 -0.5414577
+sample estimates:
+       cor 
+-0.8733463 </code></pre>
+</div>
+</div>
+<p>In this example, wetter sites tend to have lower δ¹³C values. Both coefficients describe a downward tendency, and the two squared values agree because the model fits a single predictor and an intercept to the same pairs. Read the confidence interval and p-value from the Pearson test in the context of the ten pairs and the assumptions above.</p>
+</section>
+<section id="check-the-effect-of-a-distant-point" class="level3">
+<h3 class="anchored" data-anchor-id="check-the-effect-of-a-distant-point">Check the effect of a distant point</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>with_extra <span class="ot">&lt;-</span> <span class="fu">rbind</span>(pairs, <span class="fu">data.frame</span>(<span class="at">site =</span> <span class="st">"K"</span>, <span class="at">rainfall =</span> <span class="dv">2400</span>, <span class="at">d13c =</span> <span class="sc">-</span><span class="dv">21</span>))</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">original =</span> pearson, <span class="at">with_extra =</span> <span class="fu">with</span>(with_extra, <span class="fu">cor</span>(rainfall, d13c)))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   original  with_extra 
+-0.87334628  0.04406123 </code></pre>
+</div>
+</div>
+<p>The additional fictional site lies far to the right of the original points and has a relatively high δ¹³C value. Pearson’s <span class="math inline">\(r\)</span> changes from −0.87 to +0.04, essentially flattening the overall linear association. The change tells you that the estimate is sensitive to that site. In a real study, the site could reveal a measurement problem, a different environment, or a part of the gradient that was sparsely sampled.</p>
+</section>
+<section id="look-for-a-change-in-slope" class="level3">
+<h3 class="anchored" data-anchor-id="look-for-a-change-in-slope">Look for a change in slope</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>threshold <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">rainfall =</span> <span class="fu">seq</span>(<span class="dv">600</span>, <span class="dv">1600</span>, <span class="at">by =</span> <span class="dv">100</span>),</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">d13c =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">23.0</span>, <span class="sc">-</span><span class="fl">23.2</span>, <span class="sc">-</span><span class="fl">22.8</span>, <span class="sc">-</span><span class="fl">23.1</span>, <span class="sc">-</span><span class="fl">22.9</span>, <span class="sc">-</span><span class="fl">23.0</span>,</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>           <span class="sc">-</span><span class="fl">24.0</span>, <span class="sc">-</span><span class="fl">24.8</span>, <span class="sc">-</span><span class="fl">26.2</span>, <span class="sc">-</span><span class="fl">27.0</span>, <span class="sc">-</span><span class="fl">28.0</span>)</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>previous <span class="ot">&lt;-</span> <span class="fu">par</span>(<span class="at">mar =</span> <span class="fu">c</span>(<span class="fl">5.1</span>, <span class="fl">5.1</span>, <span class="fl">4.1</span>, <span class="fl">2.1</span>))</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(d13c <span class="sc">~</span> rainfall, <span class="at">data =</span> threshold, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="st">"#214b5a"</span>,</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>     <span class="at">xlab =</span> <span class="st">"Annual rainfall (mm/year)"</span>, <span class="at">ylab =</span> <span class="fu">expression</span>(delta<span class="sc">^</span>{<span class="dv">13</span>}<span class="sc">*</span>C<span class="sc">~</span>(<span class="st">"‰"</span>)))</span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="fu">lm</span>(d13c <span class="sc">~</span> rainfall, <span class="at">data =</span> threshold), <span class="at">col =</span> <span class="st">"#214b5a"</span>)</span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">v =</span> <span class="dv">1100</span>, <span class="at">lty =</span> <span class="dv">2</span>, <span class="at">col =</span> <span class="st">"grey40"</span>)</span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(previous)</span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a><span class="fu">with</span>(threshold, <span class="fu">round</span>(<span class="fu">c</span>(<span class="at">pearson =</span> <span class="fu">cor</span>(rainfall, d13c),</span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>                        <span class="at">spearman =</span> <span class="fu">cor</span>(rainfall, d13c, <span class="at">method =</span> <span class="st">"spearman"</span>)), <span class="dv">3</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> pearson spearman 
+  -0.883   -0.806 </code></pre>
+</div>
+<div class="cell-output-display">
+<div id="fig-teaching-threshold" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Carbon isotope values stay roughly level until 1,100 millimetres per year, then fall more steeply than the pooled fitted line.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-teaching-threshold-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week13_files/figure-html/fig-teaching-threshold-1.png" class="img-fluid figure-img" alt="Carbon isotope values stay roughly level until 1,100 millimetres per year, then fall more steeply than the pooled fitted line." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-teaching-threshold-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Fictional threshold example. The solid line fits all pairs. The dashed marker shows the change built into the teaching data.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Below the teaching breakpoint of 1,100 mm/year, the measurements fluctuate around a similar level. Beyond it, they fall steadily. Both coefficients summarize the overall negative tendency. The plot shows where the decline begins and where the pooled line misses the pattern. The breakpoint was built into these fictional values.</p>
+</section>
+<section id="key-distinctions-to-remember" class="level2">
+<h2 class="anchored" data-anchor-id="key-distinctions-to-remember">Key Distinctions to Remember</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Evidence to report</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What do we compare?</td>
+<td>The unit of observation, matched measurements, units, and number of complete pairs</td>
+</tr>
+<tr class="even">
+<td>What shape do the pairs follow?</td>
+<td>Scatterplot direction, curvature, spread, and unusual observations</td>
+</tr>
+<tr class="odd">
+<td>How strong is the linear association?</td>
+<td>Pearson’s <span class="math inline">\(r\)</span> with uncertainty when the sampling and model support it</td>
+</tr>
+<tr class="even">
+<td>How well do the ranks agree?</td>
+<td>Spearman’s <span class="math inline">\(r_s\)</span> and the shape of the original scatterplot</td>
+</tr>
+<tr class="odd">
+<td>What share of observed variation does the line account for?</td>
+<td>Pearson’s <span class="math inline">\(r^2\)</span> for simple OLS with an intercept</td>
+</tr>
+<tr class="even">
+<td>What can we infer about past environments?</td>
+<td>The modern sampling design and independent evidence on mechanism, preservation, and origin</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="study-questions-and-preparation-for-assignment-9" class="level2">
+<h2 class="anchored" data-anchor-id="study-questions-and-preparation-for-assignment-9">8. Study Questions and Preparation for Assignment 9</h2>
+<ol type="1">
+<li>What goes wrong if you sort rainfall and isotope values independently before calculating a correlation?</li>
+<li>What happens to covariance and Pearson’s <span class="math inline">\(r\)</span> if you convert rainfall from mm/year to m/year?</li>
+<li>Sketch a curved relationship where Spearman’s coefficient is high. How would the plot have to change for both correlations to be near zero?</li>
+<li>If Pearson’s <span class="math inline">\(r=-0.70\)</span>, what does its sign tell you? What does the corresponding simple regression <span class="math inline">\(R^2\)</span> tell you?</li>
+<li>Add the fictional site K to the first scatterplot. What about its position accounts for the change in <span class="math inline">\(r\)</span>? What would you check before excluding a real site like it?</li>
+<li>Where does the fitted line systematically miss the points in the fictional threshold plot? What detail about the observations is lost when you report only the coefficient?</li>
+<li>What observations could help distinguish water stress from other environmental conditions that vary with elevation? What evidence would you need to apply a modern calibration to an excavated shell?</li>
+</ol>
+<p>Before <a href="../assignments/assignment09_kukui_correlation/assignment09_kukui_correlation.html">Assignment 9 — Hawaiian Kukui Isotopes</a>, read the case study and identify what each site record represents. Inspect the elevation–δ¹³C plot before interpreting Pearson’s <span class="math inline">\(r\)</span>, its 95% confidence interval, and its p-value. Keep rainfall continuous in the follow-up plots, compare the pairwise relationships, and explain what the observed patterns support about the sampled modern sites.</p>
+</section>
+<section id="take-home-message" class="level2">
+<h2 class="anchored" data-anchor-id="take-home-message">Take-Home Message</h2>
+<p>Plot the paired observations first. Pearson’s <span class="math inline">\(r\)</span> describes a linear tendency and Spearman’s <span class="math inline">\(r_s\)</span> describes a monotonic tendency. The kukui plots show where a pooled summary can obscure a change across an environmental gradient. Study design and archaeological context determine how far the interpretation can travel.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Carlson, D. L. (2017). <em>Quantitative methods in archaeology using R</em>. Cambridge University Press. <a href="https://doi.org/10.1017/9781139628730" class="uri">https://doi.org/10.1017/9781139628730</a></p>
+<p>Cumming, G., &amp; Calin-Jageman, R. (2024). <em>Introduction to the new statistics: Estimation, open science, and beyond</em> (2nd ed.). Routledge. <a href="https://doi.org/10.4324/9781032689470" class="uri">https://doi.org/10.4324/9781032689470</a></p>
+<p>Dressler, W. W. (2015). <em>The 5 things you need to know about statistics: Quantification in ethnographic research</em>. Left Coast Press.</p>
+<p>Lincoln, N. K., McCoy, M. D., &amp; Ladefoged, T. N. (2018). Stable carbon and nitrogen isotopes in kukui (<em>Aleurites moluccanus</em>) endocarp along rainfall and elevation gradients: Archaeological implications. <em>PLOS ONE, 13</em>(10), e0204654. <a href="https://doi.org/10.1371/journal.pone.0204654" class="uri">https://doi.org/10.1371/journal.pone.0204654</a></p>
+<p>Madrigal, L. (2012). <em>Statistics for anthropology</em> (2nd ed.). Cambridge University Press. <a href="https://doi.org/10.1017/CBO9781139022699" class="uri">https://doi.org/10.1017/CBO9781139022699</a></p>
+<p>Perkins, M. A. (2026). <em>Using R for introductory statistics in social sciences</em>. Springer. <a href="https://doi.org/10.1007/978-3-032-17145-0" class="uri">https://doi.org/10.1007/978-3-032-17145-0</a></p>
+
+
+</section>
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

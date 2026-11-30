@@ -1,0 +1,227 @@
+---
+title: "Week 13 — Measures of Association"
+subtitle: "Paired observations → scatterplot → correlation → archaeological interpretation"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+execute:
+  echo: true
+---
+
+## Overview
+
+**30 November and 2 December 2026**
+
+Kukui nutshell survives in Hawaiian archaeological deposits. Could the carbon-isotope composition of the shell help reconstruct the conditions in which the tree grew? Lincoln et al. (2018) start with modern samples from Hawaiʻi Island. They compare isotope values with elevation and rainfall, then ask why a pattern visible at wetter sites weakens when drier sites are included.
+
+This week we **identify the pairs → inspect a scatterplot → choose and calculate a measure → interpret the evidence**. The kukui study connects those steps to [Assignment 9 — Hawaiian Kukui Isotopes](../assignments/assignment09_kukui_correlation/assignment09_kukui_correlation.qmd). The R workflow uses fictional measurements.
+
+## Learning Objectives
+
+By the end of this week, you should be able to
+
+- identify the observational unit, preserve the pairing, and label both variables with their units
+- use a scatterplot to assess direction, form, spread, and potentially influential observations
+- explain how covariance becomes Pearson’s $r$ and how ranking gives Spearman’s coefficient
+- distinguish a signed correlation from the share of variation accounted for by a fitted line
+- describe an environmental threshold and explain what further evidence a causal or archaeological claim needs
+
+## Required Readings
+
+- Carlson, D. L. (2017). *Quantitative methods in archaeology using R*. Cambridge University Press. Read §9.2, “Numeric Data – Association,” pp. 198–203. Compare the raw and ranked dart-point measurements. [UBC Library](http://webcat2.library.ubc.ca/vwebv/holdingsInfo?bibId=8924512)
+- Perkins, M. A. (2026). *Using R for introductory statistics in social sciences*. Springer. Read Chapter 9, “Correlation and Regression Modeling,” pp. 143–177. Follow the scatterplots and correlation checks into the bivariate regression example. [UBC Library](https://go.exlibris.link/W3PgDGBM)
+- Lincoln, N. K., McCoy, M. D., & Ladefoged, T. N. (2018). Stable carbon and nitrogen isotopes in kukui (*Aleurites moluccanus*) endocarp along rainfall and elevation gradients: Archaeological implications. *PLOS ONE, 13*(10), e0204654. Compare Figure 2 with Table 1 and consider how the sampling design bears on the archaeological interpretation. [https://doi.org/10.1371/journal.pone.0204654](https://doi.org/10.1371/journal.pone.0204654){style="overflow-wrap: anywhere;"}
+
+## Supplementary Readings
+
+- Cumming, G., & Calin-Jageman, R. (2024). *Introduction to the new statistics: Estimation, open science, and beyond* (2nd ed.). Routledge. Chapter 11 shows how a single point can change $r$ and discusses causal interpretations. <https://doi.org/10.4324/9781032689470>
+- Dressler, W. W. (2015). *The 5 things you need to know about statistics: Quantification in ethnographic research*. Left Coast Press. Chapter 5, pp. 79–92, develops Pearson’s coefficient from paired deviations.
+- Madrigal, L. (2012). *Statistics for anthropology* (2nd ed.). Cambridge University Press. Chapter 9, especially §9.2.1, works through Spearman’s ranks and ties. <https://doi.org/10.1017/CBO9781139022699>
+
+# Movement I — Pairs → Scatterplot
+
+## 1. Identify what each point represents
+
+Lincoln et al. (2018) collected 506 ripe fruits from 71 sites in western and southern Hawaiʻi Island in 2015. The researchers measured the inner shell, or **endocarp**, of individual nuts and summarized isotope measurements by site. Assignment 9 uses one record per site. In an elevation–carbon plot, each point pairs that site’s elevation with its site-level carbon isotope value. Several fruits or trees from the same site contribute to that summary. Nearby sites may also share environmental conditions, which matters when estimating uncertainty.
+
+| Variable | Measurement |
+|---|---|
+| Elevation | Metres (m) |
+| Annual rainfall | Millimetres per year (mm/year) |
+| Carbon isotope composition, δ¹³C | Per mil (‰) relative to VPDB |
+| Nitrogen isotope composition, δ¹⁵N | Per mil (‰) relative to atmospheric nitrogen |
+
+An isotope value in per mil expresses a relative difference in isotope ratio from a standard. A δ¹³C value of −23‰ is higher than −27‰. Assignment 9 focuses on carbon. If either measurement in a pair is missing, omit that whole pair for the comparison and report how many complete pairs remain. Preserve the site identifier when sorting or joining data so the measurements stay matched.
+
+## 2. Inspect form, spread, and unusual observations
+
+Put elevation on the horizontal axis and δ¹³C on the vertical axis. Look for a rising or falling cloud, curvature, flattening, gaps, clusters, and changes in vertical spread. Ask whether a straight line would describe the full range. A site far from the others in elevation can pull the trend toward itself. A site far above or below the trend may have a large residual. An **influential observation** is one whose inclusion materially changes the estimate. Compare results with and without a flagged point as a sensitivity check. Use field and measurement records to decide whether an exclusion is justified (Perkins, 2026; Cumming & Calin-Jageman, 2024).
+
+Lincoln et al. sampled an elevation gradient and a second transect with a relatively narrow elevation range and a wider rainfall range. Plotting rainfall against δ¹³C and displaying continuous rainfall on the elevation plot help show where the two environmental gradients overlap. An elevation–rainfall scatterplot shows how closely the gradients track each other in the sampled sites.
+
+# Movement II — Covariance → Correlation
+
+## 3. Covariance and Pearson’s r
+
+For each complete pair, subtract each variable’s mean and multiply the two deviations. The product is positive when both values are above their means or both are below. It is negative when they lie on opposite sides of their means. Sample covariance combines these products across the $n$ pairs (Dressler, 2015).
+
+$$
+\operatorname{cov}(x,y)=\frac{\sum_{i=1}^{n}(x_i-\bar{x})(y_i-\bar{y})}{n-1}.
+$$
+
+For elevation and δ¹³C, covariance is in metre–per mil units. Expressing elevation in kilometres divides that covariance by 1,000. Pearson’s $r$ divides covariance by the two sample standard deviations, $s_x$ and $s_y$. Changing from metres to kilometres rescales the numerator and denominator equally, so $r$ stays the same.
+
+$$
+r=\frac{\operatorname{cov}(x,y)}{s_xs_y}.
+$$
+
+Pearson’s $r$ summarizes **linear association**. It is symmetric in $x$ and $y$ and ranges from −1 to +1, with the endpoints representing points exactly on a falling or rising line. Both variables must vary for $r$ to be defined. A value near zero indicates little overall linear association. A U-shaped relationship can still be strong because its falling and rising sections can cancel in the covariance (Carlson, 2017, §9.2).
+
+## 4. Spearman’s rank correlation
+
+Spearman’s coefficient, $r_s$, is Pearson’s correlation calculated on the ranks of the two variables. Rank each variable separately, assign the average rank to ties, and keep ranks paired by observation. It summarizes **monotonic association**. As one variable increases, the other tends to move in one direction, even if the rate of change varies. A steep rise followed by a gradual rise can yield high $r_s$. A U-shaped pattern changes direction, so a single rank correlation can miss it too (Carlson, 2017; Madrigal, 2012).
+
+Choose the measure according to the question and the scatterplot. Pearson’s $r$ describes how closely numerical values follow a straight line. Spearman’s $r_s$ describes agreement in order and can also be used with ordinal data. Ranking reduces the effect of an observation’s numerical distance from the others, but an unusual pair of ranks can still matter. Comparing the two measures can prompt a closer look at the plot.
+
+## 5. Reading r, r², and uncertainty
+
+In **simple ordinary least-squares regression with an intercept**, fitted to the same complete pairs, squaring Pearson’s $r$ gives the coefficient of determination, $R^2$. It is the fraction of the observed squared variation in the response around its mean accounted for by the fitted line. For instance, $r=-0.60$ gives $R^2=0.36$. The sign describes the direction of association and the square describes the share of variation accounted for by the line. Squaring Spearman’s coefficient does not give the share of variation accounted for in the original measurements (Carlson, 2017; Perkins, 2026).
+
+The sample coefficient describes the observed pairs. For Pearson’s $r$, the usual test of zero population correlation and the large-sample confidence interval in R rely on independent pairs and the usual bivariate-normal model. Inspect the scatterplot and sampling design before interpreting the inference. A p-value addresses compatibility with zero population correlation under the test assumptions. The confidence interval indicates how precisely the association is estimated. Even a precise estimate can describe a poor summary of a curved or clustered pattern.
+
+# Movement III — Environmental Pattern → Archaeological Interpretation
+
+## 6. What a single coefficient can hide
+
+In Figure 2, Lincoln et al. (2018) show that drier sites departed from the pattern seen at wetter sites, especially when δ¹³C was plotted against the elevation-to-rainfall ratio. The Results identify a break around **970 mm/year** of annual rainfall. Above that level, δ¹³C showed a stronger linear association with elevation than in the pooled sample. Below it, the authors found no statistically significant environmental associations for δ¹³C among the ten sites in that range. The nitrogen result was different. δ¹⁵N was associated with substrate age and did not show the carbon rainfall threshold.
+
+::: {.callout-note title="Reading the reported threshold"}
+The Results, Figure 2, and the Table 1 note give 970 mm/year, while the Table 1 column headings print 960 mm/year. The guide follows the text and figure. The break describes a pattern in these sampled sites and motivates a water-stress hypothesis. Its location and generality need further evidence.
+:::
+
+A threshold can mark an abrupt shift or a change in slope. The scatterplot can show where the relationship changes and how many observations support each part of the pattern. A single correlation summarizes all the pairs together and can obscure where the slope changes. In Assignment 9, keep rainfall continuous and use the plots to discuss whether the elevation–δ¹³C relationship looks similar across the rainfall gradient.
+
+## 7. From modern sites to ancient nutshell
+
+Elevation in Hawaiʻi covaries with conditions that can affect plant isotope composition, including temperature, humidity, and vapour pressure deficit. Lincoln et al. propose that the rainfall break may reflect water stress. Evaluating that mechanism would require evidence that distinguishes it from other conditions that change along the same gradients. Pairwise correlations among elevation, rainfall, and δ¹³C describe how they vary together. Estimating an elevation association adjusted for rainfall would require a multivariable model.
+
+Using the modern pattern to interpret an archaeological specimen also requires evidence about where the nut grew. People could have transported nuts between environments. Past atmospheric isotope composition and alterations during charring or burial can affect comparisons with modern material. Local growing conditions are more plausible when the context supports local origin and the isotope comparison accounts for those differences (Lincoln et al., 2018).
+
+# R Workflow for Week 13
+
+Run the chunks in order using base R. All values below are fictional. Each row represents one independently sampled teaching site. The examples use rainfall to illustrate the workflow and a change in slope without calculating the Assignment 9 results.
+
+### Inspect and plot the paired values
+
+```{r}
+#| label: fig-teaching-rainfall
+#| fig-cap: "Fictional teaching sites. Each point pairs annual rainfall with site-level carbon isotope composition."
+#| fig-alt: "Ten points form a scattered downward trend as annual rainfall increases."
+#| fig-width: 7
+#| fig-height: 4
+
+teaching <- data.frame(
+  site = LETTERS[1:10],
+  rainfall = seq(600, 1500, by = 100),
+  d13c = c(-22, -24, -23, -25, -24, -27, -25, -26, -28, -27)
+)
+pairs <- teaching[complete.cases(teaching[c("rainfall", "d13c")]), ]
+head(pairs)
+nrow(pairs)
+previous <- par(mar = c(5.1, 5.1, 4.1, 2.1))
+plot(d13c ~ rainfall, data = pairs, pch = 16, col = "#214b5a",
+     xlab = "Annual rainfall (mm/year)", ylab = expression(delta^{13}*C~("‰")))
+par(previous)
+```
+
+### Calculate and interpret the association
+
+```{r}
+covariance <- with(pairs, cov(rainfall, d13c))
+pearson <- with(pairs, cor(rainfall, d13c, method = "pearson"))
+spearman <- with(pairs, cor(rainfall, d13c, method = "spearman"))
+fit <- lm(d13c ~ rainfall, data = pairs)
+
+round(c(covariance = covariance, pearson = pearson, spearman = spearman,
+        pearson_squared = pearson^2, model_r_squared = summary(fit)$r.squared), 3)
+with(pairs, cor.test(rainfall, d13c, method = "pearson"))
+```
+
+In this example, wetter sites tend to have lower δ¹³C values. Both coefficients describe a downward tendency, and the two squared values agree because the model fits a single predictor and an intercept to the same pairs. Read the confidence interval and p-value from the Pearson test in the context of the ten pairs and the assumptions above.
+
+### Check the effect of a distant point
+
+```{r}
+with_extra <- rbind(pairs, data.frame(site = "K", rainfall = 2400, d13c = -21))
+c(original = pearson, with_extra = with(with_extra, cor(rainfall, d13c)))
+```
+
+The additional fictional site lies far to the right of the original points and has a relatively high δ¹³C value. Pearson’s $r$ changes from −0.87 to +0.04, essentially flattening the overall linear association. The change tells you that the estimate is sensitive to that site. In a real study, the site could reveal a measurement problem, a different environment, or a part of the gradient that was sparsely sampled.
+
+### Look for a change in slope
+
+```{r}
+#| label: fig-teaching-threshold
+#| fig-cap: "Fictional threshold example. The solid line fits all pairs. The dashed marker shows the change built into the teaching data."
+#| fig-alt: "Carbon isotope values stay roughly level until 1,100 millimetres per year, then fall more steeply than the pooled fitted line."
+#| fig-width: 7
+#| fig-height: 4
+
+threshold <- data.frame(
+  rainfall = seq(600, 1600, by = 100),
+  d13c = c(-23.0, -23.2, -22.8, -23.1, -22.9, -23.0,
+           -24.0, -24.8, -26.2, -27.0, -28.0)
+)
+previous <- par(mar = c(5.1, 5.1, 4.1, 2.1))
+plot(d13c ~ rainfall, data = threshold, pch = 16, col = "#214b5a",
+     xlab = "Annual rainfall (mm/year)", ylab = expression(delta^{13}*C~("‰")))
+abline(lm(d13c ~ rainfall, data = threshold), col = "#214b5a")
+abline(v = 1100, lty = 2, col = "grey40")
+par(previous)
+with(threshold, round(c(pearson = cor(rainfall, d13c),
+                        spearman = cor(rainfall, d13c, method = "spearman")), 3))
+```
+
+Below the teaching breakpoint of 1,100 mm/year, the measurements fluctuate around a similar level. Beyond it, they fall steadily. Both coefficients summarize the overall negative tendency. The plot shows where the decline begins and where the pooled line misses the pattern. The breakpoint was built into these fictional values.
+
+## Key Distinctions to Remember
+
+| Question | Evidence to report |
+|---|---|
+| What do we compare? | The unit of observation, matched measurements, units, and number of complete pairs |
+| What shape do the pairs follow? | Scatterplot direction, curvature, spread, and unusual observations |
+| How strong is the linear association? | Pearson’s $r$ with uncertainty when the sampling and model support it |
+| How well do the ranks agree? | Spearman’s $r_s$ and the shape of the original scatterplot |
+| What share of observed variation does the line account for? | Pearson’s $r^2$ for simple OLS with an intercept |
+| What can we infer about past environments? | The modern sampling design and independent evidence on mechanism, preservation, and origin |
+
+## 8. Study Questions and Preparation for Assignment 9
+
+1. What goes wrong if you sort rainfall and isotope values independently before calculating a correlation?
+2. What happens to covariance and Pearson’s $r$ if you convert rainfall from mm/year to m/year?
+3. Sketch a curved relationship where Spearman’s coefficient is high. How would the plot have to change for both correlations to be near zero?
+4. If Pearson’s $r=-0.70$, what does its sign tell you? What does the corresponding simple regression $R^2$ tell you?
+5. Add the fictional site K to the first scatterplot. What about its position accounts for the change in $r$? What would you check before excluding a real site like it?
+6. Where does the fitted line systematically miss the points in the fictional threshold plot? What detail about the observations is lost when you report only the coefficient?
+7. What observations could help distinguish water stress from other environmental conditions that vary with elevation? What evidence would you need to apply a modern calibration to an excavated shell?
+
+Before [Assignment 9 — Hawaiian Kukui Isotopes](../assignments/assignment09_kukui_correlation/assignment09_kukui_correlation.qmd), read the case study and identify what each site record represents. Inspect the elevation–δ¹³C plot before interpreting Pearson’s $r$, its 95% confidence interval, and its p-value. Keep rainfall continuous in the follow-up plots, compare the pairwise relationships, and explain what the observed patterns support about the sampled modern sites.
+
+## Take-Home Message
+
+Plot the paired observations first. Pearson’s $r$ describes a linear tendency and Spearman’s $r_s$ describes a monotonic tendency. The kukui plots show where a pooled summary can obscure a change across an environmental gradient. Study design and archaeological context determine how far the interpretation can travel.
+
+## References
+
+Carlson, D. L. (2017). *Quantitative methods in archaeology using R*. Cambridge University Press. <https://doi.org/10.1017/9781139628730>
+
+Cumming, G., & Calin-Jageman, R. (2024). *Introduction to the new statistics: Estimation, open science, and beyond* (2nd ed.). Routledge. <https://doi.org/10.4324/9781032689470>
+
+Dressler, W. W. (2015). *The 5 things you need to know about statistics: Quantification in ethnographic research*. Left Coast Press.
+
+Lincoln, N. K., McCoy, M. D., & Ladefoged, T. N. (2018). Stable carbon and nitrogen isotopes in kukui (*Aleurites moluccanus*) endocarp along rainfall and elevation gradients: Archaeological implications. *PLOS ONE, 13*(10), e0204654. <https://doi.org/10.1371/journal.pone.0204654>
+
+Madrigal, L. (2012). *Statistics for anthropology* (2nd ed.). Cambridge University Press. <https://doi.org/10.1017/CBO9781139022699>
+
+Perkins, M. A. (2026). *Using R for introductory statistics in social sciences*. Springer. <https://doi.org/10.1007/978-3-032-17145-0>

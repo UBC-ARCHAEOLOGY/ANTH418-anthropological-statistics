@@ -2625,27 +2625,6 @@
     "text": "Final Research Project\nDue Friday, 11 December 2026."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "ANTH418: Anthropological Statistics",
-    "section": "",
-    "text": "Welcome to ANTH418: Anthropological Statistics.\nThis course develops practical statistical thinking for archaeology and anthropology through real research datasets, R, RStudio, and Quarto."
-  },
-  {
-    "objectID": "index.html#start-here",
-    "href": "index.html#start-here",
-    "title": "ANTH418: Anthropological Statistics",
-    "section": "Start here",
-    "text": "Start here\n\nCourse Syllabus\nStudy Guides\n\nWeek 2 — Using R, RStudio, and Quarto\nWeek 3 — Measurement and Research Design\nWeek 4 — Measures of Central Tendency and Dispersion\nWeek 5 — Exploratory Data Analysis and Visualization\nWeek 6 — Data Transformation and Missing Values\nWeek 7 — Probability, Sampling, and Sampling Distributions\nWeek 8 — Confidence Intervals and Hypothesis Testing\nWeek 9 — Comparing Two Groups: t-tests\nWeek 11 — Chi-Square and Tests of Proportions\nWeek 12 — Analysis of Variance\n\nPractice Workbooks\n\nWeek 2 — R, RStudio, and Quarto\nWeek 3 — Measurement and Research Design\nWeek 4 — Measures of Central Tendency and Dispersion\nWeek 5 — Exploratory Data Analysis and Visualization\nWeek 6 — Data Transformation and Missing Values\nWeek 7 — Probability, Sampling, and Sampling Distributions\nWeek 8 — Confidence Intervals and Hypothesis Testing\nWeek 9 — Comparing Two Groups: t-tests\nWeek 11 — Chi-Square and Tests of Proportions\nWeek 12 — Analysis of Variance\n\nAssignments\n\nAssignment 1 — Knipper: Descriptive Statistics\nAssignment 2 — Kinbank: Data Visualization\nAssignment 3 — Seshat: Missing Data\nAssignment 4 — p3k14c: Sampling\nAssignment 5 — Teotihuacan: Statistical Inference\nAssignment 6 — Tell Tweini: t-tests\nAssignment 7 — Lesotho: Chi-Square\nAssignment 8 — Iron-Smelting Geochemistry: ANOVA\nAssignment 9 — Hawaiian Kukui Isotopes: Correlation\nAssignment 10 — Predicting Flake Mass: Regression\n\nR, RStudio & Quarto Resources"
-  },
-  {
-    "objectID": "index.html#course-platforms",
-    "href": "index.html#course-platforms",
-    "title": "ANTH418: Anthropological Statistics",
-    "section": "Course platforms",
-    "text": "Course platforms\nThis website contains study guides, readings, assignment materials, datasets, and reproducible computational resources.\nCanvas remains the official location for announcements, deadlines, assignment submissions, grades, and individual course communications."
-  },
-  {
     "objectID": "lecture-notes/index.html",
     "href": "lecture-notes/index.html",
     "title": "Lecture Notes",
@@ -5381,5 +5360,138 @@
     "title": "Week 12 — Analysis of Variance",
     "section": "",
     "text": "Loading presentation…\n\nStudy Guide · Practice Workbook · Week 12 readings\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "weeks/week13.html",
+    "href": "weeks/week13.html",
+    "title": "Week 13 — Measures of Association",
+    "section": "",
+    "text": "30 November and 2 December 2026\nKukui nutshell survives in Hawaiian archaeological deposits. Could the carbon-isotope composition of the shell help reconstruct the conditions in which the tree grew? Lincoln et al. (2018) start with modern samples from Hawaiʻi Island. They compare isotope values with elevation and rainfall, then ask why a pattern visible at wetter sites weakens when drier sites are included.\nThis week we identify the pairs → inspect a scatterplot → choose and calculate a measure → interpret the evidence. The kukui study connects those steps to Assignment 9 — Hawaiian Kukui Isotopes. The R workflow uses fictional measurements."
+  },
+  {
+    "objectID": "weeks/week13.html#overview",
+    "href": "weeks/week13.html#overview",
+    "title": "Week 13 — Measures of Association",
+    "section": "",
+    "text": "30 November and 2 December 2026\nKukui nutshell survives in Hawaiian archaeological deposits. Could the carbon-isotope composition of the shell help reconstruct the conditions in which the tree grew? Lincoln et al. (2018) start with modern samples from Hawaiʻi Island. They compare isotope values with elevation and rainfall, then ask why a pattern visible at wetter sites weakens when drier sites are included.\nThis week we identify the pairs → inspect a scatterplot → choose and calculate a measure → interpret the evidence. The kukui study connects those steps to Assignment 9 — Hawaiian Kukui Isotopes. The R workflow uses fictional measurements."
+  },
+  {
+    "objectID": "weeks/week13.html#learning-objectives",
+    "href": "weeks/week13.html#learning-objectives",
+    "title": "Week 13 — Measures of Association",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this week, you should be able to\n\nidentify the observational unit, preserve the pairing, and label both variables with their units\nuse a scatterplot to assess direction, form, spread, and potentially influential observations\nexplain how covariance becomes Pearson’s \\(r\\) and how ranking gives Spearman’s coefficient\ndistinguish a signed correlation from the share of variation accounted for by a fitted line\ndescribe an environmental threshold and explain what further evidence a causal or archaeological claim needs"
+  },
+  {
+    "objectID": "weeks/week13.html#required-readings",
+    "href": "weeks/week13.html#required-readings",
+    "title": "Week 13 — Measures of Association",
+    "section": "Required Readings",
+    "text": "Required Readings\n\nCarlson, D. L. (2017). Quantitative methods in archaeology using R. Cambridge University Press. Read §9.2, “Numeric Data – Association,” pp. 198–203. Compare the raw and ranked dart-point measurements. UBC Library\nPerkins, M. A. (2026). Using R for introductory statistics in social sciences. Springer. Read Chapter 9, “Correlation and Regression Modeling,” pp. 143–177. Follow the scatterplots and correlation checks into the bivariate regression example. UBC Library\nLincoln, N. K., McCoy, M. D., & Ladefoged, T. N. (2018). Stable carbon and nitrogen isotopes in kukui (Aleurites moluccanus) endocarp along rainfall and elevation gradients: Archaeological implications. PLOS ONE, 13(10), e0204654. Compare Figure 2 with Table 1 and consider how the sampling design bears on the archaeological interpretation. https://doi.org/10.1371/journal.pone.0204654"
+  },
+  {
+    "objectID": "weeks/week13.html#supplementary-readings",
+    "href": "weeks/week13.html#supplementary-readings",
+    "title": "Week 13 — Measures of Association",
+    "section": "Supplementary Readings",
+    "text": "Supplementary Readings\n\nCumming, G., & Calin-Jageman, R. (2024). Introduction to the new statistics: Estimation, open science, and beyond (2nd ed.). Routledge. Chapter 11 shows how a single point can change \\(r\\) and discusses causal interpretations. https://doi.org/10.4324/9781032689470\nDressler, W. W. (2015). The 5 things you need to know about statistics: Quantification in ethnographic research. Left Coast Press. Chapter 5, pp. 79–92, develops Pearson’s coefficient from paired deviations.\nMadrigal, L. (2012). Statistics for anthropology (2nd ed.). Cambridge University Press. Chapter 9, especially §9.2.1, works through Spearman’s ranks and ties. https://doi.org/10.1017/CBO9781139022699"
+  },
+  {
+    "objectID": "weeks/week13.html#identify-what-each-point-represents",
+    "href": "weeks/week13.html#identify-what-each-point-represents",
+    "title": "Week 13 — Measures of Association",
+    "section": "1. Identify what each point represents",
+    "text": "1. Identify what each point represents\nLincoln et al. (2018) collected 506 ripe fruits from 71 sites in western and southern Hawaiʻi Island in 2015. The researchers measured the inner shell, or endocarp, of individual nuts and summarized isotope measurements by site. Assignment 9 uses one record per site. In an elevation–carbon plot, each point pairs that site’s elevation with its site-level carbon isotope value. Several fruits or trees from the same site contribute to that summary. Nearby sites may also share environmental conditions, which matters when estimating uncertainty.\n\n\n\n\n\n\n\nVariable\nMeasurement\n\n\n\n\nElevation\nMetres (m)\n\n\nAnnual rainfall\nMillimetres per year (mm/year)\n\n\nCarbon isotope composition, δ¹³C\nPer mil (‰) relative to VPDB\n\n\nNitrogen isotope composition, δ¹⁵N\nPer mil (‰) relative to atmospheric nitrogen\n\n\n\nAn isotope value in per mil expresses a relative difference in isotope ratio from a standard. A δ¹³C value of −23‰ is higher than −27‰. Assignment 9 focuses on carbon. If either measurement in a pair is missing, omit that whole pair for the comparison and report how many complete pairs remain. Preserve the site identifier when sorting or joining data so the measurements stay matched."
+  },
+  {
+    "objectID": "weeks/week13.html#inspect-form-spread-and-unusual-observations",
+    "href": "weeks/week13.html#inspect-form-spread-and-unusual-observations",
+    "title": "Week 13 — Measures of Association",
+    "section": "2. Inspect form, spread, and unusual observations",
+    "text": "2. Inspect form, spread, and unusual observations\nPut elevation on the horizontal axis and δ¹³C on the vertical axis. Look for a rising or falling cloud, curvature, flattening, gaps, clusters, and changes in vertical spread. Ask whether a straight line would describe the full range. A site far from the others in elevation can pull the trend toward itself. A site far above or below the trend may have a large residual. An influential observation is one whose inclusion materially changes the estimate. Compare results with and without a flagged point as a sensitivity check. Use field and measurement records to decide whether an exclusion is justified (Perkins, 2026; Cumming & Calin-Jageman, 2024).\nLincoln et al. sampled an elevation gradient and a second transect with a relatively narrow elevation range and a wider rainfall range. Plotting rainfall against δ¹³C and displaying continuous rainfall on the elevation plot help show where the two environmental gradients overlap. An elevation–rainfall scatterplot shows how closely the gradients track each other in the sampled sites."
+  },
+  {
+    "objectID": "weeks/week13.html#covariance-and-pearsons-r",
+    "href": "weeks/week13.html#covariance-and-pearsons-r",
+    "title": "Week 13 — Measures of Association",
+    "section": "3. Covariance and Pearson’s r",
+    "text": "3. Covariance and Pearson’s r\nFor each complete pair, subtract each variable’s mean and multiply the two deviations. The product is positive when both values are above their means or both are below. It is negative when they lie on opposite sides of their means. Sample covariance combines these products across the \\(n\\) pairs (Dressler, 2015).\n\\[\n\\operatorname{cov}(x,y)=\\frac{\\sum_{i=1}^{n}(x_i-\\bar{x})(y_i-\\bar{y})}{n-1}.\n\\]\nFor elevation and δ¹³C, covariance is in metre–per mil units. Expressing elevation in kilometres divides that covariance by 1,000. Pearson’s \\(r\\) divides covariance by the two sample standard deviations, \\(s_x\\) and \\(s_y\\). Changing from metres to kilometres rescales the numerator and denominator equally, so \\(r\\) stays the same.\n\\[\nr=\\frac{\\operatorname{cov}(x,y)}{s_xs_y}.\n\\]\nPearson’s \\(r\\) summarizes linear association. It is symmetric in \\(x\\) and \\(y\\) and ranges from −1 to +1, with the endpoints representing points exactly on a falling or rising line. Both variables must vary for \\(r\\) to be defined. A value near zero indicates little overall linear association. A U-shaped relationship can still be strong because its falling and rising sections can cancel in the covariance (Carlson, 2017, §9.2)."
+  },
+  {
+    "objectID": "weeks/week13.html#spearmans-rank-correlation",
+    "href": "weeks/week13.html#spearmans-rank-correlation",
+    "title": "Week 13 — Measures of Association",
+    "section": "4. Spearman’s rank correlation",
+    "text": "4. Spearman’s rank correlation\nSpearman’s coefficient, \\(r_s\\), is Pearson’s correlation calculated on the ranks of the two variables. Rank each variable separately, assign the average rank to ties, and keep ranks paired by observation. It summarizes monotonic association. As one variable increases, the other tends to move in one direction, even if the rate of change varies. A steep rise followed by a gradual rise can yield high \\(r_s\\). A U-shaped pattern changes direction, so a single rank correlation can miss it too (Carlson, 2017; Madrigal, 2012).\nChoose the measure according to the question and the scatterplot. Pearson’s \\(r\\) describes how closely numerical values follow a straight line. Spearman’s \\(r_s\\) describes agreement in order and can also be used with ordinal data. Ranking reduces the effect of an observation’s numerical distance from the others, but an unusual pair of ranks can still matter. Comparing the two measures can prompt a closer look at the plot."
+  },
+  {
+    "objectID": "weeks/week13.html#reading-r-r²-and-uncertainty",
+    "href": "weeks/week13.html#reading-r-r²-and-uncertainty",
+    "title": "Week 13 — Measures of Association",
+    "section": "5. Reading r, r², and uncertainty",
+    "text": "5. Reading r, r², and uncertainty\nIn simple ordinary least-squares regression with an intercept, fitted to the same complete pairs, squaring Pearson’s \\(r\\) gives the coefficient of determination, \\(R^2\\). It is the fraction of the observed squared variation in the response around its mean accounted for by the fitted line. For instance, \\(r=-0.60\\) gives \\(R^2=0.36\\). The sign describes the direction of association and the square describes the share of variation accounted for by the line. Squaring Spearman’s coefficient does not give the share of variation accounted for in the original measurements (Carlson, 2017; Perkins, 2026).\nThe sample coefficient describes the observed pairs. For Pearson’s \\(r\\), the usual test of zero population correlation and the large-sample confidence interval in R rely on independent pairs and the usual bivariate-normal model. Inspect the scatterplot and sampling design before interpreting the inference. A p-value addresses compatibility with zero population correlation under the test assumptions. The confidence interval indicates how precisely the association is estimated. Even a precise estimate can describe a poor summary of a curved or clustered pattern."
+  },
+  {
+    "objectID": "weeks/week13.html#what-a-single-coefficient-can-hide",
+    "href": "weeks/week13.html#what-a-single-coefficient-can-hide",
+    "title": "Week 13 — Measures of Association",
+    "section": "6. What a single coefficient can hide",
+    "text": "6. What a single coefficient can hide\nIn Figure 2, Lincoln et al. (2018) show that drier sites departed from the pattern seen at wetter sites, especially when δ¹³C was plotted against the elevation-to-rainfall ratio. The Results identify a break around 970 mm/year of annual rainfall. Above that level, δ¹³C showed a stronger linear association with elevation than in the pooled sample. Below it, the authors found no statistically significant environmental associations for δ¹³C among the ten sites in that range. The nitrogen result was different. δ¹⁵N was associated with substrate age and did not show the carbon rainfall threshold.\n\n\n\n\n\n\nNoteReading the reported threshold\n\n\n\nThe Results, Figure 2, and the Table 1 note give 970 mm/year, while the Table 1 column headings print 960 mm/year. The guide follows the text and figure. The break describes a pattern in these sampled sites and motivates a water-stress hypothesis. Its location and generality need further evidence.\n\n\nA threshold can mark an abrupt shift or a change in slope. The scatterplot can show where the relationship changes and how many observations support each part of the pattern. A single correlation summarizes all the pairs together and can obscure where the slope changes. In Assignment 9, keep rainfall continuous and use the plots to discuss whether the elevation–δ¹³C relationship looks similar across the rainfall gradient."
+  },
+  {
+    "objectID": "weeks/week13.html#from-modern-sites-to-ancient-nutshell",
+    "href": "weeks/week13.html#from-modern-sites-to-ancient-nutshell",
+    "title": "Week 13 — Measures of Association",
+    "section": "7. From modern sites to ancient nutshell",
+    "text": "7. From modern sites to ancient nutshell\nElevation in Hawaiʻi covaries with conditions that can affect plant isotope composition, including temperature, humidity, and vapour pressure deficit. Lincoln et al. propose that the rainfall break may reflect water stress. Evaluating that mechanism would require evidence that distinguishes it from other conditions that change along the same gradients. Pairwise correlations among elevation, rainfall, and δ¹³C describe how they vary together. Estimating an elevation association adjusted for rainfall would require a multivariable model.\nUsing the modern pattern to interpret an archaeological specimen also requires evidence about where the nut grew. People could have transported nuts between environments. Past atmospheric isotope composition and alterations during charring or burial can affect comparisons with modern material. Local growing conditions are more plausible when the context supports local origin and the isotope comparison accounts for those differences (Lincoln et al., 2018)."
+  },
+  {
+    "objectID": "weeks/week13.html#key-distinctions-to-remember",
+    "href": "weeks/week13.html#key-distinctions-to-remember",
+    "title": "Week 13 — Measures of Association",
+    "section": "Key Distinctions to Remember",
+    "text": "Key Distinctions to Remember\n\n\n\n\n\n\n\nQuestion\nEvidence to report\n\n\n\n\nWhat do we compare?\nThe unit of observation, matched measurements, units, and number of complete pairs\n\n\nWhat shape do the pairs follow?\nScatterplot direction, curvature, spread, and unusual observations\n\n\nHow strong is the linear association?\nPearson’s \\(r\\) with uncertainty when the sampling and model support it\n\n\nHow well do the ranks agree?\nSpearman’s \\(r_s\\) and the shape of the original scatterplot\n\n\nWhat share of observed variation does the line account for?\nPearson’s \\(r^2\\) for simple OLS with an intercept\n\n\nWhat can we infer about past environments?\nThe modern sampling design and independent evidence on mechanism, preservation, and origin"
+  },
+  {
+    "objectID": "weeks/week13.html#study-questions-and-preparation-for-assignment-9",
+    "href": "weeks/week13.html#study-questions-and-preparation-for-assignment-9",
+    "title": "Week 13 — Measures of Association",
+    "section": "8. Study Questions and Preparation for Assignment 9",
+    "text": "8. Study Questions and Preparation for Assignment 9\n\nWhat goes wrong if you sort rainfall and isotope values independently before calculating a correlation?\nWhat happens to covariance and Pearson’s \\(r\\) if you convert rainfall from mm/year to m/year?\nSketch a curved relationship where Spearman’s coefficient is high. How would the plot have to change for both correlations to be near zero?\nIf Pearson’s \\(r=-0.70\\), what does its sign tell you? What does the corresponding simple regression \\(R^2\\) tell you?\nAdd the fictional site K to the first scatterplot. What about its position accounts for the change in \\(r\\)? What would you check before excluding a real site like it?\nWhere does the fitted line systematically miss the points in the fictional threshold plot? What detail about the observations is lost when you report only the coefficient?\nWhat observations could help distinguish water stress from other environmental conditions that vary with elevation? What evidence would you need to apply a modern calibration to an excavated shell?\n\nBefore Assignment 9 — Hawaiian Kukui Isotopes, read the case study and identify what each site record represents. Inspect the elevation–δ¹³C plot before interpreting Pearson’s \\(r\\), its 95% confidence interval, and its p-value. Keep rainfall continuous in the follow-up plots, compare the pairwise relationships, and explain what the observed patterns support about the sampled modern sites."
+  },
+  {
+    "objectID": "weeks/week13.html#take-home-message",
+    "href": "weeks/week13.html#take-home-message",
+    "title": "Week 13 — Measures of Association",
+    "section": "Take-Home Message",
+    "text": "Take-Home Message\nPlot the paired observations first. Pearson’s \\(r\\) describes a linear tendency and Spearman’s \\(r_s\\) describes a monotonic tendency. The kukui plots show where a pooled summary can obscure a change across an environmental gradient. Study design and archaeological context determine how far the interpretation can travel."
+  },
+  {
+    "objectID": "weeks/week13.html#references",
+    "href": "weeks/week13.html#references",
+    "title": "Week 13 — Measures of Association",
+    "section": "References",
+    "text": "References\nCarlson, D. L. (2017). Quantitative methods in archaeology using R. Cambridge University Press. https://doi.org/10.1017/9781139628730\nCumming, G., & Calin-Jageman, R. (2024). Introduction to the new statistics: Estimation, open science, and beyond (2nd ed.). Routledge. https://doi.org/10.4324/9781032689470\nDressler, W. W. (2015). The 5 things you need to know about statistics: Quantification in ethnographic research. Left Coast Press.\nLincoln, N. K., McCoy, M. D., & Ladefoged, T. N. (2018). Stable carbon and nitrogen isotopes in kukui (Aleurites moluccanus) endocarp along rainfall and elevation gradients: Archaeological implications. PLOS ONE, 13(10), e0204654. https://doi.org/10.1371/journal.pone.0204654\nMadrigal, L. (2012). Statistics for anthropology (2nd ed.). Cambridge University Press. https://doi.org/10.1017/CBO9781139022699\nPerkins, M. A. (2026). Using R for introductory statistics in social sciences. Springer. https://doi.org/10.1007/978-3-032-17145-0"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "ANTH418: Anthropological Statistics",
+    "section": "",
+    "text": "Welcome to ANTH418: Anthropological Statistics.\nThis course develops practical statistical thinking for archaeology and anthropology through real research datasets, R, RStudio, and Quarto."
+  },
+  {
+    "objectID": "index.html#start-here",
+    "href": "index.html#start-here",
+    "title": "ANTH418: Anthropological Statistics",
+    "section": "Start here",
+    "text": "Start here\n\nCourse Syllabus\nStudy Guides\n\nWeek 2 — Using R, RStudio, and Quarto\nWeek 3 — Measurement and Research Design\nWeek 4 — Measures of Central Tendency and Dispersion\nWeek 5 — Exploratory Data Analysis and Visualization\nWeek 6 — Data Transformation and Missing Values\nWeek 7 — Probability, Sampling, and Sampling Distributions\nWeek 8 — Confidence Intervals and Hypothesis Testing\nWeek 9 — Comparing Two Groups: t-tests\nWeek 11 — Chi-Square and Tests of Proportions\nWeek 12 — Analysis of Variance\nWeek 13 — Measures of Association\n\nPractice Workbooks\n\nWeek 2 — R, RStudio, and Quarto\nWeek 3 — Measurement and Research Design\nWeek 4 — Measures of Central Tendency and Dispersion\nWeek 5 — Exploratory Data Analysis and Visualization\nWeek 6 — Data Transformation and Missing Values\nWeek 7 — Probability, Sampling, and Sampling Distributions\nWeek 8 — Confidence Intervals and Hypothesis Testing\nWeek 9 — Comparing Two Groups: t-tests\nWeek 11 — Chi-Square and Tests of Proportions\nWeek 12 — Analysis of Variance\n\nAssignments\n\nAssignment 1 — Knipper: Descriptive Statistics\nAssignment 2 — Kinbank: Data Visualization\nAssignment 3 — Seshat: Missing Data\nAssignment 4 — p3k14c: Sampling\nAssignment 5 — Teotihuacan: Statistical Inference\nAssignment 6 — Tell Tweini: t-tests\nAssignment 7 — Lesotho: Chi-Square\nAssignment 8 — Iron-Smelting Geochemistry: ANOVA\nAssignment 9 — Hawaiian Kukui Isotopes: Correlation\nAssignment 10 — Predicting Flake Mass: Regression\n\nR, RStudio & Quarto Resources"
+  },
+  {
+    "objectID": "index.html#course-platforms",
+    "href": "index.html#course-platforms",
+    "title": "ANTH418: Anthropological Statistics",
+    "section": "Course platforms",
+    "text": "Course platforms\nThis website contains study guides, readings, assignment materials, datasets, and reproducible computational resources.\nCanvas remains the official location for announcements, deadlines, assignment submissions, grades, and individual course communications."
   }
 ]
