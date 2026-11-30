@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>ANTH418 Week 14 Practice Workbook – ANTH418: Anthropological Statistics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-e0b7586c60a3dfafa58c3aa0563cd08b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">ANTH418: Anthropological Statistics</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../syllabus.html"> 
+<span class="menu-text">Syllabus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../lecture-notes/index.html"> 
+<span class="menu-text">Lecture Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../lecture-presentations/index.html"> 
+<span class="menu-text">Lecture Presentations</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-study-guides" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Study Guides</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-study-guides">    
+        <li>
+    <a class="dropdown-item" href="../weeks/week02.html">
+ <span class="dropdown-text">Week 2 — R, RStudio &amp; Quarto</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week03.html">
+ <span class="dropdown-text">Week 3 — Measurement &amp; Research Design</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week04.html">
+ <span class="dropdown-text">Week 4 — Central Tendency &amp; Dispersion</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week05.html">
+ <span class="dropdown-text">Week 5 — EDA &amp; Visualization</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week06.html">
+ <span class="dropdown-text">Week 6 — Transformation &amp; Missing Data</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week07.html">
+ <span class="dropdown-text">Week 7 — Probability &amp; Sampling</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week08.html">
+ <span class="dropdown-text">Week 8 — Confidence Intervals &amp; Hypothesis Testing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week09.html">
+ <span class="dropdown-text">Week 9 — Comparing Two Groups: t-tests</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week11.html">
+ <span class="dropdown-text">Week 11 — Chi-Square &amp; Tests of Proportions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week12.html">
+ <span class="dropdown-text">Week 12 — Analysis of Variance</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week13.html">
+ <span class="dropdown-text">Week 13 — Measures of Association</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../weeks/week14.html">
+ <span class="dropdown-text">Week 14 — Regression Analysis</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-practice-workbooks" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Practice Workbooks</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-practice-workbooks">    
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week02.html">
+ <span class="dropdown-text">Week 2 — R, RStudio &amp; Quarto</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week03.html">
+ <span class="dropdown-text">Week 3 — Measurement &amp; Research Design</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week04.html">
+ <span class="dropdown-text">Week 4 — Central Tendency &amp; Dispersion</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week05.html">
+ <span class="dropdown-text">Week 5 — EDA &amp; Visualization</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week06.html">
+ <span class="dropdown-text">Week 6 — Transformation &amp; Missing Data</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week07.html">
+ <span class="dropdown-text">Week 7 — Probability &amp; Sampling</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week08.html">
+ <span class="dropdown-text">Week 8 — Confidence Intervals &amp; Hypothesis Testing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week09.html">
+ <span class="dropdown-text">Week 9 — Comparing Two Groups: t-tests</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week11.html">
+ <span class="dropdown-text">Week 11 — Chi-Square &amp; Tests of Proportions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week12.html">
+ <span class="dropdown-text">Week 12 — Analysis of Variance</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week13.html">
+ <span class="dropdown-text">Week 13 — Measures of Association</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../practice-workbooks/week14.html">
+ <span class="dropdown-text">Week 14 — Regression Analysis</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../assignments/index.html"> 
+<span class="menu-text">Assignments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../readings/index.html"> 
+<span class="menu-text">Readings</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../resources/index.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#how-to-use-this-workbook" id="toc-how-to-use-this-workbook" class="nav-link active" data-scroll-target="#how-to-use-this-workbook">How to use this workbook</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#movement-i-from-correlation-to-a-fitted-line" id="toc-movement-i-from-correlation-to-a-fitted-line" class="nav-link" data-scroll-target="#movement-i-from-correlation-to-a-fitted-line">Movement I — From Correlation to a Fitted Line</a>
+  <ul class="collapse">
+  <li><a href="#inspect-the-paired-flake-measurements" id="toc-inspect-the-paired-flake-measurements" class="nav-link" data-scroll-target="#inspect-the-paired-flake-measurements">1. Inspect the paired flake measurements</a>
+  <ul class="collapse">
+  <li><a href="#practice-1" id="toc-practice-1" class="nav-link" data-scroll-target="#practice-1">Practice 1</a></li>
+  </ul></li>
+  <li><a href="#choose-a-response-and-inspect-the-scatterplot" id="toc-choose-a-response-and-inspect-the-scatterplot" class="nav-link" data-scroll-target="#choose-a-response-and-inspect-the-scatterplot">2. Choose a response and inspect the scatterplot</a>
+  <ul class="collapse">
+  <li><a href="#practice-2" id="toc-practice-2" class="nav-link" data-scroll-target="#practice-2">Practice 2</a></li>
+  </ul></li>
+  <li><a href="#connect-least-squares-to-one-residual" id="toc-connect-least-squares-to-one-residual" class="nav-link" data-scroll-target="#connect-least-squares-to-one-residual">3. Connect least squares to one residual</a>
+  <ul class="collapse">
+  <li><a href="#practice-3" id="toc-practice-3" class="nav-link" data-scroll-target="#practice-3">Practice 3</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#movement-ii-fit-transform-and-diagnose" id="toc-movement-ii-fit-transform-and-diagnose" class="nav-link" data-scroll-target="#movement-ii-fit-transform-and-diagnose">Movement II — Fit, Transform, and Diagnose</a>
+  <ul class="collapse">
+  <li><a href="#fit-the-model-and-check-the-hand-calculation" id="toc-fit-the-model-and-check-the-hand-calculation" class="nav-link" data-scroll-target="#fit-the-model-and-check-the-hand-calculation">4. Fit the model and check the hand calculation</a>
+  <ul class="collapse">
+  <li><a href="#practice-4" id="toc-practice-4" class="nav-link" data-scroll-target="#practice-4">Practice 4</a></li>
+  </ul></li>
+  <li><a href="#interpret-the-slope-in-grams-through-a-ratio" id="toc-interpret-the-slope-in-grams-through-a-ratio" class="nav-link" data-scroll-target="#interpret-the-slope-in-grams-through-a-ratio">5. Interpret the slope in grams through a ratio</a>
+  <ul class="collapse">
+  <li><a href="#practice-5" id="toc-practice-5" class="nav-link" data-scroll-target="#practice-5">Practice 5</a></li>
+  </ul></li>
+  <li><a href="#diagnose-the-line-and-check-the-effect-of-a-distant-flake" id="toc-diagnose-the-line-and-check-the-effect-of-a-distant-flake" class="nav-link" data-scroll-target="#diagnose-the-line-and-check-the-effect-of-a-distant-flake">6. Diagnose the line and check the effect of a distant flake</a>
+  <ul class="collapse">
+  <li><a href="#practice-6" id="toc-practice-6" class="nav-link" data-scroll-target="#practice-6">Practice 6</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#movement-iii-prediction-explanation-and-archaeological-transfer" id="toc-movement-iii-prediction-explanation-and-archaeological-transfer" class="nav-link" data-scroll-target="#movement-iii-prediction-explanation-and-archaeological-transfer">Movement III — Prediction, Explanation, and Archaeological Transfer</a>
+  <ul class="collapse">
+  <li><a href="#compare-two-interval-targets-at-one-thickness" id="toc-compare-two-interval-targets-at-one-thickness" class="nav-link" data-scroll-target="#compare-two-interval-targets-at-one-thickness">7. Compare two interval targets at one thickness</a>
+  <ul class="collapse">
+  <li><a href="#practice-7" id="toc-practice-7" class="nav-link" data-scroll-target="#practice-7">Practice 7</a></li>
+  </ul></li>
+  <li><a href="#decide-where-prediction-is-supported" id="toc-decide-where-prediction-is-supported" class="nav-link" data-scroll-target="#decide-where-prediction-is-supported">8. Decide where prediction is supported</a>
+  <ul class="collapse">
+  <li><a href="#practice-8" id="toc-practice-8" class="nav-link" data-scroll-target="#practice-8">Practice 8</a></li>
+  </ul></li>
+  <li><a href="#return-to-the-archaeological-question" id="toc-return-to-the-archaeological-question" class="nav-link" data-scroll-target="#return-to-the-archaeological-question">9. Return to the archaeological question</a>
+  <ul class="collapse">
+  <li><a href="#practice-9" id="toc-practice-9" class="nav-link" data-scroll-target="#practice-9">Practice 9</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#conceptual-debugging" id="toc-conceptual-debugging" class="nav-link" data-scroll-target="#conceptual-debugging">Conceptual debugging</a>
+  <ul class="collapse">
+  <li><a href="#diagnose-and-rewrite-each-claim" id="toc-diagnose-and-rewrite-each-claim" class="nav-link" data-scroll-target="#diagnose-and-rewrite-each-claim">10. Diagnose and rewrite each claim</a></li>
+  </ul></li>
+  <li><a href="#integrated-fictional-analysis" id="toc-integrated-fictional-analysis" class="nav-link" data-scroll-target="#integrated-fictional-analysis">Integrated fictional analysis</a>
+  <ul class="collapse">
+  <li><a href="#write-a-short-analysis-in-assignment-10-order" id="toc-write-a-short-analysis-in-assignment-10-order" class="nav-link" data-scroll-target="#write-a-short-analysis-in-assignment-10-order">11. Write a short analysis in Assignment 10 order</a></li>
+  </ul></li>
+  <li><a href="#mastery-checklist" id="toc-mastery-checklist" class="nav-link" data-scroll-target="#mastery-checklist">Mastery checklist</a></li>
+  <li><a href="#final-challenge-explain-the-workflow-without-code" id="toc-final-challenge-explain-the-workflow-without-code" class="nav-link" data-scroll-target="#final-challenge-explain-the-workflow-without-code">Final challenge — explain the workflow without code</a></li>
+  <li><a href="#clean-render-test" id="toc-clean-render-test" class="nav-link" data-scroll-target="#clean-render-test">Clean Render Test</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">ANTH418 Week 14 Practice Workbook</h1>
+<p class="subtitle lead">Regression Analysis</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-tip callout-titled" title="Start here — download the editable workbook">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Start here — download the editable workbook
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This webpage is the rendered version of an <strong>editable Quarto workbook</strong>.</p>
+<ol type="1">
+<li><a href="../downloads/practice-workbooks/ANTH418_Week14_Practice.zip"><strong>Download Week 14 Practice Package (.zip)</strong></a> and unzip it.</li>
+<li>Open <strong>week14-practice.qmd</strong> in RStudio. Keep the <strong>data</strong> folder beside it.</li>
+<li>Work in order. For each exercise, <strong>predict → run → inspect → explain</strong>.</li>
+<li>Write your explanations in the QMD, render as you go, and finish with the <strong>Clean Render Test</strong>.</li>
+</ol>
+</div>
+</div>
+<section id="how-to-use-this-workbook" class="level1">
+<h1>How to use this workbook</h1>
+<p><strong>Monday, 7 December 2026</strong></p>
+<p>Read the <a href="../weeks/week14.html">Week 14 Study Guide</a> for the concepts. This workbook follows the applied workflow of <a href="../assignments/assignment10_flake_regression/assignment10_flake_regression.html">Assignment 10 — Predicting Flake Mass</a>.</p>
+<p>All measurements and calculations in the workbook use <strong>fictional experimental flakes</strong>. Each row represents one flake. Blank entries are intentional. Use the exercise data for practice and open Assignment 10 separately for your assignment.</p>
+</section>
+<section id="learning-objectives" class="level1">
+<h1>Learning objectives</h1>
+<ul>
+<li>Audit paired measurements and distinguish a predictor, a response, a fitted value, and a residual.</li>
+<li>Fit a simple regression and interpret slope, uncertainty, and <span class="math inline">\(R^2\)</span> on the fitted scale.</li>
+<li>Interpret a log-response slope as a ratio of fitted geometric means.</li>
+<li>Diagnose model fit, distinguish mean-response and individual prediction intervals, and assess extrapolation and archaeological transfer.</li>
+</ul>
+</section>
+<section id="movement-i-from-correlation-to-a-fitted-line" class="level1">
+<h1>Movement I — From Correlation to a Fitted Line</h1>
+<section id="inspect-the-paired-flake-measurements" class="level2">
+<h2 class="anchored" data-anchor-id="inspect-the-paired-flake-measurements">1. Inspect the paired flake measurements</h2>
+<p><strong>Predict.</strong> What does one row represent? If one thickness is missing and one mass is missing, how can you tell how many complete pairs remain?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>data_path <span class="ot">&lt;-</span> <span class="st">"data/fictional_flakes.csv"</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (<span class="sc">!</span><span class="fu">file.exists</span>(data_path)) {</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  data_path <span class="ot">&lt;-</span> <span class="st">"data/week14/fictional_flakes.csv"</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>flakes <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(data_path, <span class="at">na.strings =</span> <span class="fu">c</span>(<span class="st">""</span>, <span class="st">"NA"</span>))</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>measurements <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"mean_thickness"</span>, <span class="st">"weight"</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="fu">str</span>(flakes)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>'data.frame':   19 obs. of  3 variables:
+ $ flake_id      : chr  "W01" "W02" "W03" "W04" ...
+ $ mean_thickness: num  2.5 3.1 3.7 4.4 4.9 5.5 6 6.7 7.3 7.9 ...
+ $ weight        : num  1.8 3.3 2.5 4.8 3.1 5.8 4.3 10.2 6.7 8.9 ...</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">missing_ids =</span> <span class="fu">sum</span>(<span class="fu">is.na</span>(flakes<span class="sc">$</span>flake_id) <span class="sc">|</span> flakes<span class="sc">$</span>flake_id <span class="sc">==</span> <span class="st">""</span>),</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">duplicate_ids =</span> <span class="fu">sum</span>(<span class="fu">duplicated</span>(flakes<span class="sc">$</span>flake_id)))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  missing_ids duplicate_ids 
+            0             0 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">colSums</span>(<span class="fu">is.na</span>(flakes[measurements]))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>mean_thickness         weight 
+             1              1 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>complete <span class="ot">&lt;-</span> <span class="fu">complete.cases</span>(flakes[measurements])</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>pairs <span class="ot">&lt;-</span> flakes[complete, ]</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(<span class="fu">is.finite</span>(pairs<span class="sc">$</span>mean_thickness)),</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>          <span class="fu">all</span>(<span class="fu">is.finite</span>(pairs<span class="sc">$</span>weight) <span class="sc">&amp;</span> pairs<span class="sc">$</span>weight <span class="sc">&gt;</span> <span class="dv">0</span>))</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>pairs<span class="sc">$</span>log_weight <span class="ot">&lt;-</span> <span class="fu">log10</span>(pairs<span class="sc">$</span>weight)</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="fu">rownames</span>(pairs) <span class="ot">&lt;-</span> pairs<span class="sc">$</span>flake_id</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">records =</span> <span class="fu">nrow</span>(flakes), <span class="at">complete_pairs =</span> <span class="fu">nrow</span>(pairs))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       records complete_pairs 
+            19             17 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(pairs[<span class="fu">c</span>(<span class="st">"weight"</span>, <span class="st">"mean_thickness"</span>, <span class="st">"log_weight"</span>)])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>     weight       mean_thickness     log_weight    
+ Min.   : 1.800   Min.   : 2.500   Min.   :0.2553  
+ 1st Qu.: 4.300   1st Qu.: 4.900   1st Qu.:0.6335  
+ Median : 6.700   Median : 7.300   Median :0.8261  
+ Mean   : 9.682   Mean   : 7.641   Mean   :0.8654  
+ 3rd Qu.:13.200   3rd Qu.:10.000   3rd Qu.:1.1206  
+ Max.   :26.000   Max.   :16.200   Max.   :1.4150  </code></pre>
+</div>
+</div>
+<section id="practice-1" class="level3">
+<h3 class="anchored" data-anchor-id="practice-1">Practice 1</h3>
+<p>Report the unit of analysis, the units of mean thickness and recorded mass, the number of missing values in each measurement, and the number of complete pairs. Identify the excluded records by flake ID. Explain why the model checks masses before taking logarithms and why separate summaries of the two columns cannot replace matching rows.</p>
+</section>
+</section>
+<section id="choose-a-response-and-inspect-the-scatterplot" class="level2">
+<h2 class="anchored" data-anchor-id="choose-a-response-and-inspect-the-scatterplot">2. Choose a response and inspect the scatterplot</h2>
+<p><strong>Predict.</strong> Pearson’s <span class="math inline">\(r\)</span> stays the same when you exchange the variables. What question would the regression answer if you swapped thickness and log mass?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>scatter <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(pairs, <span class="fu">aes</span>(mean_thickness, log_weight)) <span class="sc">+</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">colour =</span> <span class="st">"#214b5a"</span>, <span class="at">size =</span> <span class="fl">2.6</span>) <span class="sc">+</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Mean thickness (mm)"</span>, <span class="at">y =</span> <span class="fu">expression</span>(log[<span class="dv">10</span>]<span class="sc">*</span><span class="st">"(mass in g)"</span>)) <span class="sc">+</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">14</span>)</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>scatter</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-thickness-scatter" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Log mass generally increases with thickness. One point sits well to the right of the main cluster.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-thickness-scatter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week14_files/figure-html/fig-thickness-scatter-1.png" class="img-fluid figure-img" alt="Log mass generally increases with thickness. One point sits well to the right of the main cluster." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-thickness-scatter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Fictional paired measurements before fitting a line.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Inspect before continuing.</strong> Write down the direction, whether the relationship looks roughly straight, how the vertical spread varies, and any observations you would investigate. Then predict where the confidence band will be narrowest.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>example_flake <span class="ot">&lt;-</span> pairs[pairs<span class="sc">$</span>flake_id <span class="sc">==</span> <span class="st">"W08"</span>, ]</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>scatter <span class="sc">+</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x, <span class="at">level =</span> <span class="fl">0.95</span>,</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>              <span class="at">colour =</span> <span class="st">"#214b5a"</span>, <span class="at">fill =</span> <span class="st">"#9bc1cc"</span>) <span class="sc">+</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> example_flake, <span class="at">shape =</span> <span class="dv">1</span>, <span class="at">size =</span> <span class="fl">3.5</span>, <span class="at">colour =</span> <span class="st">"#9c482c"</span>) <span class="sc">+</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> example_flake, <span class="fu">aes</span>(<span class="at">label =</span> flake_id),</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>            <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.9</span>, <span class="at">colour =</span> <span class="st">"#9c482c"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-mean-band" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A rising straight line and shaded mean-response confidence band. W08 is above the fitted line.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mean-band-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week14_files/figure-html/fig-mean-band-1.png" class="img-fluid figure-img" alt="A rising straight line and shaded mean-response confidence band. W08 is above the fitted line." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mean-band-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Fictional fitted line and pointwise 95% confidence band for the mean log response. W08 is labelled for the residual exercise.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<section id="practice-2" class="level3">
+<h3 class="anchored" data-anchor-id="practice-2">Practice 2</h3>
+<p>State the response and predictor, then explain what the line estimates at a fixed thickness. Locate the narrowest part of the band. Explain why a point outside the band need not be an unusual individual flake.</p>
+</section>
+</section>
+<section id="connect-least-squares-to-one-residual" class="level2">
+<h2 class="anchored" data-anchor-id="connect-least-squares-to-one-residual">3. Connect least squares to one residual</h2>
+<p><strong>Predict.</strong> From the position of W08 in the fitted plot, predict the sign of its residual.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>example_flake[<span class="fu">c</span>(<span class="st">"flake_id"</span>, <span class="st">"mean_thickness"</span>, <span class="st">"weight"</span>, <span class="st">"log_weight"</span>)]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>    flake_id mean_thickness weight log_weight
+W08      W08            6.7   10.2     1.0086</code></pre>
+</div>
+</div>
+<section id="practice-3" class="level3">
+<h3 class="anchored" data-anchor-id="practice-3">Practice 3</h3>
+<p>Mark the observed response and the fitted response you would read from the line at W08’s thickness. Sketch the vertical segment between them. Explain why squaring the residuals prevents positive and negative differences from cancelling. Least squares chooses the line that minimizes the sum of those squares on the <strong>log-mass scale</strong>. Record your prediction and return to W08 after fitting the model.</p>
+</section>
+</section>
+</section>
+<section id="movement-ii-fit-transform-and-diagnose" class="level1">
+<h1>Movement II — Fit, Transform, and Diagnose</h1>
+<section id="fit-the-model-and-check-the-hand-calculation" class="level2">
+<h2 class="anchored" data-anchor-id="fit-the-model-and-check-the-hand-calculation">4. Fit the model and check the hand calculation</h2>
+<p><strong>Predict.</strong> What sign should the slope have? Compare zero thickness with the values on the plot. How would that affect your interpretation of the intercept?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>fit <span class="ot">&lt;-</span> <span class="fu">lm</span>(log_weight <span class="sc">~</span> mean_thickness, <span class="at">data =</span> pairs, <span class="at">na.action =</span> na.fail)</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>fit_summary <span class="ot">&lt;-</span> <span class="fu">summary</span>(fit)</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="fu">nobs</span>(fit)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 17</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">range</span>(pairs<span class="sc">$</span>mean_thickness)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1]  2.5 16.2</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">coef</span>(fit_summary)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                Estimate  Std. Error  t value     Pr(&gt;|t|)
+(Intercept)    0.1971013 0.075300381 2.617534 1.940910e-02
+mean_thickness 0.0874655 0.008941884 9.781552 6.676684e-08</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">confint</span>(fit, <span class="st">"mean_thickness"</span>, <span class="at">level =</span> <span class="fl">0.95</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                    2.5 %    97.5 %
+mean_thickness 0.06840633 0.1065247</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>pearson <span class="ot">&lt;-</span> <span class="fu">with</span>(pairs, <span class="fu">cor</span>(mean_thickness, log_weight))</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">pearson_squared =</span> pearson<span class="sc">^</span><span class="dv">2</span>, <span class="at">model_R_squared =</span> fit_summary<span class="sc">$</span>r.squared)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>pearson_squared model_R_squared 
+      0.8644726       0.8644726 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="fu">all.equal</span>(pearson<span class="sc">^</span><span class="dv">2</span>, fit_summary<span class="sc">$</span>r.squared)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] TRUE</code></pre>
+</div>
+</div>
+<p><strong>Return to W08.</strong> Use the numbers in the coefficient table and W08’s measured thickness to calculate <span class="math inline">\(b_0+b_1x\)</span> by hand. Subtract it from the observed log mass and square the difference before checking below.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>b0 <span class="ot">&lt;-</span> <span class="fu">unname</span>(<span class="fu">coef</span>(fit)[<span class="st">"(Intercept)"</span>])</span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>b1 <span class="ot">&lt;-</span> <span class="fu">unname</span>(<span class="fu">coef</span>(fit)[<span class="st">"mean_thickness"</span>])</span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>hand_fitted <span class="ot">&lt;-</span> b0 <span class="sc">+</span> b1 <span class="sc">*</span> example_flake<span class="sc">$</span>mean_thickness</span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>hand_residual <span class="ot">&lt;-</span> example_flake<span class="sc">$</span>log_weight <span class="sc">-</span> hand_fitted</span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">c</span>(<span class="at">observed =</span> example_flake<span class="sc">$</span>log_weight, <span class="at">fitted =</span> hand_fitted,</span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">residual =</span> hand_residual, <span class="at">squared_residual =</span> hand_residual<span class="sc">^</span><span class="dv">2</span>), <span class="dv">5</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        observed           fitted         residual squared_residual 
+         1.00860          0.78312          0.22548          0.05084 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="fu">all.equal</span>(hand_fitted, <span class="fu">unname</span>(<span class="fu">fitted</span>(fit)[<span class="st">"W08"</span>]))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] TRUE</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="fu">all.equal</span>(hand_residual, <span class="fu">unname</span>(<span class="fu">residuals</span>(fit)[<span class="st">"W08"</span>]))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] TRUE</code></pre>
+</div>
+</div>
+<section id="practice-4" class="level3">
+<h3 class="anchored" data-anchor-id="practice-4">Practice 4</h3>
+<p>Report <span class="math inline">\(n\)</span>, the intercept and slope, the slope’s 95% confidence interval and two-sided p-value, and <span class="math inline">\(R^2\)</span>. Interpret the slope in log₁₀-mass units per millimetre. Explain what the slope interval and p-value say under the model assumptions, and why the intercept at 0 mm has limited physical meaning. Give the sign and meaning of W08’s residual. Explain why the squared Pearson correlation and <span class="math inline">\(R^2\)</span> agree here, and name the response scale to which <span class="math inline">\(R^2\)</span> refers.</p>
+</section>
+</section>
+<section id="interpret-the-slope-in-grams-through-a-ratio" class="level2">
+<h2 class="anchored" data-anchor-id="interpret-the-slope-in-grams-through-a-ratio">5. Interpret the slope in grams through a ratio</h2>
+<p><strong>Predict.</strong> A straight line adds <span class="math inline">\(b_1\)</span> on the log scale for each additional millimetre. On the original scale, will the fitted change be a fixed difference in grams or a fixed ratio?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>factor_per_mm <span class="ot">&lt;-</span> <span class="dv">10</span><span class="sc">^</span>b1</span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">factor_per_mm =</span> factor_per_mm,</span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">percent_change =</span> (factor_per_mm <span class="sc">-</span> <span class="dv">1</span>) <span class="sc">*</span> <span class="dv">100</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> factor_per_mm percent_change 
+       1.22311       22.31100 </code></pre>
+</div>
+</div>
+<section id="practice-5" class="level3">
+<h3 class="anchored" data-anchor-id="practice-5">Practice 5</h3>
+<p>Write both a multiplicative and a percentage interpretation for two flakes differing by one millimetre in mean thickness. Exponentiating the mean of the logs gives a geometric mean on the mass scale. Explain why the resulting ratio compares fitted geometric-mean masses and why estimating the <strong>conditional arithmetic mean</strong> needs information about variability on the log scale and an appropriate retransformation method.</p>
+</section>
+</section>
+<section id="diagnose-the-line-and-check-the-effect-of-a-distant-flake" class="level2">
+<h2 class="anchored" data-anchor-id="diagnose-the-line-and-check-the-effect-of-a-distant-flake">6. Diagnose the line and check the effect of a distant flake</h2>
+<p><strong>Predict.</strong> Sketch how a curve and a widening funnel would each look in the residuals-versus-fitted plot. Which one would make you question the fitted mean function?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(fit, <span class="at">which =</span> <span class="dv">1</span>, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="st">"#214b5a"</span>, <span class="at">sub.caption =</span> <span class="st">""</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-residuals" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Residuals lie on both sides of zero over the fitted log-mass range, with a negative residual for the rightmost flake.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-residuals-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week14_files/figure-html/fig-residuals-1.png" class="img-fluid figure-img" alt="Residuals lie on both sides of zero over the fitted log-mass range, with a negative residual for the rightmost flake." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-residuals-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Residuals versus fitted values. Does the centre or spread of the residual cloud change?
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Predict.</strong> Where would much heavier tails than a normal distribution show up in a Q–Q plot?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(fit, <span class="at">which =</span> <span class="dv">2</span>, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="st">"#214b5a"</span>, <span class="at">sub.caption =</span> <span class="st">""</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-qq" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Standardized residuals plotted against theoretical normal quantiles, with a reference line.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-qq-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week14_files/figure-html/fig-qq-1.png" class="img-fluid figure-img" alt="Standardized residuals plotted against theoretical normal quantiles, with a reference line." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-qq-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Normal Q–Q plot. How closely do standardized residuals follow the reference line, especially at the ends?
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Predict.</strong> Which flake is likely to have high leverage because of its thickness? Which part of this plot shows unusual log mass given thickness?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(fit, <span class="at">which =</span> <span class="dv">5</span>, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="st">"#214b5a"</span>,</span>
+<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>     <span class="at">sub.caption =</span> <span class="st">""</span>, <span class="at">cook.levels =</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="dv">1</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-leverage" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Standardized residuals plotted against leverage, with a separated high-leverage point and dashed Cook’s distance contours.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-leverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week14_files/figure-html/fig-leverage-1.png" class="img-fluid figure-img" alt="Standardized residuals plotted against leverage, with a separated high-leverage point and dashed Cook’s distance contours." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-leverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Residuals versus leverage. Dashed curves mark Cook’s distance levels 0.5 and 1.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>A large residual is a large vertical discrepancy. High leverage comes from an unusual predictor value. Influence means that leaving a point out materially changes the fit. Cook’s distance helps identify records worth investigating.</p>
+<p><strong>Predict.</strong> Look at W17’s position relative to the other flakes. Would leaving it out steepen or flatten the line? This comparison shows how sensitive the fitted line is to one observation.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>fit_without_w17 <span class="ot">&lt;-</span> <span class="fu">update</span>(fit, <span class="at">subset =</span> flake_id <span class="sc">!=</span> <span class="st">"W17"</span>)</span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a><span class="fu">rbind</span>(<span class="at">all_complete_pairs =</span> <span class="fu">coef</span>(fit),</span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">without_W17 =</span> <span class="fu">coef</span>(fit_without_w17))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                   (Intercept) mean_thickness
+all_complete_pairs   0.1971013      0.0874655
+without_W17          0.1143430      0.1008622</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>pairs_without_w17 <span class="ot">&lt;-</span> pairs[pairs<span class="sc">$</span>flake_id <span class="sc">!=</span> <span class="st">"W17"</span>, ]</span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a>distant_flake <span class="ot">&lt;-</span> pairs[pairs<span class="sc">$</span>flake_id <span class="sc">==</span> <span class="st">"W17"</span>, ]</span>
+<span id="cb40-3"><a href="#cb40-3" aria-hidden="true" tabindex="-1"></a>scatter <span class="sc">+</span></span>
+<span id="cb40-4"><a href="#cb40-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_smooth</span>(<span class="fu">aes</span>(<span class="at">linetype =</span> <span class="st">"All complete pairs"</span>), <span class="at">method =</span> <span class="st">"lm"</span>,</span>
+<span id="cb40-5"><a href="#cb40-5" aria-hidden="true" tabindex="-1"></a>              <span class="at">formula =</span> y <span class="sc">~</span> x, <span class="at">se =</span> <span class="cn">FALSE</span>, <span class="at">colour =</span> <span class="st">"#214b5a"</span>) <span class="sc">+</span></span>
+<span id="cb40-6"><a href="#cb40-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_smooth</span>(<span class="at">data =</span> pairs_without_w17, <span class="fu">aes</span>(<span class="at">linetype =</span> <span class="st">"Without W17"</span>),</span>
+<span id="cb40-7"><a href="#cb40-7" aria-hidden="true" tabindex="-1"></a>              <span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x, <span class="at">se =</span> <span class="cn">FALSE</span>, <span class="at">colour =</span> <span class="st">"#9c482c"</span>) <span class="sc">+</span></span>
+<span id="cb40-8"><a href="#cb40-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> distant_flake, <span class="fu">aes</span>(<span class="at">label =</span> flake_id), <span class="at">hjust =</span> <span class="fl">1.3</span>) <span class="sc">+</span></span>
+<span id="cb40-9"><a href="#cb40-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_linetype_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"All complete pairs"</span> <span class="ot">=</span> <span class="st">"solid"</span>,</span>
+<span id="cb40-10"><a href="#cb40-10" aria-hidden="true" tabindex="-1"></a>                                   <span class="st">"Without W17"</span> <span class="ot">=</span> <span class="st">"dashed"</span>)) <span class="sc">+</span></span>
+<span id="cb40-11"><a href="#cb40-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">linetype =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb40-12"><a href="#cb40-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"bottom"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-sensitivity" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The solid and dashed regression lines differ, especially toward the thick end. W17 is marked at the far right.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sensitivity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="week14_files/figure-html/fig-sensitivity-1.png" class="img-fluid figure-img" alt="The solid and dashed regression lines differ, especially toward the thick end. W17 is marked at the far right." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sensitivity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: Sensitivity comparison. The dashed fit omits W17 and is drawn only over the retained flakes’ thickness range.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<section id="practice-6" class="level3">
+<h3 class="anchored" data-anchor-id="practice-6">Practice 6</h3>
+<p>Describe each diagnostic in one sentence. Explain how visible curvature, changing spread, or a substantial departure in the Q–Q tails would affect your interpretation of the fitted mean or its usual intervals. Report how the slope changes without W17 and what evidence, such as a documented measurement error, would justify excluding a real flake. Flakes from one knapping sequence can share material and production conditions. Explain why these plots cannot establish independent errors and what sequence information you would request. Use the <strong>full fit</strong> in the remaining exercises.</p>
+</section>
+</section>
+</section>
+<section id="movement-iii-prediction-explanation-and-archaeological-transfer" class="level1">
+<h1>Movement III — Prediction, Explanation, and Archaeological Transfer</h1>
+<section id="compare-two-interval-targets-at-one-thickness" class="level2">
+<h2 class="anchored" data-anchor-id="compare-two-interval-targets-at-one-thickness">7. Compare two interval targets at one thickness</h2>
+<p><strong>Predict.</strong> At 8 mm, should the interval for the mean log mass and the interval for one comparable new flake share a centre? Which interval should be wider?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>in_range <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">mean_thickness =</span> <span class="dv">8</span>)</span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a>mean_log <span class="ot">&lt;-</span> <span class="fu">predict</span>(fit, <span class="at">newdata =</span> in_range, <span class="at">interval =</span> <span class="st">"confidence"</span>, <span class="at">level =</span> <span class="fl">0.95</span>)</span>
+<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a>new_log <span class="ot">&lt;-</span> <span class="fu">predict</span>(fit, <span class="at">newdata =</span> in_range, <span class="at">interval =</span> <span class="st">"prediction"</span>, <span class="at">level =</span> <span class="fl">0.95</span>)</span>
+<span id="cb41-4"><a href="#cb41-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-5"><a href="#cb41-5" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">rbind</span>(<span class="at">mean_log_mass =</span> mean_log[<span class="dv">1</span>, ],</span>
+<span id="cb41-6"><a href="#cb41-6" aria-hidden="true" tabindex="-1"></a>            <span class="at">new_flake_log_mass =</span> new_log[<span class="dv">1</span>, ]), <span class="dv">5</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                       fit     lwr     upr
+mean_log_mass      0.89683 0.82902 0.96463
+new_flake_log_mass 0.89683 0.61055 1.18310</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="fu">all.equal</span>(mean_log[<span class="dv">1</span>, <span class="st">"fit"</span>], new_log[<span class="dv">1</span>, <span class="st">"fit"</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] TRUE</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">mean_width =</span> <span class="fu">unname</span>(<span class="fu">diff</span>(mean_log[<span class="dv">1</span>, <span class="fu">c</span>(<span class="st">"lwr"</span>, <span class="st">"upr"</span>)])),</span>
+<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">individual_width =</span> <span class="fu">unname</span>(<span class="fu">diff</span>(new_log[<span class="dv">1</span>, <span class="fu">c</span>(<span class="st">"lwr"</span>, <span class="st">"upr"</span>)])))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      mean_width individual_width 
+       0.1356064        0.5725587 </code></pre>
+</div>
+</div>
+<section id="practice-7" class="level3">
+<h3 class="anchored" data-anchor-id="practice-7">Practice 7</h3>
+<p>Report the shared fitted centre, label the target and the log₁₀ mass scale of each interval, and compare their widths. Explain the extra source of variability in the individual interval. Relate the mean interval here to the shaded band in Exercise 2.</p>
+</section>
+</section>
+<section id="decide-where-prediction-is-supported" class="level2">
+<h2 class="anchored" data-anchor-id="decide-where-prediction-is-supported">8. Decide where prediction is supported</h2>
+<p><strong>Predict.</strong> Put 21 mm on the workbook’s thickness axis. Will the regression equation evaluate there? What evidence supports its use at that thickness?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a>thickness_range <span class="ot">&lt;-</span> <span class="fu">range</span>(pairs<span class="sc">$</span>mean_thickness)</span>
+<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a>proposed_thickness <span class="ot">&lt;-</span> <span class="dv">21</span></span>
+<span id="cb47-3"><a href="#cb47-3" aria-hidden="true" tabindex="-1"></a>thickness_range</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1]  2.5 16.2</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb49"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="fu">data.frame</span>(<span class="at">proposed_mm =</span> proposed_thickness,</span>
+<span id="cb49-2"><a href="#cb49-2" aria-hidden="true" tabindex="-1"></a>           <span class="at">outside_observed_range =</span> proposed_thickness <span class="sc">&lt;</span> thickness_range[<span class="dv">1</span>] <span class="sc">|</span></span>
+<span id="cb49-3"><a href="#cb49-3" aria-hidden="true" tabindex="-1"></a>             proposed_thickness <span class="sc">&gt;</span> thickness_range[<span class="dv">2</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  proposed_mm outside_observed_range
+1          21                   TRUE</code></pre>
+</div>
+</div>
+<section id="practice-8" class="level3">
+<h3 class="anchored" data-anchor-id="practice-8">Practice 8</h3>
+<p>Flag whether this proposed prediction is extrapolation. Explain what the residuals and <span class="math inline">\(R^2\)</span> reveal about the fitted flakes and how you would check errors on genuinely new flakes. Give one way that raw material, reduction technique, or retouch could change the quality of prediction on another assemblage.</p>
+</section>
+</section>
+<section id="return-to-the-archaeological-question" class="level2">
+<h2 class="anchored" data-anchor-id="return-to-the-archaeological-question">9. Return to the archaeological question</h2>
+<p><strong>Predict.</strong> If retouch altered part of an artefact used to estimate original mass, what would you need to know before trusting the estimate?</p>
+<p>Bustos-Pérez and Baena used multiple measurements to predict flake mass in their experimental study. <a href="../assignments/assignment10_flake_regression/assignment10_flake_regression.html">Assignment 10</a> uses mean thickness as a single predictor. Review the case discussion in the <a href="../weeks/week14.html">Week 14 Study Guide</a> and consider what measurements would survive retouch.</p>
+<section id="practice-9" class="level3">
+<h3 class="anchored" data-anchor-id="practice-9">Practice 9</h3>
+<p>Name an independent line of evidence that would support a claim about production or retouch, such as a controlled knapping and resharpening experiment or measurements on comparable intact pieces. Explain why a useful prediction from thickness cannot establish that thickness alone determines mass.</p>
+</section>
+</section>
+</section>
+<section id="conceptual-debugging" class="level1">
+<h1>Conceptual debugging</h1>
+<section id="diagnose-and-rewrite-each-claim" class="level2">
+<h2 class="anchored" data-anchor-id="diagnose-and-rewrite-each-claim">10. Diagnose and rewrite each claim</h2>
+<ol type="1">
+<li>“The slope is an increase in grams per millimetre.” What is the response scale used to fit the line?</li>
+<li>“The <span class="math inline">\(R^2\)</span> describes the fraction of variation in raw mass accounted for by thickness.” Which measurements supplied the total sum of squares?</li>
+<li>“The shaded confidence band contains 95% of individual flakes at any thickness.” What does the band estimate?</li>
+<li>“W17 has high leverage, so delete it.” How would you check its influence and decide whether omission is justified?</li>
+<li>“A high in-sample <span class="math inline">\(R^2\)</span> means this line will predict accurately in a new assemblage.” What new data and error checks would support that claim?</li>
+</ol>
+</section>
+</section>
+<section id="integrated-fictional-analysis" class="level1">
+<h1>Integrated fictional analysis</h1>
+<section id="write-a-short-analysis-in-assignment-10-order" class="level2">
+<h2 class="anchored" data-anchor-id="write-a-short-analysis-in-assignment-10-order">11. Write a short analysis in Assignment 10 order</h2>
+<p>Use only the workbook’s fictional CSV and write a concise analysis.</p>
+<ol type="1">
+<li>Identify the unit, complete pairs, and transformation. Describe the scatterplot and fitted mean-response band.</li>
+<li>Fit the simple model. Report <span class="math inline">\(n\)</span>, the slope and its uncertainty, <span class="math inline">\(R^2\)</span>, and one residual. Explain the intercept in light of the observed range.</li>
+<li>Interpret the slope as a difference in fitted geometric-mean mass per millimetre.</li>
+<li>Discuss the three diagnostics and the sensitivity comparison. Identify a limitation of the independence check.</li>
+<li>Compare the two interval targets, flag extrapolation, and give one requirement for archaeological transfer and one limit on causal explanation.</li>
+</ol>
+</section>
+</section>
+<section id="mastery-checklist" class="level1">
+<h1>Mastery checklist</h1>
+<ul class="task-list">
+<li><label><input type="checkbox">I can keep paired measurements together and validate the response before transformation.</label></li>
+<li><label><input type="checkbox">I can interpret a fitted value, a signed residual, and the least-squares criterion.</label></li>
+<li><label><input type="checkbox">I can report the slope, its uncertainty, and <span class="math inline">\(R^2\)</span> on the fitted scale.</label></li>
+<li><label><input type="checkbox">I can explain the slope as a ratio of fitted geometric means.</label></li>
+<li><label><input type="checkbox">I can distinguish shape, spread, leverage, and influence in the diagnostic plots.</label></li>
+<li><label><input type="checkbox">I can distinguish the two interval targets and judge whether an extrapolation or transfer claim is supported.</label></li>
+</ul>
+</section>
+<section id="final-challenge-explain-the-workflow-without-code" class="level1">
+<h1>Final challenge — explain the workflow without code</h1>
+<p>In one paragraph, explain to a classmate why you inspect paired measurements before fitting, what the slope and residuals tell you, and how you decide whether a prediction for an archaeological flake is defensible. Use the response scale and interval target explicitly.</p>
+</section>
+<section id="clean-render-test" class="level1">
+<h1>Clean Render Test</h1>
+<ol type="1">
+<li>Save the QMD. In the extracted workbook folder, confirm that <strong>data/fictional_flakes.csv</strong> is present beside the QMD in the <strong>data</strong> directory.</li>
+<li>In RStudio choose <strong>Session → Restart R</strong>. Render the entire QMD without manually creating objects in the Console.</li>
+<li>Open the HTML and check that the audit, model output, confidence band, diagnostics, and interval comparison appear. Check that your written explanations are visible.</li>
+<li>If rendering fails, trace the first missing object to its chunk or check the data path before rerunning.</li>
+</ol>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
