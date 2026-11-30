@@ -29,6 +29,7 @@ project:
     - weeks/week09.qmd
     - weeks/week11.qmd
     - weeks/week12.qmd
+    - weeks/week13.qmd
     - practice-workbooks/week02.qmd
     - practice-workbooks/week03.qmd
     - practice-workbooks/week04.qmd
@@ -130,6 +131,9 @@ website:
 
           - href: weeks/week12.qmd
             text: "Week 12 — Analysis of Variance"
+
+          - href: weeks/week13.qmd
+            text: "Week 13 — Measures of Association"
 
       - text: Practice Workbooks
         menu:
